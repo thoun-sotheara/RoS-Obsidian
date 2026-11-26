@@ -1,0 +1,11 @@
+{
+  "_comment": "Rules of Survival (RoS) Server & Client Central Configuration",
+  "game_directory": "D:\\Game\\RosOfflineReborn",
+  "server_host": "127.0.0.1",
+  "bind_host": "0.0.0.0",
+  "http_port": 80,
+  "https_port": 443,
+  "loginapp_port": 20013,
+  "baseapp_port": 20015,
+  "server_name": "local"
+}

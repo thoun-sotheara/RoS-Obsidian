@@ -1,0 +1,21 @@
+# Local server secrets and runtime state
+Ros-Emulator-main/certs/
+Ros-Emulator-main/crypto/
+Ros-Emulator-main/data/
+Ros-Emulator-main/logs/
+**/__pycache__/
+*.py[cod]
+*.log
+*.bin
+
+# Installed game files and generated research output
+RosOfflineReborn/**
+!RosOfflineReborn/tools/
+RosOfflineReborn/tools/**
+!RosOfflineReborn/tools/re/
+RosOfflineReborn/tools/re/**
+!RosOfflineReborn/tools/re/*.py
+!RosOfflineReborn/tools/re/*.js
+!RosOfflineReborn/tools/re/*.ps1
+!RosOfflineReborn/tools/re/*.md
+RosOfflineReborn/tools/re/neox-tools-master/

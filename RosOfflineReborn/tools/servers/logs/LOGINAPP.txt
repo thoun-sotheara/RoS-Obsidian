@@ -1,0 +1,17 @@
+======================================================================
+[LOGINAPP] RUN-MARKER LOGIN-STAGE5-20260718-A
+RoS/NeoX loginapp server -- bind 127.0.0.1:20013, advertise 127.0.0.1:20015  (reply variant 0)
+======================================================================
+[*] killed stale process 20868 holding our port
+[LOGINAPP] baseapp listener disabled (ROS_NO_BASEAPP) -- baseapp_server.py handles :20015
+[LOGINAPP] listening UDP 127.0.0.1:20013 advertise=127.0.0.1:20015 (reply variant=0, sweep=0)
+
+[LOGINAPP] login from ('127.0.0.1', 57045): user=b'RoSGuest' token=b'aec05336cadcad87' replyID=54398
+           blowfish key (guess) = c6c38dd7
+           full params: 01 08 52 6f 53 47 75 65 73 74 10 61 65 63 30 35 33 33 36 63 61 64 63 61 64 38 37 04 c6 c3 8d d7 ec 7b b0 dd f1 a4 bd fe 75 21 43 ca ba a9 c7 cd bc 19 00 00
+           RAW REQUEST (145B, RSA@15): 01 00 00 84 00 7e d4 00 00 00 00 2b 00 00 00 b6 85 3e e1 08 4f ad ed 39 72 bb f1 e7 8f 49 a1 6f
+           -> SENT reply (44 bytes, variant 0, attempt 1, u32/msgbody flags=0x0000):
+           0000  00 00 ff 25 00 00 00 7e d4 00 00 01 cb 25 19 84  ...%...~.....%..
+           0010  e4 c7 18 9f cb 25 19 84 e4 c7 18 9f 6f 22 59 11  .....%......o"Y.
+           0020  70 7c 77 03 6f 22 59 11 70 7c 77 03              p|w.o"Y.p|w.
+           (watching baseapp :20015 -- a dial there = reply ACCEPTED)

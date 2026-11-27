@@ -1,0 +1,791 @@
+[2026-11-26 19:17:39.872] [BASEAPP] [INFO] Listening on UDP 0.0.0.0:20015 (BigWorld BaseApp Channel)
+[2026-11-26 19:53:50.248] [BASEAPP] [INFO] Listening on UDP 0.0.0.0:20015 (BigWorld BaseApp Channel)
+[2026-11-26 19:55:20.122] [BASEAPP] [INFO] BaseApp stopped.
+[2026-11-26 19:57:46.663] [BASEAPP] [INFO] Listening on UDP 0.0.0.0:20015 (BigWorld BaseApp Channel)
+[2026-11-26 20:16:03.929] [BASEAPP] [INFO] BaseApp stopped.
+[2026-11-26 20:16:23.598] [BASEAPP] [INFO] Listening on UDP 0.0.0.0:20015 (BigWorld BaseApp Channel)
+[2026-11-26 20:29:09.313] [BASEAPP] [INFO] BaseApp stopped.
+[2026-11-26 20:29:12.062] [BASEAPP] [INFO] Listening on UDP 0.0.0.0:20015 (BigWorld BaseApp Channel)
+[2026-11-26 20:44:30.329] [BASEAPP] [INFO] Received BaseApp initial login request from ('127.0.0.1', 5965), replyID=88648
+[2026-11-26 20:44:30.330] [BASEAPP] [INFO] Loaded active session cipher with key 311bd10b
+[2026-11-26 20:44:30.332] [BASEAPP] [INFO] Sent BaseApp login reply (16B, replyID=88648) to ('127.0.0.1', 5965)
+[2026-11-26 20:44:30.768] [BASEAPP] [INFO] Received BaseApp initial login request from ('127.0.0.1', 5965), replyID=88649
+[2026-11-26 20:44:30.769] [BASEAPP] [INFO] Sent BaseApp login reply (16B, replyID=88649) to ('127.0.0.1', 5965)
+[2026-11-26 20:44:31.198] [BASEAPP] [INFO] Received BaseApp initial login request from ('127.0.0.1', 5965), replyID=88650
+[2026-11-26 20:44:31.199] [BASEAPP] [INFO] Sent BaseApp login reply (16B, replyID=88650) to ('127.0.0.1', 5965)
+[2026-11-26 20:44:31.634] [BASEAPP] [INFO] Received BaseApp initial login request from ('127.0.0.1', 5965), replyID=88651
+[2026-11-26 20:44:31.635] [BASEAPP] [INFO] Sent BaseApp login reply (16B, replyID=88651) to ('127.0.0.1', 5965)
+[2026-11-26 20:44:32.048] [BASEAPP] [INFO] Received BaseApp initial login request from ('127.0.0.1', 5965), replyID=88652
+[2026-11-26 20:44:32.049] [BASEAPP] [INFO] Sent BaseApp login reply (16B, replyID=88652) to ('127.0.0.1', 5965)
+[2026-11-26 20:44:32.454] [BASEAPP] [INFO] Received BaseApp initial login request from ('127.0.0.1', 5965), replyID=88653
+[2026-11-26 20:44:32.454] [BASEAPP] [INFO] Sent BaseApp login reply (16B, replyID=88653) to ('127.0.0.1', 5965)
+[2026-11-26 20:44:32.861] [BASEAPP] [INFO] Received BaseApp initial login request from ('127.0.0.1', 5965), replyID=88654
+[2026-11-26 20:44:32.863] [BASEAPP] [INFO] Sent BaseApp login reply (16B, replyID=88654) to ('127.0.0.1', 5965)
+[2026-11-26 20:44:33.299] [BASEAPP] [INFO] Received BaseApp initial login request from ('127.0.0.1', 5965), replyID=88655
+[2026-11-26 20:44:33.300] [BASEAPP] [INFO] Sent BaseApp login reply (16B, replyID=88655) to ('127.0.0.1', 5965)
+[2026-11-26 20:44:33.724] [BASEAPP] [INFO] Received BaseApp initial login request from ('127.0.0.1', 5965), replyID=88656
+[2026-11-26 20:44:33.725] [BASEAPP] [INFO] Sent BaseApp login reply (16B, replyID=88656) to ('127.0.0.1', 5965)
+[2026-11-26 20:44:34.134] [BASEAPP] [INFO] Received BaseApp initial login request from ('127.0.0.1', 5965), replyID=88657
+[2026-11-26 20:44:34.135] [BASEAPP] [INFO] Sent BaseApp login reply (16B, replyID=88657) to ('127.0.0.1', 5965)
+[2026-11-26 20:44:36.482] [BASEAPP] [INFO] Loaded active session cipher with key 311bd10b
+[2026-11-26 20:44:42.487] [BASEAPP] [INFO] Loaded active session cipher with key 311bd10b
+[2026-11-26 20:44:46.489] [BASEAPP] [INFO] Loaded active session cipher with key 311bd10b
+[2026-11-26 20:44:52.492] [BASEAPP] [INFO] Loaded active session cipher with key 311bd10b
+[2026-11-26 20:44:56.499] [BASEAPP] [INFO] Loaded active session cipher with key 311bd10b
+[2026-11-26 20:45:02.503] [BASEAPP] [INFO] Loaded active session cipher with key 311bd10b
+[2026-11-26 20:45:08.533] [BASEAPP] [INFO] Loaded active session cipher with key 311bd10b
+[2026-11-26 20:50:25.234] [BASEAPP] [INFO] BaseApp cipher mode: outbound=bfctx, inbound=session
+[2026-11-26 20:50:25.253] [BASEAPP] [INFO] Loaded active session cipher with key 311bd10b
+[2026-11-26 20:50:25.271] [BASEAPP] [INFO] BaseApp cipher mode: outbound=session, inbound=session
+[2026-11-26 20:50:25.272] [BASEAPP] [INFO] Loaded active session cipher with key 311bd10b
+[2026-11-26 20:50:49.118] [BASEAPP] [INFO] BaseApp cipher mode: outbound=bfctx, inbound=session
+[2026-11-26 20:50:49.119] [BASEAPP] [INFO] Received BaseApp initial login request from ('127.0.0.1', 50000), replyID=88648
+[2026-11-26 20:50:49.125] [BASEAPP] [INFO] Loaded active session cipher with key 311bd10b
+[2026-11-26 20:50:49.126] [BASEAPP] [INFO] Sent BaseApp login reply (16B, replyID=88648) to ('127.0.0.1', 50000)
+[2026-11-26 20:50:49.133] [BASEAPP] [INFO] BaseApp cipher mode: outbound=session, inbound=session
+[2026-11-26 20:50:49.134] [BASEAPP] [INFO] Loaded active session cipher with key 311bd10b
+[2026-11-26 22:26:39.973] [BASEAPP] [INFO] BaseApp stopped.
+[2026-11-26 22:26:42.663] [BASEAPP] [INFO] BaseApp cipher mode: outbound=bfctx, inbound=session
+[2026-11-26 22:26:42.665] [BASEAPP] [INFO] Listening on UDP 0.0.0.0:20015 (BigWorld BaseApp Channel)
+[2026-11-26 22:28:03.309] [BASEAPP] [INFO] BaseApp stopped.
+[2026-11-26 22:28:28.073] [BASEAPP] [INFO] BaseApp cipher mode: outbound=bfctx, inbound=session
+[2026-11-26 22:28:28.075] [BASEAPP] [INFO] Listening on UDP 0.0.0.0:20015 (BigWorld BaseApp Channel)
+[2026-11-26 22:29:06.355] [BASEAPP] [INFO] Received BaseApp initial login request from ('127.0.0.1', 15899), replyID=41575
+[2026-11-26 22:29:06.357] [BASEAPP] [INFO] Loaded active session cipher with key 6d80d278
+[2026-11-26 22:29:06.358] [BASEAPP] [INFO] Sent BaseApp login reply (16B, replyID=41575) to ('127.0.0.1', 15899)
+[2026-11-26 22:29:06.780] [BASEAPP] [INFO] Received BaseApp initial login request from ('127.0.0.1', 15899), replyID=41576
+[2026-11-26 22:29:06.781] [BASEAPP] [INFO] Sent BaseApp login reply (16B, replyID=41576) to ('127.0.0.1', 15899)
+[2026-11-26 22:29:07.188] [BASEAPP] [INFO] Received BaseApp initial login request from ('127.0.0.1', 15899), replyID=41577
+[2026-11-26 22:29:07.189] [BASEAPP] [INFO] Sent BaseApp login reply (16B, replyID=41577) to ('127.0.0.1', 15899)
+[2026-11-26 22:29:07.611] [BASEAPP] [INFO] Received BaseApp initial login request from ('127.0.0.1', 15899), replyID=41578
+[2026-11-26 22:29:07.612] [BASEAPP] [INFO] Sent BaseApp login reply (16B, replyID=41578) to ('127.0.0.1', 15899)
+[2026-11-26 22:29:08.021] [BASEAPP] [INFO] Received BaseApp initial login request from ('127.0.0.1', 15899), replyID=41579
+[2026-11-26 22:29:08.022] [BASEAPP] [INFO] Sent BaseApp login reply (16B, replyID=41579) to ('127.0.0.1', 15899)
+[2026-11-26 22:29:08.448] [BASEAPP] [INFO] Received BaseApp initial login request from ('127.0.0.1', 15899), replyID=41580
+[2026-11-26 22:29:08.448] [BASEAPP] [INFO] Sent BaseApp login reply (16B, replyID=41580) to ('127.0.0.1', 15899)
+[2026-11-26 22:29:08.856] [BASEAPP] [INFO] Received BaseApp initial login request from ('127.0.0.1', 15899), replyID=41581
+[2026-11-26 22:29:08.857] [BASEAPP] [INFO] Sent BaseApp login reply (16B, replyID=41581) to ('127.0.0.1', 15899)
+[2026-11-26 22:29:09.282] [BASEAPP] [INFO] Received BaseApp initial login request from ('127.0.0.1', 15899), replyID=41582
+[2026-11-26 22:29:09.283] [BASEAPP] [INFO] Sent BaseApp login reply (16B, replyID=41582) to ('127.0.0.1', 15899)
+[2026-11-26 22:29:09.692] [BASEAPP] [INFO] Received BaseApp initial login request from ('127.0.0.1', 15899), replyID=41583
+[2026-11-26 22:29:09.693] [BASEAPP] [INFO] Sent BaseApp login reply (16B, replyID=41583) to ('127.0.0.1', 15899)
+[2026-11-26 22:29:10.116] [BASEAPP] [INFO] Received BaseApp initial login request from ('127.0.0.1', 15899), replyID=41584
+[2026-11-26 22:29:10.117] [BASEAPP] [INFO] Sent BaseApp login reply (16B, replyID=41584) to ('127.0.0.1', 15899)
+[2026-11-26 22:29:12.091] [BASEAPP] [INFO] Loaded active session cipher with key 6d80d278
+[2026-11-26 22:29:18.094] [BASEAPP] [INFO] Loaded active session cipher with key 6d80d278
+[2026-11-26 22:29:22.097] [BASEAPP] [INFO] Loaded active session cipher with key 6d80d278
+[2026-11-26 22:29:28.100] [BASEAPP] [INFO] Loaded active session cipher with key 6d80d278
+[2026-11-26 22:29:34.124] [BASEAPP] [INFO] Loaded active session cipher with key 6d80d278
+[2026-11-26 22:29:38.140] [BASEAPP] [INFO] Loaded active session cipher with key 6d80d278
+[2026-11-26 22:29:44.145] [BASEAPP] [INFO] Loaded active session cipher with key 6d80d278
+[2026-11-26 22:35:19.635] [BASEAPP] [INFO] BaseApp cipher mode: outbound=bfctx, inbound=session
+[2026-11-26 22:35:19.635] [BASEAPP] [INFO] Received BaseApp initial login request from ('127.0.0.1', 50000), replyID=88648
+[2026-11-26 22:35:19.642] [BASEAPP] [INFO] Loaded active session cipher with key 311bd10b
+[2026-11-26 22:35:19.642] [BASEAPP] [INFO] Sent BaseApp login reply (16B, replyID=88648) to ('127.0.0.1', 50000)
+[2026-11-26 22:35:19.649] [BASEAPP] [INFO] BaseApp cipher mode: outbound=session, inbound=session
+[2026-11-26 22:35:19.650] [BASEAPP] [INFO] Loaded active session cipher with key 311bd10b
+[2026-11-26 22:36:08.806] [BASEAPP] [INFO] BaseApp cipher mode: outbound=bfctx, inbound=session
+[2026-11-26 22:36:08.806] [BASEAPP] [INFO] Received BaseApp initial login request from ('127.0.0.1', 50000), replyID=88648
+[2026-11-26 22:36:08.825] [BASEAPP] [INFO] Loaded active session cipher with key 311bd10b
+[2026-11-26 22:36:08.826] [BASEAPP] [INFO] Sent BaseApp login reply (16B, replyID=88648) to ('127.0.0.1', 50000)
+[2026-11-26 22:36:08.830] [BASEAPP] [INFO] BaseApp cipher mode: outbound=bfctx, inbound=session
+[2026-11-26 22:36:08.831] [BASEAPP] [INFO] Loaded active session cipher with key 311bd10b
+[2026-11-26 22:36:08.831] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 50000): len=6, flags=0x0028, seq=0, reliable=True
+[2026-11-26 22:36:08.832] [BASEAPP] [DEBUG] ACKed client reliable packet seq=0 -> ('127.0.0.1', 50000)
+[2026-11-26 22:36:08.832] [BASEAPP] [INFO] Pushed createBasePlayer: EID=0x01000001, Type=0x13, stream_len=0B -> ('127.0.0.1', 50000)
+[2026-11-26 22:36:08.836] [BASEAPP] [INFO] BaseApp cipher mode: outbound=session, inbound=session
+[2026-11-26 22:36:08.837] [BASEAPP] [INFO] Loaded active session cipher with key 311bd10b
+[2026-11-26 22:38:17.580] [BASEAPP] [INFO] BaseApp stopped.
+[2026-11-26 22:38:21.419] [BASEAPP] [INFO] BaseApp cipher mode: outbound=bfctx, inbound=session
+[2026-11-26 22:38:21.420] [BASEAPP] [INFO] Listening on UDP 0.0.0.0:20015 (BigWorld BaseApp Channel)
+[2026-11-26 22:39:01.425] [BASEAPP] [INFO] Received BaseApp initial login request from ('127.0.0.1', 33409), replyID=78709
+[2026-11-26 22:39:01.426] [BASEAPP] [INFO] Loaded active session cipher with key 7838a1a8
+[2026-11-26 22:39:01.427] [BASEAPP] [INFO] Sent BaseApp login reply (16B, replyID=78709) to ('127.0.0.1', 33409)
+[2026-11-26 22:45:05.067] [BASEAPP] [INFO] BaseApp cipher mode: outbound=bfctx, inbound=session/baseapp-session/bfctx fallback
+[2026-11-26 22:45:05.068] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 50000): len=8, prefix=2316a16c2a0122fa
+[2026-11-26 22:45:05.069] [BASEAPP] [INFO] Loaded active session cipher with key 311bd10b
+[2026-11-26 22:45:05.069] [BASEAPP] [INFO] Decoded BaseApp channel datagrams with baseapp-session cipher
+[2026-11-26 22:45:05.069] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 50000): len=6, flags=0x0028, seq=0, reliable=True
+[2026-11-26 22:45:05.070] [BASEAPP] [DEBUG] ACKed client reliable packet seq=0 -> ('127.0.0.1', 50000)
+[2026-11-26 22:45:05.070] [BASEAPP] [INFO] Pushed createBasePlayer: EID=0x01000001, Type=0x13, stream_len=0B -> ('127.0.0.1', 50000)
+[2026-11-26 22:45:05.075] [BASEAPP] [INFO] BaseApp cipher mode: outbound=bfctx, inbound=session/baseapp-session/bfctx fallback
+[2026-11-26 22:45:05.075] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 50000): len=8, prefix=a80081dc6ab9b823
+[2026-11-26 22:45:05.076] [BASEAPP] [INFO] Loaded active session cipher with key 311bd10b
+[2026-11-26 22:45:05.076] [BASEAPP] [INFO] Decoded BaseApp channel datagrams with bfctx cipher
+[2026-11-26 22:45:05.076] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 50000): len=6, flags=0x0028, seq=0, reliable=True
+[2026-11-26 22:45:05.076] [BASEAPP] [DEBUG] ACKed client reliable packet seq=0 -> ('127.0.0.1', 50000)
+[2026-11-26 22:45:05.077] [BASEAPP] [INFO] Pushed createBasePlayer: EID=0x01000001, Type=0x13, stream_len=0B -> ('127.0.0.1', 50000)
+[2026-11-26 22:45:05.081] [BASEAPP] [INFO] BaseApp cipher mode: outbound=bfctx, inbound=session/baseapp-session/bfctx fallback
+[2026-11-26 22:45:05.081] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 50000): len=9, prefix=0100000000485a01
+[2026-11-26 22:45:05.081] [BASEAPP] [INFO] Received BaseApp initial login request from ('127.0.0.1', 50000), replyID=88648
+[2026-11-26 22:45:05.082] [BASEAPP] [INFO] Loaded active session cipher with key 311bd10b
+[2026-11-26 22:45:05.082] [BASEAPP] [INFO] Sent BaseApp login reply (16B, replyID=88648) to ('127.0.0.1', 50000)
+[2026-11-26 22:45:05.083] [BASEAPP] [INFO] Decoded BaseApp channel datagrams with session cipher
+[2026-11-26 22:45:05.087] [BASEAPP] [INFO] BaseApp cipher mode: outbound=bfctx, inbound=session/baseapp-session/bfctx fallback
+[2026-11-26 22:45:05.088] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 50000): len=8, prefix=e06ffbc158abd062
+[2026-11-26 22:45:05.088] [BASEAPP] [INFO] Loaded active session cipher with key 311bd10b
+[2026-11-26 22:45:05.088] [BASEAPP] [INFO] Decoded BaseApp channel datagrams with session cipher
+[2026-11-26 22:45:05.089] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 50000): len=6, flags=0x0028, seq=0, reliable=True
+[2026-11-26 22:45:05.090] [BASEAPP] [DEBUG] ACKed client reliable packet seq=0 -> ('127.0.0.1', 50000)
+[2026-11-26 22:45:05.091] [BASEAPP] [INFO] Pushed createBasePlayer: EID=0x01000001, Type=0x13, stream_len=0B -> ('127.0.0.1', 50000)
+[2026-11-26 22:45:05.095] [BASEAPP] [INFO] BaseApp cipher mode: outbound=session, inbound=session/baseapp-session/bfctx fallback
+[2026-11-26 22:45:05.096] [BASEAPP] [INFO] Loaded active session cipher with key 311bd10b
+[2026-11-26 22:45:05.097] [BASEAPP] [INFO] Decoded BaseApp channel datagrams with session cipher
+[2026-11-26 22:45:30.014] [BASEAPP] [INFO] BaseApp cipher mode: outbound=bfctx, inbound=session/baseapp-session/bfctx fallback
+[2026-11-26 22:45:30.047] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 50000): len=8, prefix=2316a16c2a0122fa
+[2026-11-26 22:45:30.054] [BASEAPP] [INFO] Loaded active session cipher with key 311bd10b
+[2026-11-26 22:45:30.063] [BASEAPP] [INFO] Decoded BaseApp channel datagrams with baseapp-session cipher
+[2026-11-26 22:45:30.064] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 50000): len=6, flags=0x0028, seq=0, reliable=True
+[2026-11-26 22:45:30.064] [BASEAPP] [DEBUG] ACKed client reliable packet seq=0 -> ('127.0.0.1', 50000)
+[2026-11-26 22:45:30.065] [BASEAPP] [INFO] Pushed createBasePlayer: EID=0x01000001, Type=0x13, stream_len=0B -> ('127.0.0.1', 50000)
+[2026-11-26 22:45:30.065] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 50000): len=8, prefix=39ed73d492209bbb
+[2026-11-26 22:45:30.066] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 50000): len=6, flags=0x0028, seq=1, reliable=True
+[2026-11-26 22:45:30.066] [BASEAPP] [DEBUG] ACKed client reliable packet seq=1 -> ('127.0.0.1', 50000)
+[2026-11-26 22:45:30.067] [BASEAPP] [INFO] Pushed createBasePlayer: EID=0x01000002, Type=0x14, stream_len=0B -> ('127.0.0.1', 50000)
+[2026-11-26 22:45:30.067] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 50000): len=8, prefix=1fdc398219875537
+[2026-11-26 22:45:30.069] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 50000): len=6, flags=0x0028, seq=2, reliable=True
+[2026-11-26 22:45:30.070] [BASEAPP] [DEBUG] ACKed client reliable packet seq=2 -> ('127.0.0.1', 50000)
+[2026-11-26 22:45:30.071] [BASEAPP] [INFO] Pushed Account.onLogin(0, '') -> ('127.0.0.1', 50000)
+[2026-11-26 22:45:30.071] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 50000): len=8, prefix=5499af0e8270c8f9
+[2026-11-26 22:45:30.074] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 50000): len=6, flags=0x0028, seq=3, reliable=True
+[2026-11-26 22:45:30.075] [BASEAPP] [DEBUG] ACKed client reliable packet seq=3 -> ('127.0.0.1', 50000)
+[2026-11-26 22:45:30.109] [BASEAPP] [INFO] Pushed createBasePlayer: EID=0x01000003, Type=0x15, stream_len=516B -> ('127.0.0.1', 50000)
+[2026-11-26 22:45:30.110] [BASEAPP] [INFO] Pushed Avatar entity into active world -> ('127.0.0.1', 50000)
+[2026-11-26 22:45:30.118] [BASEAPP] [INFO] BaseApp cipher mode: outbound=bfctx, inbound=session/baseapp-session/bfctx fallback
+[2026-11-26 22:45:30.119] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 50000): len=8, prefix=2316a16c2a0122fa
+[2026-11-26 22:45:30.120] [BASEAPP] [INFO] Loaded active session cipher with key 311bd10b
+[2026-11-26 22:45:30.121] [BASEAPP] [INFO] Decoded BaseApp channel datagrams with baseapp-session cipher
+[2026-11-26 22:45:30.121] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 50000): len=6, flags=0x0028, seq=0, reliable=True
+[2026-11-26 22:45:30.122] [BASEAPP] [DEBUG] ACKed client reliable packet seq=0 -> ('127.0.0.1', 50000)
+[2026-11-26 22:45:30.124] [BASEAPP] [INFO] Pushed createBasePlayer: EID=0x01000001, Type=0x13, stream_len=0B -> ('127.0.0.1', 50000)
+[2026-11-26 22:45:30.132] [BASEAPP] [INFO] BaseApp cipher mode: outbound=bfctx, inbound=session/baseapp-session/bfctx fallback
+[2026-11-26 22:45:30.133] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 50000): len=8, prefix=a80081dc6ab9b823
+[2026-11-26 22:45:30.134] [BASEAPP] [INFO] Loaded active session cipher with key 311bd10b
+[2026-11-26 22:45:30.135] [BASEAPP] [INFO] Decoded BaseApp channel datagrams with bfctx cipher
+[2026-11-26 22:45:30.136] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 50000): len=6, flags=0x0028, seq=0, reliable=True
+[2026-11-26 22:45:30.138] [BASEAPP] [DEBUG] ACKed client reliable packet seq=0 -> ('127.0.0.1', 50000)
+[2026-11-26 22:45:30.141] [BASEAPP] [INFO] Pushed createBasePlayer: EID=0x01000001, Type=0x13, stream_len=0B -> ('127.0.0.1', 50000)
+[2026-11-26 22:45:30.146] [BASEAPP] [INFO] BaseApp cipher mode: outbound=bfctx, inbound=session/baseapp-session/bfctx fallback
+[2026-11-26 22:45:30.146] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 50000): len=9, prefix=0100000000485a01
+[2026-11-26 22:45:30.146] [BASEAPP] [INFO] Received BaseApp initial login request from ('127.0.0.1', 50000), replyID=88648
+[2026-11-26 22:45:30.148] [BASEAPP] [INFO] Loaded active session cipher with key 311bd10b
+[2026-11-26 22:45:30.149] [BASEAPP] [INFO] Sent BaseApp login reply (16B, replyID=88648) to ('127.0.0.1', 50000)
+[2026-11-26 22:45:30.150] [BASEAPP] [INFO] Decoded BaseApp channel datagrams with session cipher
+[2026-11-26 22:45:30.161] [BASEAPP] [INFO] BaseApp cipher mode: outbound=bfctx, inbound=session/baseapp-session/bfctx fallback
+[2026-11-26 22:45:30.162] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 50000): len=8, prefix=e06ffbc158abd062
+[2026-11-26 22:45:30.163] [BASEAPP] [INFO] Loaded active session cipher with key 311bd10b
+[2026-11-26 22:45:30.164] [BASEAPP] [INFO] Decoded BaseApp channel datagrams with session cipher
+[2026-11-26 22:45:30.164] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 50000): len=6, flags=0x0028, seq=0, reliable=True
+[2026-11-26 22:45:30.164] [BASEAPP] [DEBUG] ACKed client reliable packet seq=0 -> ('127.0.0.1', 50000)
+[2026-11-26 22:45:30.165] [BASEAPP] [INFO] Pushed createBasePlayer: EID=0x01000001, Type=0x13, stream_len=0B -> ('127.0.0.1', 50000)
+[2026-11-26 22:45:30.170] [BASEAPP] [INFO] BaseApp cipher mode: outbound=session, inbound=session/baseapp-session/bfctx fallback
+[2026-11-26 22:45:30.173] [BASEAPP] [INFO] Loaded active session cipher with key 311bd10b
+[2026-11-26 22:45:30.174] [BASEAPP] [INFO] Decoded BaseApp channel datagrams with session cipher
+[2026-11-26 23:08:03.096] [BASEAPP] [INFO] BaseApp stopped.
+[2026-11-26 23:08:06.565] [BASEAPP] [INFO] BaseApp cipher mode: outbound=bfctx, inbound=session/baseapp-session/bfctx fallback
+[2026-11-26 23:08:06.566] [BASEAPP] [INFO] Listening on UDP 0.0.0.0:20015 (BigWorld BaseApp Channel)
+[2026-11-26 23:08:29.541] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=0100000b00f2fb00
+[2026-11-26 23:08:29.547] [BASEAPP] [INFO] Received BaseApp initial login request from ('127.0.0.1', 7084), replyID=64498
+[2026-11-26 23:08:29.549] [BASEAPP] [INFO] Loaded active session cipher with key 91046dab
+[2026-11-26 23:08:29.550] [BASEAPP] [INFO] Sent BaseApp login reply (16B, replyID=64498) to ('127.0.0.1', 7084)
+[2026-11-26 23:08:29.570] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=fc40ed3ea82ebaba
+[2026-11-26 23:08:29.571] [BASEAPP] [INFO] Decoded BaseApp channel datagrams with bfctx cipher
+[2026-11-26 23:08:29.571] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:08:29.602] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=32, prefix=d6cf281ea6a05d7b
+[2026-11-26 23:08:29.603] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=27, flags=0x0058, seq=None, reliable=True
+[2026-11-26 23:08:29.759] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=32, prefix=d6cf281ea6a05d7b
+[2026-11-26 23:08:29.761] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=27, flags=0x0058, seq=None, reliable=True
+[2026-11-26 23:08:29.932] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=32, prefix=d6cf281ea6a05d7b
+[2026-11-26 23:08:29.933] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=27, flags=0x0058, seq=None, reliable=True
+[2026-11-26 23:08:30.107] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=32, prefix=d6cf281ea6a05d7b
+[2026-11-26 23:08:30.107] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=27, flags=0x0058, seq=None, reliable=True
+[2026-11-26 23:08:30.109] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:08:30.111] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:08:30.264] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=32, prefix=d6cf281ea6a05d7b
+[2026-11-26 23:08:30.265] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=27, flags=0x0058, seq=None, reliable=True
+[2026-11-26 23:08:30.434] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=32, prefix=d6cf281ea6a05d7b
+[2026-11-26 23:08:30.435] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=27, flags=0x0058, seq=None, reliable=True
+[2026-11-26 23:08:30.638] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:08:30.639] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:08:31.173] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:08:31.174] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:08:31.697] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:08:31.697] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:08:32.201] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:08:32.202] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:08:32.727] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:08:32.728] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:08:33.230] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:08:33.231] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:08:33.760] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:08:33.761] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:08:34.267] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:08:34.268] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:08:34.770] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:08:34.771] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:08:35.306] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:08:35.306] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:08:35.835] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:08:35.836] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:08:36.336] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:08:36.337] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:08:36.871] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:08:36.872] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:08:37.391] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:08:37.392] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:08:37.893] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:08:37.894] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:08:38.439] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:08:38.440] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:08:38.959] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:08:38.960] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:08:39.462] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:08:39.464] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:08:39.967] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:08:39.968] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:08:40.493] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:08:40.493] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:08:40.997] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:08:40.998] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:08:41.497] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:08:41.630] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:08:42.000] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:08:42.001] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:08:42.532] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:08:42.533] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:08:43.036] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:08:43.037] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:08:43.568] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:08:43.568] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:08:44.095] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:08:44.096] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:08:44.600] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:08:44.603] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:08:45.131] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:08:45.132] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:08:45.637] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:08:45.639] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:08:46.172] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:08:46.172] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:08:46.673] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:08:46.674] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:08:47.193] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:08:47.194] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:08:47.696] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:08:47.697] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:08:48.196] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:08:48.197] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:08:48.739] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:08:48.740] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:08:49.269] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:08:49.270] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:08:49.795] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:08:49.796] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:08:50.325] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:08:50.326] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:08:50.829] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:08:50.830] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:08:51.359] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:08:51.361] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:08:51.869] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:08:51.869] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:08:52.395] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:08:52.396] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:08:52.899] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:08:52.899] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:08:53.402] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:08:53.417] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:08:53.906] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:08:53.907] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:08:54.428] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:08:54.429] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:08:54.974] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:08:54.975] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:08:55.493] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:08:55.496] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:08:55.999] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:08:56.000] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:08:56.505] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:08:56.506] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:08:57.031] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:08:57.032] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:08:57.537] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:08:57.538] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:08:58.073] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:08:58.074] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:08:58.599] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:08:58.601] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:08:59.129] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:08:59.134] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:08:59.631] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:08:59.633] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:09:00.159] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:09:00.160] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:09:00.662] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:09:00.663] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:09:01.167] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:09:01.168] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:09:01.670] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:09:01.675] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:09:02.194] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:09:02.195] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:09:02.725] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:09:02.727] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:09:03.225] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:09:03.227] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:09:03.772] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:09:03.774] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:09:04.303] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:09:04.305] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:09:04.803] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:09:04.805] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:09:05.334] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:09:05.335] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:09:05.837] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:09:05.838] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:09:06.373] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:09:06.377] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:09:06.904] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:09:06.906] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:09:07.429] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:09:07.430] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:09:07.931] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:09:07.932] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:09:08.437] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:09:08.438] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:09:08.966] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:09:08.967] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:09:09.469] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:09:09.470] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:09:09.973] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:09:09.973] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:09:10.504] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:09:10.505] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:09:11.006] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:09:11.007] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:09:11.538] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:09:11.539] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:09:12.072] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:09:12.073] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:09:12.593] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:09:12.610] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:09:13.098] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:09:13.099] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:09:13.601] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:09:13.602] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:09:14.103] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:09:14.104] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:09:14.630] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:09:14.632] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:09:15.131] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:09:15.133] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:09:15.632] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:09:15.633] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:09:16.172] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:09:16.173] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:09:16.706] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:09:16.707] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:09:17.239] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:09:17.240] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:09:17.740] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:09:17.741] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:09:18.259] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:09:18.260] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:09:18.765] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:09:18.766] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:09:19.267] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:09:19.269] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:09:19.769] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:09:19.770] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:09:20.270] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:09:20.271] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:09:20.793] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:09:20.793] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:09:21.337] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:09:21.338] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:09:21.869] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:09:21.870] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:09:22.373] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:09:22.375] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:09:22.903] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:09:22.904] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:09:23.407] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:09:23.408] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:09:23.927] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:09:23.929] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:09:24.459] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:09:24.460] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:09:24.970] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:09:24.972] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:09:25.492] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:09:25.493] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:09:26.004] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:09:26.008] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:09:26.506] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:09:26.507] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:09:27.039] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:09:27.040] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:09:27.562] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:09:27.563] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:09:28.069] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:09:28.069] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:09:28.574] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:09:28.575] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:09:29.097] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:09:29.098] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:09:29.603] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:09:29.604] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:09:30.105] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:09:30.106] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:09:30.629] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:09:30.630] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:09:31.130] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:09:31.153] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:09:31.637] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:09:31.644] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:09:32.139] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:09:32.140] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:09:32.661] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:09:32.661] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:09:33.173] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:09:33.174] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:09:33.705] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:09:33.706] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:09:34.237] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:09:34.238] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:09:34.738] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:09:34.739] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:09:35.267] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:09:35.268] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:09:35.771] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:09:35.772] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:09:36.293] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:09:36.294] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:09:36.795] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:09:36.796] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:09:37.325] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:09:37.326] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:09:37.839] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:09:37.840] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:09:38.360] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:09:38.361] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:09:38.864] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:09:38.865] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:09:39.372] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:09:39.373] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:09:39.906] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:09:39.907] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:09:40.433] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:09:40.433] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:09:40.934] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=24, prefix=4d127e874a4720b3
+[2026-11-26 23:09:40.935] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:09:41.203] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 7084): len=16, prefix=afb0d0dbfb17479f
+[2026-11-26 23:09:41.204] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 7084): len=9, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:13:39.529] [BASEAPP] [INFO] BaseApp cipher mode: outbound=bfctx, inbound=session/baseapp-session/bfctx fallback
+[2026-11-26 23:13:39.530] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 50000): len=32, prefix=5b962cd6c9fc2a73
+[2026-11-26 23:13:39.531] [BASEAPP] [INFO] Loaded active session cipher with key 311bd10b
+[2026-11-26 23:13:39.531] [BASEAPP] [INFO] Decoded BaseApp channel datagrams with baseapp-session cipher
+[2026-11-26 23:13:39.532] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 50000): len=27, flags=0x0058, seq=0, reliable=True
+[2026-11-26 23:13:39.533] [BASEAPP] [DEBUG] ACKed client reliable packet seq=0 -> ('127.0.0.1', 50000)
+[2026-11-26 23:13:39.534] [BASEAPP] [INFO] Pushed createBasePlayer: EID=0x01000001, Type=0x13, stream_len=0B -> ('127.0.0.1', 50000)
+[2026-11-26 23:13:39.535] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 50000): len=32, prefix=d10ea271c5531769
+[2026-11-26 23:13:39.536] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 50000): len=27, flags=0x0058, seq=1, reliable=True
+[2026-11-26 23:13:39.536] [BASEAPP] [DEBUG] ACKed client reliable packet seq=1 -> ('127.0.0.1', 50000)
+[2026-11-26 23:13:39.537] [BASEAPP] [INFO] Pushed createBasePlayer: EID=0x01000002, Type=0x14, stream_len=0B -> ('127.0.0.1', 50000)
+[2026-11-26 23:13:39.538] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 50000): len=32, prefix=fa8cd10e4abde83e
+[2026-11-26 23:13:39.539] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 50000): len=27, flags=0x0058, seq=2, reliable=True
+[2026-11-26 23:13:39.539] [BASEAPP] [DEBUG] ACKed client reliable packet seq=2 -> ('127.0.0.1', 50000)
+[2026-11-26 23:13:39.540] [BASEAPP] [INFO] Pushed Account.onLogin(0, '') -> ('127.0.0.1', 50000)
+[2026-11-26 23:13:39.541] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 50000): len=32, prefix=30da656f72561e22
+[2026-11-26 23:13:39.544] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 50000): len=27, flags=0x0058, seq=3, reliable=True
+[2026-11-26 23:13:39.545] [BASEAPP] [DEBUG] ACKed client reliable packet seq=3 -> ('127.0.0.1', 50000)
+[2026-11-26 23:13:39.548] [BASEAPP] [INFO] Pushed createBasePlayer: EID=0x01000003, Type=0x15, stream_len=516B -> ('127.0.0.1', 50000)
+[2026-11-26 23:13:39.549] [BASEAPP] [INFO] Pushed Avatar entity into active world -> ('127.0.0.1', 50000)
+[2026-11-26 23:13:39.555] [BASEAPP] [INFO] BaseApp cipher mode: outbound=bfctx, inbound=session/baseapp-session/bfctx fallback
+[2026-11-26 23:13:39.557] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 50000): len=32, prefix=5b962cd6c9fc2a73
+[2026-11-26 23:13:39.560] [BASEAPP] [INFO] Loaded active session cipher with key 311bd10b
+[2026-11-26 23:13:39.560] [BASEAPP] [INFO] Decoded BaseApp channel datagrams with baseapp-session cipher
+[2026-11-26 23:13:39.561] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 50000): len=27, flags=0x0058, seq=0, reliable=True
+[2026-11-26 23:13:39.562] [BASEAPP] [DEBUG] ACKed client reliable packet seq=0 -> ('127.0.0.1', 50000)
+[2026-11-26 23:13:39.563] [BASEAPP] [INFO] Pushed createBasePlayer: EID=0x01000001, Type=0x13, stream_len=0B -> ('127.0.0.1', 50000)
+[2026-11-26 23:13:39.567] [BASEAPP] [INFO] BaseApp cipher mode: outbound=bfctx, inbound=session/baseapp-session/bfctx fallback
+[2026-11-26 23:13:39.567] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 50000): len=32, prefix=01555f919760a340
+[2026-11-26 23:13:39.568] [BASEAPP] [INFO] Loaded active session cipher with key 311bd10b
+[2026-11-26 23:13:39.568] [BASEAPP] [INFO] Decoded BaseApp channel datagrams with bfctx cipher
+[2026-11-26 23:13:39.569] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 50000): len=27, flags=0x0058, seq=0, reliable=True
+[2026-11-26 23:13:39.569] [BASEAPP] [DEBUG] ACKed client reliable packet seq=0 -> ('127.0.0.1', 50000)
+[2026-11-26 23:13:39.570] [BASEAPP] [INFO] Pushed createBasePlayer: EID=0x01000001, Type=0x13, stream_len=0B -> ('127.0.0.1', 50000)
+[2026-11-26 23:13:39.574] [BASEAPP] [INFO] BaseApp cipher mode: outbound=bfctx, inbound=session/baseapp-session/bfctx fallback
+[2026-11-26 23:13:39.574] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 50000): len=9, prefix=0100000000485a01
+[2026-11-26 23:13:39.574] [BASEAPP] [INFO] Received BaseApp initial login request from ('127.0.0.1', 50000), replyID=88648
+[2026-11-26 23:13:39.576] [BASEAPP] [INFO] Loaded active session cipher with key 311bd10b
+[2026-11-26 23:13:39.576] [BASEAPP] [INFO] Sent BaseApp login reply (16B, replyID=88648) to ('127.0.0.1', 50000)
+[2026-11-26 23:13:39.577] [BASEAPP] [INFO] Decoded BaseApp channel datagrams with session cipher
+[2026-11-26 23:13:39.581] [BASEAPP] [INFO] BaseApp cipher mode: outbound=bfctx, inbound=session/baseapp-session/bfctx fallback
+[2026-11-26 23:13:39.581] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 50000): len=32, prefix=d5b62270b7163dc5
+[2026-11-26 23:13:39.582] [BASEAPP] [INFO] Loaded active session cipher with key 311bd10b
+[2026-11-26 23:13:39.582] [BASEAPP] [INFO] Decoded BaseApp channel datagrams with session cipher
+[2026-11-26 23:13:39.584] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 50000): len=27, flags=0x0058, seq=0, reliable=True
+[2026-11-26 23:13:39.584] [BASEAPP] [DEBUG] ACKed client reliable packet seq=0 -> ('127.0.0.1', 50000)
+[2026-11-26 23:13:39.585] [BASEAPP] [INFO] Pushed createBasePlayer: EID=0x01000001, Type=0x13, stream_len=0B -> ('127.0.0.1', 50000)
+[2026-11-26 23:13:39.589] [BASEAPP] [INFO] BaseApp cipher mode: outbound=session, inbound=session/baseapp-session/bfctx fallback
+[2026-11-26 23:13:39.589] [BASEAPP] [INFO] Loaded active session cipher with key 311bd10b
+[2026-11-26 23:13:39.590] [BASEAPP] [INFO] Decoded BaseApp channel datagrams with session cipher
+[2026-11-26 23:13:39.594] [BASEAPP] [INFO] BaseApp cipher mode: outbound=bfctx, inbound=session/baseapp-session/bfctx fallback
+[2026-11-26 23:13:39.594] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 50000): len=24, prefix=dda395dcbb8d4215
+[2026-11-26 23:13:39.594] [BASEAPP] [INFO] Loaded active session cipher with key 311bd10b
+[2026-11-26 23:13:39.595] [BASEAPP] [INFO] Decoded BaseApp channel datagrams with bfctx cipher
+[2026-11-26 23:13:39.595] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 50000): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:13:46.887] [BASEAPP] [INFO] BaseApp cipher mode: outbound=bfctx, inbound=session/baseapp-session/bfctx fallback
+[2026-11-26 23:13:46.888] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 50000): len=32, prefix=5b962cd6c9fc2a73
+[2026-11-26 23:13:46.889] [BASEAPP] [INFO] Loaded active session cipher with key 311bd10b
+[2026-11-26 23:13:46.890] [BASEAPP] [INFO] Decoded BaseApp channel datagrams with baseapp-session cipher
+[2026-11-26 23:13:46.890] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 50000): len=27, flags=0x0058, seq=0, reliable=True
+[2026-11-26 23:13:46.890] [BASEAPP] [DEBUG] ACKed client reliable packet seq=0 -> ('127.0.0.1', 50000)
+[2026-11-26 23:13:46.891] [BASEAPP] [INFO] Pushed createBasePlayer: EID=0x01000001, Type=0x13, stream_len=0B -> ('127.0.0.1', 50000)
+[2026-11-26 23:13:46.892] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 50000): len=32, prefix=d10ea271c5531769
+[2026-11-26 23:13:46.892] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 50000): len=27, flags=0x0058, seq=1, reliable=True
+[2026-11-26 23:13:46.893] [BASEAPP] [DEBUG] ACKed client reliable packet seq=1 -> ('127.0.0.1', 50000)
+[2026-11-26 23:13:46.893] [BASEAPP] [INFO] Pushed createBasePlayer: EID=0x01000002, Type=0x14, stream_len=0B -> ('127.0.0.1', 50000)
+[2026-11-26 23:13:46.894] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 50000): len=32, prefix=fa8cd10e4abde83e
+[2026-11-26 23:13:46.894] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 50000): len=27, flags=0x0058, seq=2, reliable=True
+[2026-11-26 23:13:46.895] [BASEAPP] [DEBUG] ACKed client reliable packet seq=2 -> ('127.0.0.1', 50000)
+[2026-11-26 23:13:46.895] [BASEAPP] [INFO] Pushed Account.onLogin(0, '') -> ('127.0.0.1', 50000)
+[2026-11-26 23:13:46.895] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 50000): len=32, prefix=30da656f72561e22
+[2026-11-26 23:13:46.896] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 50000): len=27, flags=0x0058, seq=3, reliable=True
+[2026-11-26 23:13:46.896] [BASEAPP] [DEBUG] ACKed client reliable packet seq=3 -> ('127.0.0.1', 50000)
+[2026-11-26 23:13:46.900] [BASEAPP] [INFO] Pushed createBasePlayer: EID=0x01000003, Type=0x15, stream_len=516B -> ('127.0.0.1', 50000)
+[2026-11-26 23:13:46.901] [BASEAPP] [INFO] Pushed Avatar entity into active world -> ('127.0.0.1', 50000)
+[2026-11-26 23:13:46.906] [BASEAPP] [INFO] BaseApp cipher mode: outbound=bfctx, inbound=session/baseapp-session/bfctx fallback
+[2026-11-26 23:13:46.906] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 50000): len=32, prefix=5b962cd6c9fc2a73
+[2026-11-26 23:13:46.908] [BASEAPP] [INFO] Loaded active session cipher with key 311bd10b
+[2026-11-26 23:13:46.908] [BASEAPP] [INFO] Decoded BaseApp channel datagrams with baseapp-session cipher
+[2026-11-26 23:13:46.909] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 50000): len=27, flags=0x0058, seq=0, reliable=True
+[2026-11-26 23:13:46.909] [BASEAPP] [DEBUG] ACKed client reliable packet seq=0 -> ('127.0.0.1', 50000)
+[2026-11-26 23:13:46.910] [BASEAPP] [INFO] Pushed createBasePlayer: EID=0x01000001, Type=0x13, stream_len=0B -> ('127.0.0.1', 50000)
+[2026-11-26 23:13:46.913] [BASEAPP] [INFO] BaseApp cipher mode: outbound=bfctx, inbound=session/baseapp-session/bfctx fallback
+[2026-11-26 23:13:46.914] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 50000): len=32, prefix=01555f919760a340
+[2026-11-26 23:13:46.915] [BASEAPP] [INFO] Loaded active session cipher with key 311bd10b
+[2026-11-26 23:13:46.915] [BASEAPP] [INFO] Decoded BaseApp channel datagrams with bfctx cipher
+[2026-11-26 23:13:46.916] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 50000): len=27, flags=0x0058, seq=0, reliable=True
+[2026-11-26 23:13:46.916] [BASEAPP] [DEBUG] ACKed client reliable packet seq=0 -> ('127.0.0.1', 50000)
+[2026-11-26 23:13:46.917] [BASEAPP] [INFO] Pushed createBasePlayer: EID=0x01000001, Type=0x13, stream_len=0B -> ('127.0.0.1', 50000)
+[2026-11-26 23:13:46.922] [BASEAPP] [INFO] BaseApp cipher mode: outbound=bfctx, inbound=session/baseapp-session/bfctx fallback
+[2026-11-26 23:13:46.922] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 50000): len=9, prefix=0100000000485a01
+[2026-11-26 23:13:46.922] [BASEAPP] [INFO] Received BaseApp initial login request from ('127.0.0.1', 50000), replyID=88648
+[2026-11-26 23:13:46.923] [BASEAPP] [INFO] Loaded active session cipher with key 311bd10b
+[2026-11-26 23:13:46.923] [BASEAPP] [INFO] Sent BaseApp login reply (16B, replyID=88648) to ('127.0.0.1', 50000)
+[2026-11-26 23:13:46.924] [BASEAPP] [INFO] Decoded BaseApp channel datagrams with session cipher
+[2026-11-26 23:13:46.928] [BASEAPP] [INFO] BaseApp cipher mode: outbound=bfctx, inbound=session/baseapp-session/bfctx fallback
+[2026-11-26 23:13:46.929] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 50000): len=32, prefix=d5b62270b7163dc5
+[2026-11-26 23:13:46.929] [BASEAPP] [INFO] Loaded active session cipher with key 311bd10b
+[2026-11-26 23:13:46.929] [BASEAPP] [INFO] Decoded BaseApp channel datagrams with session cipher
+[2026-11-26 23:13:46.930] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 50000): len=27, flags=0x0058, seq=0, reliable=True
+[2026-11-26 23:13:46.930] [BASEAPP] [DEBUG] ACKed client reliable packet seq=0 -> ('127.0.0.1', 50000)
+[2026-11-26 23:13:46.930] [BASEAPP] [INFO] Pushed createBasePlayer: EID=0x01000001, Type=0x13, stream_len=0B -> ('127.0.0.1', 50000)
+[2026-11-26 23:13:46.935] [BASEAPP] [INFO] BaseApp cipher mode: outbound=session, inbound=session/baseapp-session/bfctx fallback
+[2026-11-26 23:13:46.935] [BASEAPP] [INFO] Loaded active session cipher with key 311bd10b
+[2026-11-26 23:13:46.936] [BASEAPP] [INFO] Decoded BaseApp channel datagrams with session cipher
+[2026-11-26 23:13:46.940] [BASEAPP] [INFO] BaseApp cipher mode: outbound=bfctx, inbound=session/baseapp-session/bfctx fallback
+[2026-11-26 23:13:46.941] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 50000): len=24, prefix=dda395dcbb8d4215
+[2026-11-26 23:13:46.941] [BASEAPP] [INFO] Loaded active session cipher with key 311bd10b
+[2026-11-26 23:13:46.942] [BASEAPP] [INFO] Decoded BaseApp channel datagrams with bfctx cipher
+[2026-11-26 23:13:46.943] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 50000): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:14:48.216] [BASEAPP] [INFO] BaseApp cipher mode: outbound=bfctx, inbound=session/baseapp-session/bfctx fallback
+[2026-11-26 23:14:48.217] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 50000): len=32, prefix=5b962cd6c9fc2a73
+[2026-11-26 23:14:48.218] [BASEAPP] [INFO] Loaded active session cipher with key 311bd10b
+[2026-11-26 23:14:48.219] [BASEAPP] [INFO] Decoded BaseApp channel datagrams with baseapp-session cipher
+[2026-11-26 23:14:48.219] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 50000): len=27, flags=0x0058, seq=0, reliable=True
+[2026-11-26 23:14:48.219] [BASEAPP] [DEBUG] ACKed client reliable packet seq=0 -> ('127.0.0.1', 50000)
+[2026-11-26 23:14:48.220] [BASEAPP] [INFO] Pushed createBasePlayer: EID=0x01000001, Type=0x13, stream_len=0B -> ('127.0.0.1', 50000)
+[2026-11-26 23:14:48.220] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 50000): len=32, prefix=d10ea271c5531769
+[2026-11-26 23:14:48.220] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 50000): len=27, flags=0x0058, seq=1, reliable=True
+[2026-11-26 23:14:48.221] [BASEAPP] [DEBUG] ACKed client reliable packet seq=1 -> ('127.0.0.1', 50000)
+[2026-11-26 23:14:48.221] [BASEAPP] [INFO] Pushed createBasePlayer: EID=0x01000002, Type=0x14, stream_len=0B -> ('127.0.0.1', 50000)
+[2026-11-26 23:14:48.221] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 50000): len=32, prefix=fa8cd10e4abde83e
+[2026-11-26 23:14:48.222] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 50000): len=27, flags=0x0058, seq=2, reliable=True
+[2026-11-26 23:14:48.222] [BASEAPP] [DEBUG] ACKed client reliable packet seq=2 -> ('127.0.0.1', 50000)
+[2026-11-26 23:14:48.222] [BASEAPP] [INFO] Pushed Account.onLogin(0, '') -> ('127.0.0.1', 50000)
+[2026-11-26 23:14:48.223] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 50000): len=32, prefix=30da656f72561e22
+[2026-11-26 23:14:48.223] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 50000): len=27, flags=0x0058, seq=3, reliable=True
+[2026-11-26 23:14:48.224] [BASEAPP] [DEBUG] ACKed client reliable packet seq=3 -> ('127.0.0.1', 50000)
+[2026-11-26 23:14:48.229] [BASEAPP] [INFO] Pushed createBasePlayer: EID=0x01000003, Type=0x15, stream_len=516B -> ('127.0.0.1', 50000)
+[2026-11-26 23:14:48.229] [BASEAPP] [INFO] Pushed Avatar entity into active world -> ('127.0.0.1', 50000)
+[2026-11-26 23:14:48.238] [BASEAPP] [INFO] BaseApp cipher mode: outbound=bfctx, inbound=session/baseapp-session/bfctx fallback
+[2026-11-26 23:14:48.239] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 50000): len=32, prefix=5b962cd6c9fc2a73
+[2026-11-26 23:14:48.247] [BASEAPP] [INFO] Loaded active session cipher with key 311bd10b
+[2026-11-26 23:14:48.248] [BASEAPP] [INFO] Decoded BaseApp channel datagrams with baseapp-session cipher
+[2026-11-26 23:14:48.248] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 50000): len=27, flags=0x0058, seq=0, reliable=True
+[2026-11-26 23:14:48.249] [BASEAPP] [DEBUG] ACKed client reliable packet seq=0 -> ('127.0.0.1', 50000)
+[2026-11-26 23:14:48.249] [BASEAPP] [INFO] Pushed createBasePlayer: EID=0x01000001, Type=0x13, stream_len=0B -> ('127.0.0.1', 50000)
+[2026-11-26 23:14:48.255] [BASEAPP] [INFO] BaseApp cipher mode: outbound=bfctx, inbound=session/baseapp-session/bfctx fallback
+[2026-11-26 23:14:48.274] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 50000): len=32, prefix=01555f919760a340
+[2026-11-26 23:14:48.279] [BASEAPP] [INFO] Loaded active session cipher with key 311bd10b
+[2026-11-26 23:14:48.287] [BASEAPP] [INFO] Decoded BaseApp channel datagrams with bfctx cipher
+[2026-11-26 23:14:48.291] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 50000): len=27, flags=0x0058, seq=0, reliable=True
+[2026-11-26 23:14:48.293] [BASEAPP] [DEBUG] ACKed client reliable packet seq=0 -> ('127.0.0.1', 50000)
+[2026-11-26 23:14:48.294] [BASEAPP] [INFO] Pushed createBasePlayer: EID=0x01000001, Type=0x13, stream_len=0B -> ('127.0.0.1', 50000)
+[2026-11-26 23:14:48.303] [BASEAPP] [INFO] BaseApp cipher mode: outbound=bfctx, inbound=session/baseapp-session/bfctx fallback
+[2026-11-26 23:14:48.304] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 50000): len=9, prefix=0100000000485a01
+[2026-11-26 23:14:48.304] [BASEAPP] [INFO] Received BaseApp initial login request from ('127.0.0.1', 50000), replyID=88648
+[2026-11-26 23:14:48.305] [BASEAPP] [INFO] Loaded active session cipher with key 311bd10b
+[2026-11-26 23:14:48.305] [BASEAPP] [INFO] Sent BaseApp login reply (16B, replyID=88648) to ('127.0.0.1', 50000)
+[2026-11-26 23:14:48.306] [BASEAPP] [INFO] Decoded BaseApp channel datagrams with session cipher
+[2026-11-26 23:14:48.321] [BASEAPP] [INFO] BaseApp cipher mode: outbound=bfctx, inbound=session/baseapp-session/bfctx fallback
+[2026-11-26 23:14:48.332] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 50000): len=32, prefix=d5b62270b7163dc5
+[2026-11-26 23:14:48.334] [BASEAPP] [INFO] Loaded active session cipher with key 311bd10b
+[2026-11-26 23:14:48.335] [BASEAPP] [INFO] Decoded BaseApp channel datagrams with session cipher
+[2026-11-26 23:14:48.335] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 50000): len=27, flags=0x0058, seq=0, reliable=True
+[2026-11-26 23:14:48.336] [BASEAPP] [DEBUG] ACKed client reliable packet seq=0 -> ('127.0.0.1', 50000)
+[2026-11-26 23:14:48.336] [BASEAPP] [INFO] Pushed createBasePlayer: EID=0x01000001, Type=0x13, stream_len=0B -> ('127.0.0.1', 50000)
+[2026-11-26 23:14:48.347] [BASEAPP] [INFO] BaseApp cipher mode: outbound=session, inbound=session/baseapp-session/bfctx fallback
+[2026-11-26 23:14:48.348] [BASEAPP] [INFO] Loaded active session cipher with key 311bd10b
+[2026-11-26 23:14:48.349] [BASEAPP] [INFO] Decoded BaseApp channel datagrams with session cipher
+[2026-11-26 23:14:48.354] [BASEAPP] [INFO] BaseApp cipher mode: outbound=bfctx, inbound=session/baseapp-session/bfctx fallback
+[2026-11-26 23:14:48.355] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 50000): len=24, prefix=dda395dcbb8d4215
+[2026-11-26 23:14:48.356] [BASEAPP] [INFO] Loaded active session cipher with key 311bd10b
+[2026-11-26 23:14:48.357] [BASEAPP] [INFO] Decoded BaseApp channel datagrams with bfctx cipher
+[2026-11-26 23:14:48.357] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 50000): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:24:13.831] [BASEAPP] [INFO] BaseApp stopped.
+[2026-11-26 23:24:17.684] [BASEAPP] [INFO] BaseApp cipher mode: outbound=bfctx, inbound=session/baseapp-session/bfctx fallback
+[2026-11-26 23:24:17.685] [BASEAPP] [INFO] Listening on UDP 0.0.0.0:20015 (BigWorld BaseApp Channel)
+[2026-11-26 23:24:36.533] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 34674): len=24, prefix=0100000b00c1bd00
+[2026-11-26 23:24:36.533] [BASEAPP] [INFO] Received BaseApp initial login request from ('127.0.0.1', 34674), replyID=48577
+[2026-11-26 23:24:36.535] [BASEAPP] [INFO] Loaded active session cipher with key 42d2bc5f
+[2026-11-26 23:24:36.536] [BASEAPP] [INFO] Sent BaseApp login reply (16B, replyID=48577) to ('127.0.0.1', 34674)
+[2026-11-26 23:24:36.564] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 34674): len=24, prefix=fc40ed3ea82ebaba
+[2026-11-26 23:24:36.565] [BASEAPP] [INFO] Decoded BaseApp channel datagrams with bfctx cipher
+[2026-11-26 23:24:36.567] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 34674): len=23, flags=0x0008, seq=None, reliable=True
+[2026-11-26 23:24:36.627] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 34674): len=32, prefix=d6cf281ea6a05d7b
+[2026-11-26 23:24:36.628] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 34674): len=27, flags=0x0058, seq=878082049, reliable=True
+[2026-11-26 23:24:36.631] [BASEAPP] [DEBUG] ACKed client reliable packet seq=878082049 -> ('127.0.0.1', 34674)
+[2026-11-26 23:24:36.632] [BASEAPP] [INFO] Pushed createBasePlayer: EID=0x01000001, Type=0x13, stream_len=0B -> ('127.0.0.1', 34674)
+[2026-11-26 23:24:36.800] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 34674): len=32, prefix=d6cf281ea6a05d7b
+[2026-11-26 23:24:36.802] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 34674): len=27, flags=0x0058, seq=878082049, reliable=True
+[2026-11-26 23:24:36.804] [BASEAPP] [DEBUG] ACKed client reliable packet seq=878082049 -> ('127.0.0.1', 34674)
+[2026-11-26 23:24:36.805] [BASEAPP] [INFO] Pushed createBasePlayer: EID=0x01000002, Type=0x14, stream_len=0B -> ('127.0.0.1', 34674)
+[2026-11-26 23:24:36.973] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 34674): len=32, prefix=d6cf281ea6a05d7b
+[2026-11-26 23:24:36.973] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 34674): len=27, flags=0x0058, seq=878082049, reliable=True
+[2026-11-26 23:24:36.974] [BASEAPP] [DEBUG] ACKed client reliable packet seq=878082049 -> ('127.0.0.1', 34674)
+[2026-11-26 23:24:36.975] [BASEAPP] [INFO] Pushed Account.onLogin(0, '') -> ('127.0.0.1', 34674)
+[2026-11-26 23:24:37.037] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 34674): len=32, prefix=2013b5aa915964d6
+[2026-11-26 23:24:37.038] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 34674): len=28, flags=0x000C, seq=None, reliable=True
+[2026-11-26 23:24:37.133] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 34674): len=32, prefix=d6cf281ea6a05d7b
+[2026-11-26 23:24:37.134] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 34674): len=27, flags=0x0058, seq=878082049, reliable=True
+[2026-11-26 23:24:37.135] [BASEAPP] [DEBUG] ACKed client reliable packet seq=878082049 -> ('127.0.0.1', 34674)
+[2026-11-26 23:24:37.139] [BASEAPP] [INFO] Pushed createBasePlayer: EID=0x01000003, Type=0x15, stream_len=516B -> ('127.0.0.1', 34674)
+[2026-11-26 23:24:37.140] [BASEAPP] [INFO] Pushed Avatar entity into active world -> ('127.0.0.1', 34674)
+[2026-11-26 23:24:37.197] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 34674): len=40, prefix=2013b5aa915964d6
+[2026-11-26 23:24:37.198] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 34674): len=32, flags=0x000C, seq=None, reliable=True
+[2026-11-26 23:24:37.306] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 34674): len=32, prefix=d6cf281ea6a05d7b
+[2026-11-26 23:24:37.307] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 34674): len=27, flags=0x0058, seq=878082049, reliable=True
+[2026-11-26 23:24:37.307] [BASEAPP] [DEBUG] ACKed client reliable packet seq=878082049 -> ('127.0.0.1', 34674)
+[2026-11-26 23:24:37.465] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 34674): len=32, prefix=d6cf281ea6a05d7b
+[2026-11-26 23:24:37.466] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 34674): len=27, flags=0x0058, seq=878082049, reliable=True
+[2026-11-26 23:24:37.467] [BASEAPP] [DEBUG] ACKed client reliable packet seq=878082049 -> ('127.0.0.1', 34674)
+[2026-11-26 23:24:37.637] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 34674): len=32, prefix=d6cf281ea6a05d7b
+[2026-11-26 23:24:37.638] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 34674): len=27, flags=0x0058, seq=878082049, reliable=True
+[2026-11-26 23:24:37.638] [BASEAPP] [DEBUG] ACKed client reliable packet seq=878082049 -> ('127.0.0.1', 34674)
+[2026-11-26 23:24:37.701] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 34674): len=40, prefix=2013b5aa915964d6
+[2026-11-26 23:24:37.702] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 34674): len=32, flags=0x000C, seq=None, reliable=True
+[2026-11-26 23:24:37.816] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 34674): len=32, prefix=d6cf281ea6a05d7b
+[2026-11-26 23:24:37.818] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 34674): len=27, flags=0x0058, seq=878082049, reliable=True
+[2026-11-26 23:24:37.820] [BASEAPP] [DEBUG] ACKed client reliable packet seq=878082049 -> ('127.0.0.1', 34674)
+[2026-11-26 23:24:41.695] [BASEAPP] [INFO] Loaded active session cipher with key 42d2bc5f
+[2026-11-26 23:24:47.698] [BASEAPP] [INFO] Loaded active session cipher with key 42d2bc5f
+[2026-11-26 23:24:53.702] [BASEAPP] [INFO] Loaded active session cipher with key 42d2bc5f
+[2026-11-26 23:24:59.706] [BASEAPP] [INFO] Loaded active session cipher with key 42d2bc5f
+[2026-11-26 23:25:05.709] [BASEAPP] [INFO] Loaded active session cipher with key 42d2bc5f
+[2026-11-26 23:33:07.690] [BASEAPP] [INFO] BaseApp cipher mode: outbound=bfctx, inbound=session/baseapp-session/bfctx fallback
+[2026-11-26 23:33:07.691] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 50000): len=32, prefix=5b962cd6c9fc2a73
+[2026-11-26 23:33:07.692] [BASEAPP] [INFO] Loaded active session cipher with key 311bd10b
+[2026-11-26 23:33:07.692] [BASEAPP] [INFO] Decoded BaseApp channel datagrams with baseapp-session cipher
+[2026-11-26 23:33:07.693] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 50000): len=27, flags=0x0058, seq=0, reliable=True
+[2026-11-26 23:33:07.695] [BASEAPP] [DEBUG] TX Mercury ACK seq=0, flags=0x000C
+[2026-11-26 23:33:07.696] [BASEAPP] [DEBUG] ACKed client reliable packet seq=0 -> ('127.0.0.1', 50000)
+[2026-11-26 23:33:07.696] [BASEAPP] [DEBUG] TX channel msgid=5, seq=0, flags=0x0058, payload_len=6
+[2026-11-26 23:33:07.697] [BASEAPP] [INFO] Pushed createBasePlayer: EID=0x01000001, Type=0x13, stream_len=0B -> ('127.0.0.1', 50000)
+[2026-11-26 23:33:07.697] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 50000): len=32, prefix=5b962cd6c9fc2a73
+[2026-11-26 23:33:07.698] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 50000): len=27, flags=0x0058, seq=1, reliable=True
+[2026-11-26 23:33:07.698] [BASEAPP] [DEBUG] TX Mercury ACK seq=1, flags=0x000C
+[2026-11-26 23:33:07.699] [BASEAPP] [DEBUG] ACKed client reliable packet seq=1 -> ('127.0.0.1', 50000)
+[2026-11-26 23:33:07.701] [BASEAPP] [DEBUG] TX channel msgid=5, seq=1, flags=0x0058, payload_len=6
+[2026-11-26 23:33:07.702] [BASEAPP] [INFO] Pushed createBasePlayer: EID=0x01000002, Type=0x14, stream_len=0B -> ('127.0.0.1', 50000)
+[2026-11-26 23:33:07.702] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 50000): len=32, prefix=5b962cd6c9fc2a73
+[2026-11-26 23:33:07.703] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 50000): len=27, flags=0x0058, seq=2, reliable=True
+[2026-11-26 23:33:07.703] [BASEAPP] [DEBUG] TX Mercury ACK seq=2, flags=0x000C
+[2026-11-26 23:33:07.704] [BASEAPP] [DEBUG] ACKed client reliable packet seq=2 -> ('127.0.0.1', 50000)
+[2026-11-26 23:33:07.704] [BASEAPP] [DEBUG] TX channel msgid=139, seq=2, flags=0x0058, payload_len=9
+[2026-11-26 23:33:07.705] [BASEAPP] [INFO] Pushed Account.onLogin(0, '') -> ('127.0.0.1', 50000)
+[2026-11-26 23:33:07.706] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 50000): len=32, prefix=5b962cd6c9fc2a73
+[2026-11-26 23:33:07.707] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 50000): len=27, flags=0x0058, seq=3, reliable=True
+[2026-11-26 23:33:07.707] [BASEAPP] [DEBUG] TX Mercury ACK seq=3, flags=0x000C
+[2026-11-26 23:33:07.708] [BASEAPP] [DEBUG] ACKed client reliable packet seq=3 -> ('127.0.0.1', 50000)
+[2026-11-26 23:33:07.713] [BASEAPP] [DEBUG] TX channel msgid=5, seq=3, flags=0x0058, payload_len=522
+[2026-11-26 23:33:07.715] [BASEAPP] [INFO] Pushed createBasePlayer: EID=0x01000003, Type=0x15, stream_len=516B -> ('127.0.0.1', 50000)
+[2026-11-26 23:33:07.716] [BASEAPP] [INFO] Pushed Avatar entity into active world -> ('127.0.0.1', 50000)
+[2026-11-26 23:33:07.721] [BASEAPP] [INFO] BaseApp cipher mode: outbound=bfctx, inbound=session/baseapp-session/bfctx fallback
+[2026-11-26 23:33:07.722] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 50000): len=32, prefix=5b962cd6c9fc2a73
+[2026-11-26 23:33:07.723] [BASEAPP] [INFO] Loaded active session cipher with key 311bd10b
+[2026-11-26 23:33:07.723] [BASEAPP] [INFO] Decoded BaseApp channel datagrams with baseapp-session cipher
+[2026-11-26 23:33:07.724] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 50000): len=27, flags=0x0058, seq=0, reliable=True
+[2026-11-26 23:33:07.724] [BASEAPP] [DEBUG] TX Mercury ACK seq=0, flags=0x000C
+[2026-11-26 23:33:07.724] [BASEAPP] [DEBUG] ACKed client reliable packet seq=0 -> ('127.0.0.1', 50000)
+[2026-11-26 23:33:07.725] [BASEAPP] [DEBUG] TX channel msgid=5, seq=0, flags=0x0058, payload_len=6
+[2026-11-26 23:33:07.725] [BASEAPP] [INFO] Pushed createBasePlayer: EID=0x01000001, Type=0x13, stream_len=0B -> ('127.0.0.1', 50000)
+[2026-11-26 23:33:07.731] [BASEAPP] [INFO] BaseApp cipher mode: outbound=bfctx, inbound=session/baseapp-session/bfctx fallback
+[2026-11-26 23:33:07.731] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 50000): len=32, prefix=01555f919760a340
+[2026-11-26 23:33:07.732] [BASEAPP] [INFO] Loaded active session cipher with key 311bd10b
+[2026-11-26 23:33:07.732] [BASEAPP] [INFO] Decoded BaseApp channel datagrams with bfctx cipher
+[2026-11-26 23:33:07.733] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 50000): len=27, flags=0x0058, seq=0, reliable=True
+[2026-11-26 23:33:07.733] [BASEAPP] [DEBUG] TX Mercury ACK seq=0, flags=0x000C
+[2026-11-26 23:33:07.734] [BASEAPP] [DEBUG] ACKed client reliable packet seq=0 -> ('127.0.0.1', 50000)
+[2026-11-26 23:33:07.734] [BASEAPP] [DEBUG] TX channel msgid=5, seq=0, flags=0x0058, payload_len=6
+[2026-11-26 23:33:07.735] [BASEAPP] [INFO] Pushed createBasePlayer: EID=0x01000001, Type=0x13, stream_len=0B -> ('127.0.0.1', 50000)
+[2026-11-26 23:33:07.738] [BASEAPP] [INFO] BaseApp cipher mode: outbound=bfctx, inbound=session/baseapp-session/bfctx fallback
+[2026-11-26 23:33:07.739] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 50000): len=9, prefix=0100000000485a01
+[2026-11-26 23:33:07.739] [BASEAPP] [INFO] Received BaseApp initial login request from ('127.0.0.1', 50000), replyID=88648
+[2026-11-26 23:33:07.739] [BASEAPP] [INFO] Loaded active session cipher with key 311bd10b
+[2026-11-26 23:33:07.740] [BASEAPP] [INFO] Sent BaseApp login reply (16B, replyID=88648) to ('127.0.0.1', 50000)
+[2026-11-26 23:33:07.740] [BASEAPP] [INFO] Decoded BaseApp channel datagrams with session cipher
+[2026-11-26 23:33:07.745] [BASEAPP] [INFO] BaseApp cipher mode: outbound=bfctx, inbound=session/baseapp-session/bfctx fallback
+[2026-11-26 23:33:07.746] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 50000): len=32, prefix=254b72d702745f84
+[2026-11-26 23:33:07.747] [BASEAPP] [INFO] Loaded active session cipher with key 311bd10b
+[2026-11-26 23:33:07.747] [BASEAPP] [INFO] Decoded BaseApp channel datagrams with bfctx cipher
+[2026-11-26 23:33:07.747] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 50000): len=28, flags=0x000C, seq=None, reliable=False
+[2026-11-26 23:33:07.748] [BASEAPP] [DEBUG] RX Mercury ACKs from ('127.0.0.1', 50000): [0]
+[2026-11-26 23:33:07.748] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 50000): len=40, prefix=254b72d702745f84
+[2026-11-26 23:33:07.749] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 50000): len=32, flags=0x000C, seq=None, reliable=False
+[2026-11-26 23:33:07.749] [BASEAPP] [DEBUG] RX Mercury ACKs from ('127.0.0.1', 50000): [0]
+[2026-11-26 23:33:07.754] [BASEAPP] [INFO] BaseApp cipher mode: outbound=bfctx, inbound=session/baseapp-session/bfctx fallback
+[2026-11-26 23:33:07.754] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 50000): len=32, prefix=01555f919760a340
+[2026-11-26 23:33:07.755] [BASEAPP] [INFO] Loaded active session cipher with key 311bd10b
+[2026-11-26 23:33:07.755] [BASEAPP] [INFO] Decoded BaseApp channel datagrams with bfctx cipher
+[2026-11-26 23:33:07.755] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 50000): len=27, flags=0x0058, seq=0, reliable=True
+[2026-11-26 23:33:07.756] [BASEAPP] [DEBUG] TX Mercury ACK seq=0, flags=0x000C
+[2026-11-26 23:33:07.756] [BASEAPP] [DEBUG] ACKed client reliable packet seq=0 -> ('127.0.0.1', 50000)
+[2026-11-26 23:33:07.756] [BASEAPP] [DEBUG] TX channel msgid=5, seq=0, flags=0x0058, payload_len=6
+[2026-11-26 23:33:07.756] [BASEAPP] [INFO] Pushed createBasePlayer: EID=0x01000001, Type=0x13, stream_len=0B -> ('127.0.0.1', 50000)
+[2026-11-26 23:33:07.757] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 50000): len=32, prefix=01555f919760a340
+[2026-11-26 23:33:07.757] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 50000): len=27, flags=0x0058, seq=0, reliable=True
+[2026-11-26 23:33:07.757] [BASEAPP] [DEBUG] TX Mercury ACK seq=0, flags=0x000C
+[2026-11-26 23:33:07.758] [BASEAPP] [DEBUG] ACKed client reliable packet seq=0 -> ('127.0.0.1', 50000)
+[2026-11-26 23:33:07.758] [BASEAPP] [DEBUG] Ignoring retransmitted client sequence 0 from ('127.0.0.1', 50000)
+[2026-11-26 23:33:07.762] [BASEAPP] [INFO] BaseApp cipher mode: outbound=bfctx, inbound=session/baseapp-session/bfctx fallback
+[2026-11-26 23:33:07.762] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 50000): len=32, prefix=217106fc8da813f9
+[2026-11-26 23:33:07.763] [BASEAPP] [INFO] Loaded active session cipher with key 311bd10b
+[2026-11-26 23:33:07.763] [BASEAPP] [INFO] Decoded BaseApp channel datagrams with session cipher
+[2026-11-26 23:33:07.763] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 50000): len=27, flags=0x0058, seq=0, reliable=True
+[2026-11-26 23:33:07.764] [BASEAPP] [DEBUG] TX Mercury ACK seq=0, flags=0x000C
+[2026-11-26 23:33:07.764] [BASEAPP] [DEBUG] ACKed client reliable packet seq=0 -> ('127.0.0.1', 50000)
+[2026-11-26 23:33:07.764] [BASEAPP] [DEBUG] TX channel msgid=5, seq=0, flags=0x0058, payload_len=6
+[2026-11-26 23:33:07.765] [BASEAPP] [INFO] Pushed createBasePlayer: EID=0x01000001, Type=0x13, stream_len=0B -> ('127.0.0.1', 50000)
+[2026-11-26 23:33:07.768] [BASEAPP] [INFO] BaseApp cipher mode: outbound=session, inbound=session/baseapp-session/bfctx fallback
+[2026-11-26 23:33:07.769] [BASEAPP] [INFO] Loaded active session cipher with key 311bd10b
+[2026-11-26 23:33:07.769] [BASEAPP] [INFO] Decoded BaseApp channel datagrams with session cipher
+[2026-11-26 23:33:07.773] [BASEAPP] [INFO] BaseApp cipher mode: outbound=bfctx, inbound=session/baseapp-session/bfctx fallback
+[2026-11-26 23:33:07.774] [BASEAPP] [DEBUG] RX BaseApp UDP datagram from ('127.0.0.1', 50000): len=24, prefix=dda395dcbb8d4215
+[2026-11-26 23:33:07.774] [BASEAPP] [INFO] Loaded active session cipher with key 311bd10b
+[2026-11-26 23:33:07.775] [BASEAPP] [INFO] Decoded BaseApp channel datagrams with bfctx cipher
+[2026-11-26 23:33:07.775] [BASEAPP] [DEBUG] RX Channel packet from ('127.0.0.1', 50000): len=23, flags=0x0008, seq=None, reliable=False
+[2026-11-26 23:42:40.819] [BASEAPP] [INFO] BaseApp stopped.

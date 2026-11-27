@@ -1,0 +1,5 @@
+[167d3c83] player/logic_ctrls/PlayerAvatarController.py :: <module>.PlayerAvatarController  (target=canJump names_hit=True lit_hit=False)
+[167d3c83] player/logic_ctrls/PlayerAvatarController.py :: <module>.PlayerAvatarController.canJump  (target=canJump names_hit=True lit_hit=False)
+[70d77223] player/state_machine/PlayerState.py :: <module>.PlayerNormal.onTrigger  (target=canJump names_hit=True lit_hit=False)
+[c2fa75c8] helpers/move_unit.py :: <module>.MoveUnit  (target=canJump names_hit=True lit_hit=False)
+[c2fa75c8] helpers/move_unit.py :: <module>.MoveUnit.jumpingCor  (target=canJump names_hit=True lit_hit=False)

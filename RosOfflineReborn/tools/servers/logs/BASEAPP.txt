@@ -1,0 +1,58 @@
+======================================================================
+RoS/NeoX BASEAPP server -- UDP bind 127.0.0.1:20015 advertise=127.0.0.1:20015  (reply variant 0, bfctx=loaded)
+[BASEAPP] RUN-MARKER LOGIN-STAGE5-20260718-A
+[BASEAPP] config: key_mode=sess len=16 push=1 stage=5 repeat=1 on_reliable=1 width=2 athlete=0 keepalive=1.0
+======================================================================
+[*] killed stale 20868 holding :20015
+[BASEAPP] listening UDP 127.0.0.1:20015 advertise=127.0.0.1:20015
+[BASEAPP] keepalive ack every 1.0s to the active connection
+
+[BASEAPP] LOGIN REQUEST from ('127.0.0.1', 21120): flags=0x0001 msgid=0x00 len=11 replyID=107329 nro=0 footer=2
+           payload: 00 00 00 00 01 00 00 00 14 00 00
+           -> SENT reply (16 bytes, attempt 1, default inner=0x0008 enc=plain key=sess): 9ed3caa7a5eae6c4264deb8a4e081f39
+           (watch: client STOPS retrying replyID=107329 => MATCHED; keeps retrying => rejected)
+
+[BASEAPP] LOGIN REQUEST from ('127.0.0.1', 21120): flags=0x0001 msgid=0x00 len=11 replyID=107330 nro=0 footer=2
+           payload: 00 00 00 00 02 00 00 00 14 00 00
+           -> SENT reply (16 bytes, attempt 2, default inner=0x0008 enc=plain key=sess): fa619d02a10b64d855f397e14a2647fa
+           (watch: client STOPS retrying replyID=107330 => MATCHED; keeps retrying => rejected)
+
+[BASEAPP] LOGIN REQUEST from ('127.0.0.1', 21120): flags=0x0001 msgid=0x00 len=11 replyID=107331 nro=0 footer=2
+           payload: 00 00 00 00 03 00 00 00 14 00 00
+           -> SENT reply (16 bytes, attempt 3, default inner=0x0008 enc=plain key=sess): b961c06043181d72ff024fc0e96dd56e
+           (watch: client STOPS retrying replyID=107331 => MATCHED; keeps retrying => rejected)
+
+[BASEAPP] LOGIN REQUEST from ('127.0.0.1', 21120): flags=0x0001 msgid=0x00 len=11 replyID=107332 nro=0 footer=2
+           payload: 00 00 00 00 04 00 00 00 14 00 00
+           -> SENT reply (16 bytes, attempt 4, default inner=0x0008 enc=plain key=sess): 86db21f8ef914bfb50433b944b554741
+           (watch: client STOPS retrying replyID=107332 => MATCHED; keeps retrying => rejected)
+
+[BASEAPP] LOGIN REQUEST from ('127.0.0.1', 21120): flags=0x0001 msgid=0x00 len=11 replyID=107333 nro=0 footer=2
+           payload: 00 00 00 00 05 00 00 00 14 00 00
+           -> SENT reply (16 bytes, attempt 5, default inner=0x0008 enc=plain key=sess): fb293beefc2ea47c0e44036b2684b4ca
+           (watch: client STOPS retrying replyID=107333 => MATCHED; keeps retrying => rejected)
+
+[BASEAPP] LOGIN REQUEST from ('127.0.0.1', 21120): flags=0x0001 msgid=0x00 len=11 replyID=107334 nro=0 footer=2
+           payload: 00 00 00 00 06 00 00 00 14 00 00
+           -> SENT reply (16 bytes, attempt 6, default inner=0x0008 enc=plain key=sess): 5f61460c0d6038069bc7b921140d12cc
+           (watch: client STOPS retrying replyID=107334 => MATCHED; keeps retrying => rejected)
+
+[BASEAPP] LOGIN REQUEST from ('127.0.0.1', 21120): flags=0x0001 msgid=0x00 len=11 replyID=107335 nro=0 footer=2
+           payload: 00 00 00 00 07 00 00 00 14 00 00
+           -> SENT reply (16 bytes, attempt 7, default inner=0x0008 enc=plain key=sess): a1e9384ecd985376c57c37095dca8313
+           (watch: client STOPS retrying replyID=107335 => MATCHED; keeps retrying => rejected)
+
+[BASEAPP] LOGIN REQUEST from ('127.0.0.1', 21120): flags=0x0001 msgid=0x00 len=11 replyID=107336 nro=0 footer=2
+           payload: 00 00 00 00 08 00 00 00 14 00 00
+           -> SENT reply (16 bytes, attempt 8, default inner=0x0008 enc=plain key=sess): 93bd3515379eb02e41cd67e6b22c2e85
+           (watch: client STOPS retrying replyID=107336 => MATCHED; keeps retrying => rejected)
+
+[BASEAPP] LOGIN REQUEST from ('127.0.0.1', 21120): flags=0x0001 msgid=0x00 len=11 replyID=107337 nro=0 footer=2
+           payload: 00 00 00 00 09 00 00 00 14 00 00
+           -> SENT reply (16 bytes, attempt 9, default inner=0x0008 enc=plain key=sess): 7ca7554462b286b8684155ce1a472bc1
+           (watch: client STOPS retrying replyID=107337 => MATCHED; keeps retrying => rejected)
+
+[BASEAPP] LOGIN REQUEST from ('127.0.0.1', 21120): flags=0x0001 msgid=0x00 len=11 replyID=107338 nro=0 footer=2
+           payload: 00 00 00 00 0a 00 00 00 14 00 00
+           -> SENT reply (16 bytes, attempt 10, default inner=0x0008 enc=plain key=sess): d5eac37950f70a30a7ec68f5c6113d65
+           (watch: client STOPS retrying replyID=107338 => MATCHED; keeps retrying => rejected)

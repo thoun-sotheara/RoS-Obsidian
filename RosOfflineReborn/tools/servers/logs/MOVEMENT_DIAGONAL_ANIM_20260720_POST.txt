@@ -1,0 +1,7 @@
+﻿PROBLEM-009 post-fix diagonal animation switch evidence
+BCHAR [fallback anim switch state=0:idle:hand clip='hand_stand_idle' basis=state input=(-1.0, -1.0) localVel=(0.0, 0.0)]
+BCHAR [fallback anim switch state=0:back:hand clip='hand_stand_move_back' basis=localVel input=(-1.0, -1.0) localVel=(-553.9072133782354, -553.8984585663866)]
+BCHAR [fallback anim switch state=0:left:hand clip='hand_stand_move_left' basis=localVel input=(-1.0, -1.0) localVel=(-64.42684544107803, -61.70285143282038)]
+BCHAR [fallback anim switch state=0:back:hand clip='hand_stand_move_back' basis=localVel input=(1.0, -1.0) localVel=(22.17422581404523, -22.183652425143983)]
+BCHAR [fallback anim switch state=0:back:hand clip='hand_stand_move_back' basis=localVel input=(-1.0, -1.0) localVel=(-31.80247340353712, -31.792576213326804)]
+BCHAR [fallback anim switch state=0:back:hand clip='hand_stand_move_back' basis=localVel input=(1.0, -1.0) localVel=(48.672980314672294, -48.66653463689473)]

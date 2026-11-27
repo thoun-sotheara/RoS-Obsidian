@@ -1,0 +1,820 @@
+################################################################
+# MODULE: D:/h45na/pc_tmp/publish/script\ui\UIMain.py   (sig 45840296)
+################################################################
+== <module> ==
+  refs: libclaudia, Application, Behaviour, MessageHandler, MessageArgs, Integer, WaitForSeconds, Widget, TouchPhase, WidgetTouchBinding, BtnAudioType, AudioClip, Input, NeoXKey, AnimateWidget, AnimateWidgetRenderer, Camera, Vector3, CanvasManager, GameObject, Mathf, Vector2, game3d, BigWorld, ccui, cc, Globals, sys, random, ui.UIConst, UIZOrderEnum, UITypeEnum, UIRedHintEnum, UIVideoAdUnitEnum, ui.outgame.UIAdvertisementBanner, UIAdvertisementBanner, ui.outgame.UIFreeTreasureChest, UIFreeTreasureChest, ui.outgame.UIMainDailyActivity, UIMainDailyActivity, shared, legacyProperties, chat, friendshipRedpoint, dtsActivity, activityRedPoint, UIBase, UIPanel, client_utils, const, errtxt, ClientConsts, switches, helpers.AsyncLoader, AsyncDressLoader, helpers.SocialMediaInviteTeamMgr, SocialMediaInviteTeamMgr, helpers.ConnectMonitor, ConnectMonitor, rank_utils, utils, time, os, json, rc, shared_const, Athlete, PlayerAthlete, shared.shared_const, ChannelLoginInfoEnum, ServiceAPI, downloader.patcher.Patcher, PatcherStatus, downloader.patcher.PError, PatcherErrorCode, helpers, DCTool, maps_utils, BigMapDownloader, f4logging, elkLogging, SocialMediaInviteEventEnum, decorators, need_online, helpers.FBLiveMgr, FBLiveMgr, ui.UINationalityEntrance, getNationalityPngByKey, tables, meethttp, _g89na_trans, UI_TITLES, MEMBER_NUM_TO_MODE_NUM, NUM_TO_MODE_STR, posToDataId, NONE_STATE, CAN_START, CAN_READY, CAN_CANCEL_READY, ICON_GOLD_BATTLE_RED_POINT, ICON_BIG_MAP_RED_POINT, UIMain, UIModes, UIBeginGame, dataIdToAniID, SpringFestival, DebugCheat, createGO
+  literals: bab2493e2b217e353df4fc1771ee5ec4 | 454d2eb815391fb41d4cdd80b4ba3cee | 2 | f31c49b741ff322828782c276eecda3f | 3 | 60bf9aa9b746d56f8fbbee1b4d0b2b38 | 4 | 7ffcbb12b8c31c937712e624bef58af1 | 5 | solo | dual | quad | five | img_jjmode_01.png | 8kmap/icon_xinditu.png | UIMain | UIModes | UIBeginGame | SpringFestival | DebugCheat
+  == <module>.UIMain ==
+    refs: __name__, __module__, widget_ui_path, Integer, UIZOrderEnum, UI_ZORDER_PANEL_MAIN, ui_zorder, UITypeEnum, UI_TYPE_PANEL_MAIN_RESIDENT, ui_type, None, BtnAudioType, Default, HallGeneral, False, True, HallStore, Light, HallQuest, btn_func_list, need_bigworld_player, Awake, Start, addHallGamepadEventListener, removeHallGamepadEventListener, OnDestroy, MessageHandler, OnWindowResize, property, player, scene, is_matching, is_leader, _real_leader, all_ready, members_num, posInTeamUI, _get_ui, setOccupationButtenVisible, initMemberInfoPosition, refreshQuickMessage, refreshCommanderNode, Empty, _bind, checkVnInfo, on_enter, countDownChongding, _init_profile, _init_share_entry, _set_profile_avatar, _set_profile_nickname, lerp_upper_entries, rearrange_upper_inner_panels, updateProfileAvatar, update_share_hint, _on_before_share, _on_before_hall_share, _on_after_snapshot, onMainShareEvent, onGroupShareEvent, onProfileEvent, doProfileEvent, onGiftExchangeEvent, onCheckSocialAppInvitations, checkSocialAppInvitations, onCheckSocialAddFriend, checkSocialAddFriend, need_online, refreshWelfareBtn, refreshLimitWelfareBtn, resetSurveyBtnState, hideLive, showRedPoint, setRedPoint, writeShare, getIsShare, _play_bgm, onFormTeam, onUnformTeam, onEnterTeam, onLeaveTeam, _show_entries, getH45NASurveyUrl, onDtsSurveyBtnEvent, onAssistantBtnEvent, webViewCallBack, onMatchModeChange, onMatchRandomChange, onClickActivityValentine, onPersonalCostumeShare, on_leave, _on_widget_destroy, _init_ui_widgets, _init_ui_visibilities, _init_self_ui, onHuiliuEvent, onCloseHuiliuEvent, updateSelfNationality, _refresh_ui_leader, _refresh_auto_match, _refresh_members, onGetFriendList, onAddFriend, onDelFriend, onGetOnlineStatus, _display_members, _display_self, _getMemberCharacterType, _refresh_third_player_model, _refresh_third_player_model_recreate, needShowHuiliuGoldIcon, _init_member_operation, _bind_operation_button, onNewMemberIn, _display_member_info, updateMemberNationlity, _delay_show_info, _display_member_model, _init_self_model, _init_model_state, _play_shuffle, _resume_idle, _set_buttons_when_match, _on_matching, _on_match_canceled, _on_match_succeed, _clear_models, _hide_operations, _show_op, _show_all, prepare_share_visibility, refreshGoldBattlePayVisibility, setModelVisible, setMainModelVisible, resetMainModel, showRedBadge, refreshGoldBattleRedPoint, refreshNewModeRedPointVisible, refreshNewModeRedPointTexture, refreshMemberGoldBattleInfo, refreshSelfGoldBattleInfo, hideAll, displayAll, onMemberUpdate, onLeaderChange, onMemberReadyChange, checkAllReady, onMemberInWorldChange, onMemberNicknameChange, onMemberIdentifyTagIDChange, onIdentifyTagChange, onMatching, onInviteFriendEvent, onBtnCCLiveTouch, onSpiritClick, onSettingClick, onRandomMatchStateChange, onAutoMatchStateChange, onReturnEvent, onFriendEvent, onKickMember, onAssignLeader, onAddFriendClick, onModelClick, onMaskClick, onActivitiesPressEvent, onChangeClothesPressEvent, onMallEvent, onCompetitionEvent, onRankEvent, refreshFriendOnline, onBtnCCVoice, onBtnCCVoiceLis, onCCVoiceLogin, onBtnQuickMessage, onQuickMsgBackGroundTouched, quickTeamMessage, setQuickMsgListVisible, onSetMute, onSetTalk, onWelfareBtnClicked, onLimitWelfareBtnClicked, onEnterQuest, onClickGiveBtnEvent, onChooseCareer, onNickNameChange, refreshHallColorMotor, onQueryAssistantRedPoint, onSelectAssistant, onUpdateOccupation, onFPSDLCDownloadBtnEvent, startFPSDLCBreakPointResume, queryFPSDownloadState, refreshFPSDownloadStatus, setFPSModeCanUseState, beginDownloadFPSDLC, pauseDownloadFPSDLC, resumeDownloadFPSDLC, requestResumeDownloadFPSDLC, onSetMatchFPSMode, resumeDownloader, doStartDCTool, setFPSDLCDownloadPanelVisible, convertByteToMByte
+    literals: ui/out_game/ui_main_v2/csd/MainScene.csb | anchor-upper-right/return | path | onReturnEvent | func | user_data | audio_type | anchor-middle-left/entry/friend | onFriendEvent | anchor-auto-match/auto-match/state-on | onAutoMatchStateChange | turn-on | anchor-auto-match/auto-match/state-off | anchor-auto-match/random-match/state-on | onRandomMatchStateChange | anchor-auto-match/random-match/state-off | anchor-middle-left/entry/activities | onActivitiesPressEvent | anchor-middle-left/entry/change_clothes | onChangeClothesPressEvent | anchor-middle-left/entry/rank | onRankEvent | anchor-middle-left/entry/mall | onMallEvent | anchor-middle-left/entry/competition | onCompetitionEvent | anchor-upper-right/top-navigator/btn_cclive | onBtnCCLiveTouch | anchor-upper-right/top-navigator/setting | onSettingClick | anchor-upper-right/top-navigator/spirit | onSpiritClick | anchor-upper-right/top-navigator/gift | onGiftExchangeEvent | anchor-upper-right/top-navigator/survey | onDtsSurveyBtnEvent | anchor-upper-right/top-navigator/assistant | onAssistantBtnEvent | anchor-upper-right/invite | onInviteFriendEvent | anchor-bottom-left/chat/btn_ccvoice | onBtnCCVoice | anchor-bottom-left/chat/btn_ccvoice_lis | onBtnCCVoiceLis | anchor-bottom-left/chat/btn_quick_message | onBtnQuickMessage | anchor-upper-right/common-entry/welfare | onWelfareBtnClicked | anchor-upper-right/common-entry/limit-welfare | onLimitWelfareBtnClicked | anchor-upper-right/common-entry/share/b-share | onMainShareEvent | anchor-upper-left/groupphoto_share/share | onGroupShareEvent | anchor-upper-left/btn_quest | onEnterQuest | anchor-upper-left/profile | onProfileEvent | anchor-upper-right/common-entry/activity_valentine_full | onClickActivityValentine | anchor-center/member-1/player-info/b-share | onPersonalCostumeShare | anchor-center/member-1/player-info/occupation | onChooseCareer | anchor-upper-left/fpsDLC/bg | onFPSDLCDownloadBtnEvent | anchor-middle-left/commander/commander_btn | onCommanderBtnEvent
+    == <module>.UIMain.Awake ==
+      refs: super, UIMain, Awake, Refresh, initMemberInfoPosition, None, _hallGamepadEventListener, models, _match_count_coroutine, True, auto_match, friendNum, onLineFriend, modelVisible, False, mainModelCreating, newMember, gid, typeModeActionMap, channelAssistantUrlDict, meethttp, clearPictures, get_widget_by_path, entry, setVisible
+      literals: Panel_2 | anchor-midlle-right/Panel_2
+    == <module>.UIMain.Start ==
+      refs: friendshipRedpoint, HallObserverr, friendNoticeSub, friend_badge_observer, update, activityRedPoint, AcitivityPanelObserver, AcitivityNoticeSub, acitivity_badge_observer
+    == <module>.UIMain.addHallGamepadEventListener ==
+      refs: ui.operation.HallGamepadEventListener, HallGamepadEventListener, _hallGamepadEventListener, GameObject, Find, GetComponent, AddEventListener
+      literals: App | Gamepad
+    == <module>.UIMain.removeHallGamepadEventListener ==
+      refs: _hallGamepadEventListener, GameObject, Find, GetComponent, RemoveEventListener, None
+      literals: App | Gamepad
+    == <module>.UIMain.OnDestroy ==
+      refs: removeHallGamepadEventListener, super, UIMain, OnDestroy, friend_badge_observer, detach, None, acitivity_badge_observer, StopCoroutine, models
+      literals: _play_shuffle | _resume_idle
+    == <module>.UIMain.OnWindowResize ==
+      refs: super, UIMain, OnWindowResize, initMemberInfoPosition
+    == <module>.UIMain.player ==
+      refs: BigWorld, player, isinstance, PlayerAthlete, None
+    == <module>.UIMain.scene ==
+      refs: player, hasattr, None, hallScene
+      literals: hallScene
+    == <module>.UIMain.is_matching ==
+      refs: player, isInTeam, matchingState, const, BattleMatchState, NONE, False
+    == <module>.UIMain.is_leader ==
+      refs: player, isInTeam, hallTeamLeaderGID, gid, True
+    == <module>.UIMain._real_leader ==
+      refs: player, isInTeam, False, hallTeamLeaderGID
+    == <module>.UIMain.all_ready ==
+      refs: player, isInTeam, all, hallTeamData, values, False
+      == <module>.UIMain.all_ready.<genexpr> ==
+        refs: ready
+    == <module>.UIMain.members_num ==
+      refs: player, isInTeam, len, hallTeamData
+    == <module>.UIMain.posInTeamUI ==
+      refs: player, gid, len, hallTeamData, hallTeamMemberPosition, iteritems, ClientConsts, PLAYER_POS_IN_TEAM
+      == <module>.UIMain.posInTeamUI.<dictcomp> ==
+    == <module>.UIMain._get_ui ==
+      refs: getTimeLine, timeLine, setTimeSpeed, const, TIMELINE_PLAY_SPEED, get_widget_by_path, middle_left, entry_left_1, entry_left_2, b_mall, b_cloth, getContentSize, gameObject, AddComponent, AnimateWidgetRenderer, AnimateWidget, cc, Vec2, width, height, effect_mall, effect_cloth, middle_right, bottom_right, bottom_middle, upper_left, entry_group_share, p_profile, upper_right, navigator, p_survey, p_setting, p_cclive, p_spirit, p_gift, entry_right, p_share, effect_share, i_share_pc, i_share_mobile, i_share_hint, b_welfare, effect_welfare, anchor_invite, b_invite, b_return, getChildByName, setString, b_friend, UIRedHintEnum, UI_TYPE_FRIEND, red_badge, utils, hideNoUse, rearrange_upper_inner_panels, getPosition, x, False, anchorAutoMatch, p_auto_match, b_auto_match_on, b_auto_match_off, p_random_match, b_random_match_on, b_random_match_off, switches, SysEnableRandomMatchUI, setVisible, True, entry, UI_TYPE_INFO_CENTER, UI_TYPE_SETTING, UI_TYPE_DTS_ACTIVITY, team, b_personal_share, PCEnableMode, UI_TYPE_MALL, UI_TYPE_PACKAGE, UI_TYPE_GM_SDK, UI_TYPE_ASSISTANT, UI_TYPE_HALL_DATA, newRedPoint, memberInTimeLine, widget, Stop, None, visible, UIModes, uiModes, bottom_left, btns_cc, btn_ccvoice, btn_ccvoice_lis, btn_quick_message, list_quick_message, panel_quick_message, Globals, ChangeClipTypeToScissor, setSwallowTouches, addTouchEventListener, onQuickMsgBackGroundTouched, refreshQuickMessage, setQuickMsgListVisible, btn_quest, btn_count_down, effect_quest, IsH45NA, SpriteFrameCache, getInstance, addSpriteFrames, setOccupationButtenVisible, EnableInternationalChallengeCup, SysEnableNationalBattle, UI_TYPE_ACTIVITY, EnableDtsLive, fpsDLC, Find, fpsDownloadDes, fpsDownloadLoadingBar, fpsDownloadPicBar, FindWidgetInChildren, fpsDownloadDownload, fpsDownloadPause, fpsDownloadContinue, fpsDownloadReady, commanderNode, ui.UIG89MainScene, UIG89MainScene, Widget, panel, g89na_main
+      literals: anchor-middle-left | entry | entry-event | mall | change_clothes | widget | ui/out_game/ui_main_v2/csd/vx_effect_mall.csb | parent | position | ui/out_game/ui_main_v2/csd/vx_effect_clothes.csb | anchor-midlle-right | anchor-bottom-right | anchor-bottom-middle | anchor-upper-left | groupphoto_share | profile | anchor-upper-right | top-navigator | survey | setting | btn_cclive | spirit | gift | common-entry | share | ui/out_game/ui_main_v2/csd/vx_effect_share.csb | share/i-pc | share/i-mobile | share/i-hint | welfare | ui/out_game/ui_main_v2/csd/vx_effect_welfare.csb | anchor-upper-right/invite | anchor-upper-right/return | online | 0/0 | anchor-middle-left/entry/friend | badge | anchor-auto-match | auto-match | state-on | state-off | random-match | avatar/info-center-badge | anchor-upper-right/top-navigator/setting/badge | anchor-middle-left/entry/activities/badge | anchor-center | member-1/player-info/b-share | anchor-middle-left/entry/mall/badge | anchor-middle-left/entry/change_clothes/badge | anchor-upper-right/top-navigator/spirit/badge | anchor-upper-right/top-navigator/assistant/badge | rank/badge | anchor-bottom-right/new_type_gold_battle | ui/out_game/ui_main_v2/csd/BattleGroundTeammate.csb | root | anchor-bottom-left | chat | btn_ccvoice | btn_ccvoice_lis | btn_quick_message | list_quick_message | panel_quick_message | anchor-upper-left/btn_quest | anchor-upper-left/btn_quest/countdown | ui/out_game/ui_main_v2/csd/vx_effect_quest.csb | ui/g89na/ui_nationality/ui_nationality_orig.plist | anchor-middle-left/entry/activities | entry/competition | anchor-upper-left/fpsDLC | downloading/cnt | downloading/loadingBar | loadingBar | txt_download | txt_pause | txt_continue | txt_ready | anchor-middle-left/commander/commander_btn | anchor-upper-left/groupphoto_share/share | anchor-upper-right/common-entry/activity_valentine_full | anchor-upper-right/common-entry/activity_valentine_nml | ui/g89na/ui_main_anwser/ui_main_anwser.csb | anchor-upper-left/ui_quest | anchor-upper-left/ui_quest/countdown
+    == <module>.UIMain.setOccupationButtenVisible ==
+      refs: xrange, get_widget_by_path, format, team, setVisible
+      literals: 5 | member-{}/player-info/occupation
+    == <module>.UIMain.initMemberInfoPosition ==
+      refs: math3d, xrange, const, HALL_TEAM_MAX_SIZE, legacyProperties, getSelectcharacterData, posToDataId, vector, CHARACTER_POS, CanvasManager, WorldToCanvasPoint, cc, Vec2, get_widget_by_path, format, team, getPosition, setPosition, convertToNodeSpace, x, y, getChildByName, convertToWorldSpace
+      literals: 10 | member-{} | anim_node_{} | player-info/bg
+    == <module>.UIMain.refreshQuickMessage ==
+      refs: list_quick_message, removeAllItems, xrange, len, const, TEAM_QUICK_MESSAGE
+      == <module>.UIMain.refreshQuickMessage.appendMessage ==
+        refs: get_widget_clone, getChildByName, setString, setVisible, True, list_quick_message, pushBackCustomItem, binder, SetBinding, WidgetTouchBinding, Widget, BtnAudioType, Light
+        literals: reuse/quick_input_template | text | quickTeamMessage | userData | index | audioType
+    == <module>.UIMain.refreshCommanderNode ==
+      refs: switches, SysEnableCommanderMode, player, enableCommanderMode, isInFormedTeam, commanderNode, setVisible, True, False
+    == <module>.UIMain._bind ==
+      refs: binder, SetBinding, WidgetTouchBinding, Widget
+    == <module>.UIMain.checkVnInfo ==
+      refs: Globals, needShowVN18, False, BigWorld, player, vnCheckInfo, uiMgr, enter_ui, utils, isVNG18Ban, True
+      literals: UICheckVNInfo | showInfo | mode | info | forceOpen | showWarn
+    == <module>.UIMain.on_enter ==
+      refs: SendMessage, MessageArgs, Globals, uiMgr, redBadges, refreshBadge, addHallGamepadEventListener, isLogin, rookieEnterHall, enter_ui, BigWorld, player, None, firstPayStateAdvance, shared_const, FirstPayAwardStatusEnum, DONE, hallScene, refreshBoxSfxState, isInFormedTeam, _show_entries, False, StartCoroutine, onMatchRandomChange, needShowVN18, showRedBadge, UIRedHintEnum, UI_TYPE_INFO_CENTER, bool, hasNewInfo, UI_TYPE_SETTING, hasPhoneBind, hasMonthlyVerify, UI_TYPE_HALL_DATA, dataRedHint, base, queryAvailableActivity, queryAssistantRedPoint, refreshNewModeRedPointVisible, True, refreshNewModeRedPointTexture, refreshGoldBattleRedPoint, getGoldBattle, switches, EnableDtsCCMini, SysEnableHallChat, btn_ccvoice, setBright, inTalkStatus, btn_ccvoice_lis, inListenStatus, SysEnableValentine2018China, client_utils, getServerSysTime, get_widget_by_path, setVisible, upper_right, URGENT_SWITCH_ENABLE_SHARE, btns_cc, UIDtsChat, PCEnableMode, p_cclive, rearrange_upper_inner_panels, getPosition, x, p_spirit, _play_bgm, _init_profile, _init_share_entry, effect_mall, widget, Play, effect_cloth, effect_quest, gid, matchingAuto, auto_match, _init_ui_widgets, _refresh_members, uiModes, on_enter, requestChangeMatchFPSModeState, allowFirstDownloadFPSMode, fpsDownloadDownload, isPauseDownloadingFPSMode, fpsDownloadContinue, fpsDownloadPause, startFPSDLCBreakPointResume, is_matching, matchingState, matchingStartTime, gameObject, ClientConsts, range, PC_CURSOR_FLAG_MAX, userInput, PC_CURSOR_FLAG_UI_MAIN, baseGetFriendList, const, FRIEND_TYPE_FRIEND, isWinProcess, getIsShare, random, randint, writeShare, game3d, get_platform, PLATFORM_IOS, _g89na_trans, resetSurveyBtnState, checkBundleID, checkIPATeamID, checkRunningProcesses, time, lastCheckKeyFileTime, ANTI_CHEATING_KEY_FILE_CHECK_INTERVAL, requestFileList, uploadGameClientProcess, showRedPoint, redPoints, hideLive, forbiddenLiveChannels, PLATFORM_WIN32, EnableFBLiveEntrance, PLATFORM_ANDROID, channel, get_prop_int, ANDROID_5_VERSION_CODE, FBLiveMgr, getInstance, isLiving, EnableWelfare, EnablePayRebate, refreshWelfareBtn, refreshLimitWelfareBtn, checkSocialAppInvitations, queryBlackMarketInfo, queryAvailableAdvertisement, queryAvailableExchangeItem, SysEnableChongDing, btn_quest, btn_count_down, distribution_channel, len, channelAssistantUrlDict, legacyProperties, iterAssistantJumpUrlData, ASSISTANT_URL, CHANNEL_NAME, get, name, getChannelAwards, refreshCommanderNode, portrait, meethttp, httpMeetMyInfo, EnableDtsLive, checkSocialAddFriend, checkVnInfo, doMLighting, MLightingIntensity
+      literals: on_enter | args | UIAdvertisementCenter | UIFirstPayEntrance | UIDtsChat | UIAnnounce | lerp_upper_entries | UIVNTipsIconHall | isNew | 1519228799 | anchor-upper-right/common-entry/activity_valentine_full | anchor-upper-right/common-entry/activity_valentine_nml | common-entry/share | move_invitation_remind | loop | state | start | is_auto | onMatching | IptMsg_ShowSysMouse | 100 | 99 | UIDialogApple | aaaea2d7a8c6173048c87f293ac7d51a | des | confirmCB | ANDROID_VERSION_CODE | UIFBLive | isLiving | countDownChongding | anchor-upper-right/top-navigator/assistant | nearme_vivo | oppo | huawei | isFromGameCenter | UIMainLiveIcon | UIMainSourse
+      == <module>.UIMain.on_enter.yes_callback ==
+        refs: game3d, get_platform, PLATFORM_IOS, profiling, get_device_info, open_url
+        literals: 11 | 2 | itms-apps://itunes.apple.com/us/app/twitter/id1307961750?mt=8&action=write-review | itms-apps://itunes.apple.com/WebObjects/MZStore.woa/wa/viewContentsUserReviews?type=Purple+Software&id=1307961750&pageNumber=0&sortOrdering=2&mt=8
+      == <module>.UIMain.on_enter._callback ==
+        refs: BigWorld, player, json, loads, None, base, setPortrait, str
+        literals: Ret | Data | PORTRAIT
+    == <module>.UIMain.countDownChongding ==
+      refs: False, time, legacyProperties, iterChongdingQuizData, mktime, strptime, TIME, append, sorted, btn_count_down, setVisible, True, getChildByName, setString, WaitForSeconds
+      literals: %Y-%m-%d %H:%M:%S | key | 1800 | 60 | 10 | count_down | %d:%d | %d:0%d
+      == <module>.UIMain.countDownChongding.<lambda> ==
+    == <module>.UIMain._init_profile ==
+      refs: _set_profile_nickname, BigWorld, player, baseNickname, _set_profile_avatar, baseCharacterType, portrait, get_widget_by_path, p_profile, setVisible, False
+      literals: level | level-bar
+    == <module>.UIMain._init_share_entry ==
+      refs: i_share_pc, setVisible, switches, PCEnableMode, i_share_mobile, update_share_hint
+    == <module>.UIMain._set_profile_avatar ==
+      refs: get_widget_by_path, p_profile, client_utils, getAvatarProtrait
+      literals: avatar | fileID
+    == <module>.UIMain._set_profile_nickname ==
+      refs: get_widget_by_path, p_profile, setString
+      literals: nickname
+    == <module>.UIMain.lerp_upper_entries ==
+      refs: navigator, getPosition, x, abs, Mathf, Lerp, setPositionX, WaitForSeconds
+    == <module>.UIMain.rearrange_upper_inner_panels ==
+      refs: navigator, getChildren, getPosition, x, setPositionX
+    == <module>.UIMain.updateProfileAvatar ==
+      refs: _set_profile_avatar
+    == <module>.UIMain.update_share_hint ==
+      refs: i_share_hint, setVisible, Globals, hasAvailableReward, effect_share, widget, Play, True, Stop
+      literals: loop
+    == <module>.UIMain._on_before_share ==
+      refs: prepare_share_visibility, False, player, base, recordShare, const, ShareSourceType, OTHERS
+    == <module>.UIMain._on_before_hall_share ==
+      refs: prepare_share_visibility, False, player, base, recordShare, const, ShareSourceType, HALL
+    == <module>.UIMain._on_after_snapshot ==
+      refs: prepare_share_visibility, True
+    == <module>.UIMain.onMainShareEvent ==
+      refs: touch, phase, TouchPhase, Ended, switches, URGENT_SWITCH_ENABLE_SHARE, Globals, uiMgr, enter_ui, systemMsg, errtxt, I_SHARE_CLOSED
+      literals: UIMainBattleGroundShare | info
+    == <module>.UIMain.onGroupShareEvent ==
+      refs: touch, phase, TouchPhase, Ended, switches, URGENT_SWITCH_ENABLE_SHARE, _on_before_share, _on_after_snapshot, Globals, uiMgr, enter_ui, systemMsg, errtxt, I_SHARE_CLOSED
+      literals: pattern | before-share-cb | after-snapshot-cb | UIShareToSNSAboard | args | info
+    == <module>.UIMain.onProfileEvent ==
+      refs: touch, phase, TouchPhase, Ended, doProfileEvent
+    == <module>.UIMain.doProfileEvent ==
+      refs: switches, SysEnableProfile, Globals, uiMgr, systemJumpTip, errtxt, I_PROFILE_CLOSED, enter_ui, False
+      literals: UIMeetMainPage | isVisitor | hostUI
+    == <module>.UIMain.onGiftExchangeEvent ==
+      refs: touch, phase, TouchPhase, Ended, Globals, uiMgr, enter_ui
+      literals: UIGift
+    == <module>.UIMain.onCheckSocialAppInvitations ==
+      refs: checkSocialAppInvitations
+    == <module>.UIMain.checkSocialAppInvitations ==
+      refs: SocialMediaInviteTeamMgr, getInstance, isOpenedBySocialApp, int, ConnectMonitor, loginHostRecord, hasCheckedServer, isInSameServer, Globals, channel, has_feature, SocialMediaInviteEventEnum, CAPTAIN_NAME, errtxt, I_SOCIAL_APP_NEED_CHANGE_SERVER, format, get_prop_str, I_SOCIAL_APP_NEED_CHANGE_SERVER_ERR, I_SOCIAL_APP_INVITE_JOIN_TEAM, I_SOCIAL_APP_INVITE_JOIN_TEAM_ERR, popDifferentServerTips, None, True, requestJoinTeam, resetSocialMediaMgr
+      literals: groupid
+    == <module>.UIMain.onCheckSocialAddFriend ==
+      refs: checkSocialAddFriend
+    == <module>.UIMain.checkSocialAddFriend ==
+      refs: Globals, channel, get_prop_str, ChannelLoginInfoEnum, DL_ADD_FRIEND_GID, DL_ADD_FRIEND_SERVER_ID, DL_ADD_FRIEND_NAME, int, uiMgr, enter_ui, _g89na_trans
+      literals: UIDialog | d28d027b3bb6a08deafe8df587efa604 | title | 18b7b559d99f717ed2c79a29940310e6 | des | confirmCB | cancelCB
+      == <module>.UIMain.checkSocialAddFriend.onOk ==
+        refs: BigWorld, player, baseRequestFriend, Globals, channel, set_prop_str, ChannelLoginInfoEnum, DL_ADD_FRIEND_GID, DL_ADD_FRIEND_SERVER_ID, DL_ADD_FRIEND_NAME
+      == <module>.UIMain.checkSocialAddFriend.onCancel ==
+        refs: Globals, channel, set_prop_str, ChannelLoginInfoEnum, DL_ADD_FRIEND_GID, DL_ADD_FRIEND_SERVER_ID, DL_ADD_FRIEND_NAME
+    == <module>.UIMain.refreshWelfareBtn ==
+      refs: Globals, iWelfareCanReceiveAwards, iLimitPackageCanBuyWeekPack, iLimitPackageCanBuyMonthPack, b_welfare, getChildByName, setVisible, effect_welfare, widget, Play, True, switches, DebugPay, EnableChannel, PCEnableMode, PCLimit_846, json, loads, channelInfo, str, get_widget_by_path, False, BigWorld, player, canReceiveAwards, canGetPayRebateAward, Stop
+      literals: normal | available | loop | SAUTH_JSON | platform | ios | ad | anchor-upper-right/common-entry/welfare/normal | anchor-upper-right/common-entry/welfare/available
+    == <module>.UIMain.refreshLimitWelfareBtn ==
+      refs: Globals, iLimitPackageCanBuySpringPack, iAdvertisementCanClickNewActivity, iOpenSupplyGiftCanGetGift, get_widget_by_path, bool, setVisible, False, True
+      literals: anchor-upper-right/common-entry/limit-welfare/red_point | anchor-upper-right/common-entry/limit-welfare/red_point_2
+    == <module>.UIMain.resetSurveyBtnState ==
+      refs: p_survey, isVisible, BigWorld, player, showSurveyIndex, True, setRedPoint, bool, showSurveyRedPoint, False, setVisible, rearrange_upper_inner_panels, getPosition, x
+    == <module>.UIMain.hideLive ==
+      refs: switches, PCEnableMode, None, p_cclive, isVisible, Globals, channelInfo, ChannelLoginInfoEnum, CHANNEL, setVisible, rearrange_upper_inner_panels, getPosition, x, EnableDtsLive, False
+    == <module>.UIMain.showRedPoint ==
+      refs: BigWorld, player, None, hasattr, setRedPoint, p_cclive, False, processedRedPoints, True
+      literals: processedRedPoints | uid | mainTab
+    == <module>.UIMain.setRedPoint ==
+      refs: getChildByName, setVisible
+      literals: badge
+    == <module>.UIMain.writeShare ==
+      refs: open, os, path, join, Application, persistentDataPath, True, write, json, dumps, close, Exception
+      literals: user_winshare.txt | IsShare
+    == <module>.UIMain.getIsShare ==
+      refs: os, path, join, Application, persistentDataPath, False, exists, open, read, strip, json, loads, close, True
+      literals: user_winshare.txt | IsShare
+    == <module>.UIMain._play_bgm ==
+      refs: switches, EnableSpringHallMusic, AudioClip, rc, DTS_SPRING_HALL_MUSIC, Globals, audioSource, clip, DTS_HALL_MUSIC, Play
+    == <module>.UIMain.onFormTeam ==
+      refs: _refresh_members, _show_entries, False, isCoroutineRunning, StopCoroutine, StartCoroutine, True, refreshCommanderNode, Globals, uiMgr, UIVideoAd, setVisible
+      literals: lerp_upper_entries
+    == <module>.UIMain.onUnformTeam ==
+      refs: _refresh_members, _show_entries, True, isCoroutineRunning, StopCoroutine, StartCoroutine, False, refreshCommanderNode, Globals, uiMgr, UIVideoAd, setVisible
+      literals: lerp_upper_entries
+    == <module>.UIMain.onEnterTeam ==
+      refs: refreshHallColorMotor
+    == <module>.UIMain.onLeaveTeam ==
+      refs: refreshHallColorMotor
+    == <module>.UIMain._show_entries ==
+      refs: entry_left_2, setVisible, entry_group_share, b_personal_share, switches, PCEnableMode
+    == <module>.UIMain.getH45NASurveyUrl ==
+      refs: legacyProperties, getDtsSurveySystemData, BigWorld, player, showSurveyIndex, H45NA_PC_URL_PATH, H45NA_URL_PATH, xrange, len
+      literals: en
+    == <module>.UIMain.onDtsSurveyBtnEvent ==
+      refs: touch, phase, TouchPhase, Ended, BigWorld, player, base, closeSurveyRedPoint, setRedPoint, p_survey, False, game3d, get_platform, PLATFORM_WIN32, legacyProperties, getDtsSurveySystemData, showSurveyIndex, PC_URL_PATH, switches, IsH45NA, getH45NASurveyUrl, Globals, language, True, str, gid, open_url, resetShowSurveyStateWithoutAward, channel, None, URL_PATH, open_web_view, webViewCallBack, web_view_callback
+      literals: ?uid=
+    == <module>.UIMain.onAssistantBtnEvent ==
+      refs: touch, phase, TouchPhase, Ended, player, base, selectAssistant, Globals, uiMgr, enter_ui
+      literals: UIAssistant
+    == <module>.UIMain.webViewCallBack ==
+      refs: ServiceAPI, isSubclass, BigWorld, player, base, resetShowSurveyState
+      literals: finish | Athlete
+    == <module>.UIMain.onMatchModeChange ==
+      refs: _refresh_auto_match
+    == <module>.UIMain.onMatchRandomChange ==
+      refs: player, matchingRandom, b_random_match_on, setVisible, True, b_random_match_off, False, _refresh_auto_match
+    == <module>.UIMain.onClickActivityValentine ==
+      refs: touch, phase, TouchPhase, Ended, client_utils, getServerSysTime, get_widget_by_path, setVisible, False, switches, IsH45NA, Globals, uiMgr, enter_ui
+      literals: 1519228799 | anchor-upper-right/common-entry/activity_valentine_full | UIDtsActivityValentine | UIDtsActivityValentineChina
+    == <module>.UIMain.onPersonalCostumeShare ==
+      refs: touch, phase, TouchPhase, Ended, dts_appearance_utils, isDtsAppearanceShowInShare, getDtsAppearanceSortKey, BigWorld, player, canShareCostume, Globals, uiMgr, systemJumpTip, errtxt, E_SHARE_HAS_TRYON_CUSTOME, dtsWearableAppearanceList, dtsBodyAppearanceList, getDtsAllAppearanceList, sorted, Exception, E_SHARE_NOT_PREPARED, _on_before_hall_share, _on_after_snapshot, enter_ui
+      literals: key | bg-pattern | pattern | costumes | body | extra-items | before-share-cb | after-snapshot-cb | UIShareToSNS | args
+    == <module>.UIMain.on_leave ==
+      refs: _clear_models, StopCoroutine, Globals, audioSource, Purge, removeHallGamepadEventListener
+      literals: _play_shuffle | _resume_idle
+    == <module>.UIMain._on_widget_destroy ==
+      refs: models, iteritems, destroy, release
+      literals: model | loader
+    == <module>.UIMain._init_ui_widgets ==
+      refs: xrange, const, HALL_TEAM_MAX_SIZE, team, getChildByName, format, setVisible, False
+      literals: member-{} | player-info
+    == <module>.UIMain._init_ui_visibilities ==
+      refs: b_return, setVisible, player, isInFormedTeam, is_matching, switches, SysEnableHallChat, btns_cc, False, Globals, uiMgr, UIDtsChat, SendMessage, ccdriver, IsLoginSession, btn_quick_message, setQuickMsgListVisible, xrange, const, HALL_TEAM_MAX_SIZE, team, getChildByName, format, removeAllChildren, _init_self_ui
+      literals: move_invitation_remind | team | member-{} | player-info | model
+    == <module>.UIMain._init_self_ui ==
+      refs: posInTeamUI, player, gid, team, getChildByName, format, setVisible, True, setString, baseNickname, len, setScale, ccui, Helper, doLayout, switches, URGENT_SWITCH_ENABLE_IDENTIFY_TAG, identifyTagID, const, IdentifyTagType, Default, client_utils, getIdentifyTagTexture, False, _real_leader, rank_utils, getRankDict, score, loadTexture, WIDGET_TEXTURERESTYPE_PLIST, needShowHuiliuGoldIcon, binder, SetBinding, WidgetTouchBinding, Widget, updateSelfNationality
+      literals: member-{} | player-info | name | 6 | name_tag | name_tag_image | mark | state | leader_icon | ui/pvp/pvp_icon_{}.png | section | dan_icon | payment_state | name_tag_2 | huiliu | bg_tips | onHuiliuEvent | widget | onCloseHuiliuEvent
+    == <module>.UIMain.onHuiliuEvent ==
+      refs: touch, phase, TouchPhase, Ended, userData, getChildByName, setVisible, isVisible
+      literals: widget | bg_tips
+    == <module>.UIMain.onCloseHuiliuEvent ==
+      refs: touch, phase, TouchPhase, Ended, userData, getChildByName, setVisible, False
+      literals: widget | bg_tips
+    == <module>.UIMain.updateSelfNationality ==
+      refs: switches, IsH45NA, posInTeamUI, player, gid, team, getChildByName, format, setVisible, True, setContentSize, cc, Size, setScale, getNationalFlag, loadTexture, getNationalityPngByKey, ccui, WIDGET_TEXTURERESTYPE_PLIST
+      literals: member-{} | player-info | flag | 64
+    == <module>.UIMain._refresh_ui_leader ==
+      refs: _refresh_auto_match
+    == <module>.UIMain._refresh_auto_match ==
+      refs: player, matchingRandom, matchingRandomSize, members_num, const, HALL_TEAM_MAX_SIZE, True, is_leader, hallTeamSize, False, p_auto_match, setVisible, Globals, uiMgr, UIGoldBattlePay, onMoveLeft, b_auto_match_on, auto_match, b_auto_match_off
+    == <module>.UIMain._refresh_members ==
+      refs: StopCoroutine, _init_ui_visibilities, _clear_models, _display_members, _refresh_ui_leader, checkAllReady, refreshHallColorMotor
+      literals: _play_shuffle | _resume_idle
+    == <module>.UIMain.onGetFriendList ==
+      refs: const, FRIEND_TYPE_FRIEND, onLineFriend, get, gid, PlayerOnlineStatus, OFFLINE, len, friendNum, refreshFriendOnline
+    == <module>.UIMain.onAddFriend ==
+      refs: friendNum, refreshFriendOnline
+    == <module>.UIMain.onDelFriend ==
+      refs: friendNum, min, onLineFriend, refreshFriendOnline
+    == <module>.UIMain.onGetOnlineStatus ==
+      refs: const, FRIEND_TYPE_FRIEND, onLineFriend, iteritems, refreshFriendOnline
+    == <module>.UIMain._display_members ==
+      refs: _display_self, player, hallTeamData, iteritems, posInTeamUI, get_widget_by_path, format, team, setVisible, True, _display_member_info, getChildByName, _display_member_model, _init_member_operation, _bind, gid, updateMemberNationlity
+      literals: member-{} | model | touch | onModelClick | node | gid
+    == <module>.UIMain._display_self ==
+      refs: gid, models, mainModelCreating, legacyProperties, getCharactersData, player, getCharacterType, dts_show_model_path, dtsShowDressInfo, True, scene, createDressModelAsync, _init_self_model, team, getChildByName, format, posInTeamUI, _bind
+      literals: model | member-{} | touch | onModelClick | node | gid
+    == <module>.UIMain._getMemberCharacterType ==
+      refs: ethnicity, characterType, dtsAppearanceGender, tables, DtsEthnicity
+      literals: MAILID | FEMAILID
+    == <module>.UIMain._refresh_third_player_model ==
+      refs: models, BigWorld, player, hallTeamData, _getMemberCharacterType, scene, initDressInfo, legacyProperties, getDtsHallPropData, PROP_TYPE, PROP_ITEM_ID
+      literals: loader | ethnicity | dtsBodyAppearanceList | dtsWearableAppearanceList
+    == <module>.UIMain._refresh_third_player_model_recreate ==
+      refs: models, player, hallTeamData, StopCoroutine, destroy, None, release, posInTeamUI, get_widget_by_path, format, team, setVisible, True, _display_member_info, getChildByName, _display_member_model, _init_member_operation, _bind, gid
+      literals: _play_shuffle | _resume_idle | model | loader | member-{} | touch | onModelClick | node | gid
+    == <module>.UIMain.needShowHuiliuGoldIcon ==
+      refs: False, player, childBaseClientProperty, huiliuIsReturnState, True, hallTeamData, iteritems, isHuiliu
+    == <module>.UIMain._init_member_operation ==
+      refs: get_widget_clone, addChild, is_leader, _bind_operation_button, gid, BtnAudioType, Default, getChildByName, setVisible, False, setAnchorPoint, cc, Vec2, setPositionPercent
+      literals: reuse/operation | 999 | op | name | kick-member | func | onKickMember | gid | audio | assign-leader | onAssignLeader | add-friend | onAddFriendClick | mask | onMaskClick | z_order | 996
+    == <module>.UIMain._bind_operation_button ==
+      refs: getChildByName, setLocalZOrder, get, getParent, _bind
+      literals: name | z_order | 999 | gid | node | func
+    == <module>.UIMain.onNewMemberIn ==
+      refs: newMember
+    == <module>.UIMain._display_member_info ==
+      refs: get_widget_by_path, getChildByName, setString, nickname, len, setScale, ccui, Helper, doLayout, switches, URGENT_SWITCH_ENABLE_IDENTIFY_TAG, identifyTagID, const, IdentifyTagType, Default, setVisible, True, client_utils, getIdentifyTagTexture, False, occupation, _g89na_trans, tables, DtsOccupation, setTitleText, ready, inWorld, _real_leader, gid, format, rank_utils, getSection, rankScore, loadTexture, WIDGET_TEXTURERESTYPE_PLIST, needShowHuiliuGoldIcon, binder, SetBinding, WidgetTouchBinding, Widget, uiModes, teamType, GameEnterType, GOLD_BATTLE, StartCoroutine
+      literals: player-info | name | 6 | name_tag | name_tag_image | eb05281bbbe34e30eefb10df25c0ce75 | NAME | occupation | mark | state | leader_icon | ui/pvp/pvp_icon_{}.png | dan_icon | name_tag_2 | huiliu | bg_tips | onHuiliuEvent | widget | onCloseHuiliuEvent | payment_state | give | _delay_show_info
+    == <module>.UIMain.updateMemberNationlity ==
+      refs: switches, IsH45NA, player, hallTeamData, iteritems, posInTeamUI, get_widget_by_path, format, team, getChildByName, setVisible, True, setContentSize, cc, Size, setScale, loadTexture, getNationalityPngByKey, nationalFlag, ccui, WIDGET_TEXTURERESTYPE_PLIST
+      literals: member-{} | player-info | flag | 64
+    == <module>.UIMain._delay_show_info ==
+      refs: newMember, None, get_widget_by_path, format, team, getPosition, True, memberInTimeLine, widget, visible, cc, Vec2, x, y, position, setVisible, Play, False, WaitForSeconds, player, hallTeamData
+      literals: anim_node_{} | 120 | 20 | member_1
+    == <module>.UIMain._display_member_model ==
+      refs: removeAllChildren, _getMemberCharacterType, legacyProperties, getCharactersData, dts_show_model_path, gid, player, models, scene, createOtherDressModel, posToDataId
+      == <module>.UIMain._display_member_model.set_state ==
+        refs: gid, models, destroy, release, ethnicity, dtsBodyAppearanceList, dtsWearableAppearanceList, _init_model_state
+        literals: model | loader
+    == <module>.UIMain._init_self_model ==
+      refs: _init_model_state, player, gid, getCharacterType, posToDataId, False, mainModelCreating
+    == <module>.UIMain._init_model_state ==
+      refs: math3d, world, legacyProperties, getSelectcharacterData, getCharactersData, play_animation, IDLE_ANIM_NAME, TRANSIT_TYPE_CROSS, PLAY_FLAG_LOOP, None, player, gid, AsyncDressLoader, True, modelVisible, scene, initDressInfo, getDtsHallPropData, PROP_TYPE, PROP_ITEM_ID, visible, False, models
+      literals: model | rotate | loader | dataID | characterType
+    == <module>.UIMain._play_shuffle ==
+      refs: world, WaitForSeconds, random, randint, True, len, sample, range, stop_animation, play_animation, TRANSIT_TYPE_CROSS, PLAY_FLAG_NO_LOOP
+      literals: 4 | 12 | 15 | 30
+    == <module>.UIMain._resume_idle ==
+      refs: world, True, is_playing, play_animation, TRANSIT_TYPE_CROSS, PLAY_FLAG_LOOP, WaitForSeconds
+    == <module>.UIMain._set_buttons_when_match ==
+      refs: anchor_invite, setVisible, b_invite, anchorAutoMatch, _hide_operations
+    == <module>.UIMain._on_matching ==
+      refs: _set_buttons_when_match, False, Globals, audioSource, PlayBy, AudioClip, True
+      literals: TPS/ui/ui_pipei_start
+    == <module>.UIMain._on_match_canceled ==
+      refs: _set_buttons_when_match, True
+    == <module>.UIMain._on_match_succeed ==
+      refs: _set_buttons_when_match, False, game3d, remove_web_view, BigWorld, player, hallTeamSize, Globals, channel, market_record_points, hasDoneSomething, ad_track_event, doSomething, saveMarketRecordPoint
+      literals: 2 | first_match_successed | af_first_match | {"appsflyer": {}}
+    == <module>.UIMain._clear_models ==
+      refs: models, iteritems, gid, destroy, None, release
+      literals: model | loader
+    == <module>.UIMain._hide_operations ==
+      refs: xrange, const, HALL_TEAM_MAX_SIZE, team, getChildByName, format, _show_op, False
+      literals: member-{} | model
+    == <module>.UIMain._show_op ==
+      refs: getChildByName, setVisible
+      literals: op
+    == <module>.UIMain._show_all ==
+      refs: bool, team, setVisible, upper_right, anchorAutoMatch, bottom_right, middle_left, middle_right, upper_left, bottom_middle, bottom_left, get_widget_by_path, Globals, uiMgr, UIFirstPayEntrance, BigWorld, player, None, isinstance, PlayerAthlete, firstPayStateAdvance, shared_const, FirstPayAwardStatusEnum, DONE, setModelVisible, setMainModelVisible, UIFBLive, refreshGoldBattlePayVisibility, hallTeamType, UIVideoAd, g89na_main, widget, UIVNTipsIconHall, UIMainLiveIcon, UIMainSourse
+      literals: topbar-bg
+    == <module>.UIMain.prepare_share_visibility ==
+      refs: upper_right, setVisible, anchorAutoMatch, bottom_right, middle_left, middle_right, upper_left, bottom_middle, bottom_left, get_widget_by_path, team, g89na_main, widget, Globals, uiMgr, UIFirstPayEntrance, BigWorld, player, firstPayStateAdvance, shared_const, FirstPayAwardStatusEnum, DONE, False, UIDtsChat, hallTeamData, iteritems, posInTeamUI, format, bool, ready
+      literals: topbar-bg | member-1/player-info | member-{}/player-info/mark
+    == <module>.UIMain.refreshGoldBattlePayVisibility ==
+      refs: True, Globals, uiMgr, UIGoldBattlePay, leave_ui, const, GameEnterType, GOLD_BATTLE, enter_ui, uiModes, refreshTabHuobiVisible, p_auto_match, isVisible, onMoveLeft
+      literals: UIGoldBattlePay | args | cb
+    == <module>.UIMain.setModelVisible ==
+      refs: modelVisible, models, iteritems, gid, visible, isVisible
+      literals: model | loader
+    == <module>.UIMain.setMainModelVisible ==
+      refs: scene, setModelVisible
+    == <module>.UIMain.resetMainModel ==
+      refs: StopCoroutine, scene, resetCharacterModel, player, getCharacterType, models, gid, False, mainModelCreating, _display_self
+      literals: _play_shuffle | _resume_idle
+    == <module>.UIMain.showRedBadge ==
+      refs: UIRedHintEnum, UI_TYPE_HALL_DATA, utils, _can_show_info_center, ClientConsts, UI_RED_HINT_MAP_DATA_RED_HINT, UI_TYPE_INFO, bool, red_badge, setVisible, UI_TYPE_SETTING, switches, URGENT_SWITCH_ENABLE_BIND_PHONE, Globals, channel, name
+      literals: netease
+    == <module>.UIMain.refreshGoldBattleRedPoint ==
+      refs: player, isOpenGoldBattle, get_widget_by_path, getChildByName, const, GameTypeToName, GameEnterType, GOLD_BATTLE, setVisible
+      literals: anchor-bottom-right/type_box/type/choose_game_type_list | new
+    == <module>.UIMain.refreshNewModeRedPointVisible ==
+      refs: newRedPoint, setVisible
+    == <module>.UIMain.refreshNewModeRedPointTexture ==
+      refs: _international_common.international, international, BigWorld, player, showGoldBattleRedPoint, international_loadtexture, newRedPoint, ICON_GOLD_BATTLE_RED_POINT, switches, SysEnable8KMapDownload, ICON_BIG_MAP_RED_POINT, setVisible, False
+      literals: ui_main_v2
+    == <module>.UIMain.refreshMemberGoldBattleInfo ==
+      refs: player, hallTeamData, iteritems, gid, posInTeamUI, get_widget_by_path, format, team, uiModes, teamType, const, GameEnterType, GOLD_BATTLE, getChildByName, setVisible, False
+      literals: member-{} | player-info | payment_state | goldBattleInfo | chance
+    == <module>.UIMain.refreshSelfGoldBattleInfo ==
+      refs: Globals, uiMgr, UIGoldBattlePay, refreshPaymentInfo, player, getGoldBattleCurrencyInfo, const, MallCurrencyType, GP, uiModes, playDisappearAnim, DisappearAnimEnum, YELLOW, BLUE
+      literals: chance
+    == <module>.UIMain.hideAll ==
+      refs: _show_all, False
+    == <module>.UIMain.displayAll ==
+      refs: _show_all, True, is_matching, MessageArgs, player, matchingState, matchingStartTime, matchingAuto, gameObject, SendMessage, hideLive, Globals, forbiddenLiveChannels, showRedPoint, redPoints, uiMgr, UIDtsChat, updateChannel
+      literals: state | start | is_auto | onMatching
+    == <module>.UIMain.onMemberUpdate ==
+      refs: _refresh_members, Globals, uiMgr, UIMainBattleGroundInvite, None, refreshInvitationStates
+    == <module>.UIMain.onLeaderChange ==
+      refs: _refresh_members
+    == <module>.UIMain.onMemberReadyChange ==
+      refs: player, hallTeamData, gid, posInTeamUI, team, getChildByName, format, setVisible, checkAllReady
+      literals: member-{} | player-info | mark
+    == <module>.UIMain.checkAllReady ==
+      refs: all_ready, is_leader, is_matching, player, base, matchBattleGround, auto_match
+    == <module>.UIMain.onMemberInWorldChange ==
+      refs: player, hallTeamData, posInTeamUI, team, getChildByName, format, setVisible
+      literals: member-{} | player-info | state
+    == <module>.UIMain.onMemberNicknameChange ==
+      refs: player, hallTeamData, posInTeamUI, team, getChildByName, format, setString
+      literals: member-{} | player-info | name
+    == <module>.UIMain.onMemberIdentifyTagIDChange ==
+      refs: player, hallTeamData, posInTeamUI, team, getChildByName, format, switches, URGENT_SWITCH_ENABLE_IDENTIFY_TAG, const, IdentifyTagType, Default, setVisible, True, client_utils, getIdentifyTagTexture, False
+      literals: member-{} | player-info | name | name_tag | name_tag_image
+    == <module>.UIMain.onIdentifyTagChange ==
+      refs: _init_self_ui
+    == <module>.UIMain.onMatching ==
+      refs: auto_match, _refresh_auto_match, _on_match_canceled, const, BattleMatchState, NONE, _on_matching, MATCHING, _on_match_succeed, ENTERING
+    == <module>.UIMain.onInviteFriendEvent ==
+      refs: touch, phase, TouchPhase, Ended, is_matching, Globals, uiMgr, systemJumpTip, errtxt, I_HALLTEAM_OPERATION_NOT_PERMITTED_WHEN_MATCHING, enter_ui
+      literals: UIMainBattleGroundInvite
+    == <module>.UIMain.onBtnCCLiveTouch ==
+      refs: touch, phase, TouchPhase, Ended, player, base, saLogUIClickFromClient, const, UITypeCode, LIVE, Globals, uiMgr, enter_ui
+      literals: UICCLive | hostUI
+    == <module>.UIMain.onSpiritClick ==
+      refs: touch, phase, TouchPhase, Ended, player, showGMWebView
+    == <module>.UIMain.onSettingClick ==
+      refs: touch, phase, TouchPhase, Ended, switches, PCEnableMode, EnableNewPCSetting, Globals, uiMgr, enter_ui
+      literals: UISettingForPC | hostUI | UISettings
+    == <module>.UIMain.onRandomMatchStateChange ==
+      refs: touch, phase, TouchPhase, Ended, is_leader, Globals, uiMgr, systemJumpTip, errtxt, I_HALLTEAM_OPERATION_NOT_LEADER, is_matching, I_HALLTEAM_OPERATION_NOT_PERMITTED_WHEN_MATCHING, userData, player, base, changeHallTeamMatchingRandom, True
+      literals: turn-on
+    == <module>.UIMain.onAutoMatchStateChange ==
+      refs: touch, phase, TouchPhase, Ended, is_leader, Globals, uiMgr, systemJumpTip, errtxt, I_HALLTEAM_OPERATION_NOT_LEADER, is_matching, I_HALLTEAM_OPERATION_NOT_PERMITTED_WHEN_MATCHING, userData, auto_match, _refresh_auto_match
+      literals: turn-on
+    == <module>.UIMain.onReturnEvent ==
+      refs: touch, phase, TouchPhase, Ended, player, Globals, uiMgr, enter_ui, errtxt, I_HALLTEAM_LEAVE_CONFIRM, None
+      literals: UIDialog | des | confirmCB | cancelCB
+      == <module>.UIMain.onReturnEvent.yes_callback ==
+        refs: player, base, leaveHallTeam
+    == <module>.UIMain.onFriendEvent ==
+      refs: touch, phase, TouchPhase, Ended, Globals, uiMgr, enter_ui
+      literals: UIFriendship | hostUI
+    == <module>.UIMain.onKickMember ==
+      refs: touch, phase, TouchPhase, Ended, player, base, kickHallTeamMember, userData
+      literals: gid
+    == <module>.UIMain.onAssignLeader ==
+      refs: touch, phase, TouchPhase, Ended, player, base, assignHallTeamLeader, userData
+      literals: gid
+    == <module>.UIMain.onAddFriendClick ==
+      refs: touch, phase, TouchPhase, Ended, player, baseRequestFriend, userData, _show_op, False
+      literals: gid | node
+    == <module>.UIMain.onModelClick ==
+      refs: userData, models, touch, phase, TouchPhase, Moved, gid, True, deltaPosition, x, rotate_y, Ended, is_matching, _hide_operations, _show_op, False
+      literals: gid | rotate | model | node
+    == <module>.UIMain.onMaskClick ==
+      refs: touch, phase, TouchPhase, Ended, _show_op, userData, False
+      literals: node
+    == <module>.UIMain.onActivitiesPressEvent ==
+      refs: touch, phase, TouchPhase, Ended, Globals, uiMgr, enter_ui
+      literals: UIDtsActivity | parent
+    == <module>.UIMain.onChangeClothesPressEvent ==
+      refs: touch, phase, TouchPhase, Ended, is_matching, Globals, uiMgr, systemJumpTip, errtxt, I_CANNOT_ENTER_UI_WHEN_MATCHING, switches, EnableDtsAppearance, enter_ui, _g89na_trans
+      literals: UIDtsAppearanceMainController | parent | 540d215311c538de9dd9793e8fc27229
+    == <module>.UIMain.onMallEvent ==
+      refs: touch, phase, TouchPhase, Ended, is_matching, Globals, uiMgr, systemJumpTip, errtxt, I_CANNOT_ENTER_UI_WHEN_MATCHING, switches, EnableDtsAppearance, enter_ui, channel, ad_track_event, _g89na_trans
+      literals: UIMallController | parent | af_shopping_cart | {"appsflyer": {}} | 540d215311c538de9dd9793e8fc27229
+    == <module>.UIMain.onCompetitionEvent ==
+      refs: touch, phase, TouchPhase, Ended, is_matching, Globals, uiMgr, systemJumpTip, errtxt, I_CANNOT_ENTER_UI_WHEN_MATCHING, enter_ui
+      literals: UINationalRank | parent
+    == <module>.UIMain.onRankEvent ==
+      refs: touch, phase, TouchPhase, Ended, Globals, uiMgr, enter_ui, channel, ad_track_event
+      literals: UIRankList | hostUI | af_ranking_chart | {"appsflyer": {}}
+    == <module>.UIMain.refreshFriendOnline ==
+      refs: b_invite, getChildByName, setString, format, onLineFriend, friendNum
+      literals: online | {}/{}
+    == <module>.UIMain.onBtnCCVoice ==
+      refs: touch, phase, TouchPhase, Ended, switches, EnableDtsCCMini, Globals, uiMgr, systemJumpTip, errtxt, I_DTS_CCMINI_CLOSE, SysEnableHallChat, BigWorld, player, SetTalkBase
+    == <module>.UIMain.onBtnCCVoiceLis ==
+      refs: touch, phase, TouchPhase, Ended, switches, EnableDtsCCMini, Globals, uiMgr, systemJumpTip, errtxt, I_DTS_CCMINI_CLOSE, SysEnableHallChat, BigWorld, player, SetMuteBase
+    == <module>.UIMain.onCCVoiceLogin ==
+      refs: switches, SysEnableHallChat, btns_cc, setVisible, Globals, uiMgr, UIDtsChat, SendMessage
+      literals: move_invitation_remind
+    == <module>.UIMain.onBtnQuickMessage ==
+      refs: touch, phase, TouchPhase, Ended, setQuickMsgListVisible, list_quick_message, visible
+    == <module>.UIMain.onQuickMsgBackGroundTouched ==
+      refs: ccui, WIDGET_TOUCHEVENTTYPE_ENDED, setQuickMsgListVisible, False
+    == <module>.UIMain.quickTeamMessage ==
+      refs: touch, phase, TouchPhase, Ended, player, isInFormedTeam, chat, shared_const, ChatMsgTypeEnum, CHANNEL_TEAM, userData, setQuickMsgListVisible, False
+      literals: text
+    == <module>.UIMain.setQuickMsgListVisible ==
+      refs: list_quick_message, setVisible, panel_quick_message
+    == <module>.UIMain.onSetMute ==
+      refs: switches, SysEnableHallChat, EnableDtsCCMini, btn_ccvoice_lis, setBright, True
+    == <module>.UIMain.onSetTalk ==
+      refs: switches, SysEnableHallChat, EnableDtsCCMini, btn_ccvoice, setBright, btnCCvoiceState, True, False
+    == <module>.UIMain.onWelfareBtnClicked ==
+      refs: touch, phase, TouchPhase, Ended, time, mktime, strptime, legacyProperties, getPayRebateVersionData, CLOSE_TIME, switches, URGENT_SWITCH_ENABLE_DAILY_ACTIVITY, Globals, uiMgr, enter_ui, EnableWelfare, EnableLimitPackage, systemJumpTip, errtxt, I_WELFARE_SYS_CLOSED
+      literals: %Y.%m.%d %H:%M:%S | UIWelfareController | 5 | tabType | parent | 2
+    == <module>.UIMain.onLimitWelfareBtnClicked ==
+      refs: touch, phase, TouchPhase, Ended, switches, URGENT_SWITCH_ENABLE_TIME_LIMIT_ACTIVITY_MAIN, Globals, uiMgr, enter_ui, const, TIME_LIMIT_ACTIVITY_DEFAULT_TAB_TYPE, systemJumpTip, _g89na_trans
+      literals: UILimitWelfareController | tabType | subTabType | 37f414dda7dba6d4802c68200f75f9a7
+    == <module>.UIMain.onEnterQuest ==
+      refs: touch, phase, TouchPhase, Ended, BigWorld, player, requestChongdingState
+    == <module>.UIMain.onClickGiveBtnEvent ==
+      refs: touch, phase, TouchPhase, Ended, player, tryBuyGoldBattleChanceForTeamMember, userData
+      literals: gid
+    == <module>.UIMain.onChooseCareer ==
+      refs: touch, phase, TouchPhase, Ended, is_matching, Globals, uiMgr, systemJumpTip, errtxt, I_CANNOT_ENTER_UI_WHEN_MATCHING, enter_ui
+      literals: UIDtsOccupationController | parent
+    == <module>.UIMain.onNickNameChange ==
+      refs: _init_self_ui, _set_profile_nickname
+    == <module>.UIMain.refreshHallColorMotor ==
+      refs: player, dtsVehicleAppearanceList, hallTeamData, iterkeys, append, _real_leader, gid, scene, sum, setColorMotorVisible, True, False
+      literals: 140201 | dtsVehicleAppearanceList
+    == <module>.UIMain.onQueryAssistantRedPoint ==
+      refs: showRedBadge, UIRedHintEnum, UI_TYPE_ASSISTANT, bool
+    == <module>.UIMain.onSelectAssistant ==
+      refs: showRedBadge, UIRedHintEnum, UI_TYPE_ASSISTANT, bool
+    == <module>.UIMain.onUpdateOccupation ==
+      refs: player, hallTeamData, posInTeamUI, team, getChildByName, format, _g89na_trans, tables, DtsOccupation, setTitleText
+      literals: member-{} | eb05281bbbe34e30eefb10df25c0ce75 | NAME | player-info | occupation
+    == <module>.UIMain.onFPSDLCDownloadBtnEvent ==
+      refs: touch, phase, TouchPhase, Ended, player, None, BigMapDownloader, queryBigMapDownloadState, const, DLCType, FPS_MODE, status, PatcherStatus, STATUS_DONE, allowFirstDownloadFPSMode, isPauseDownloadingFPSMode, requestResumeDownloadFPSDLC, base, requestPauseDownloadDLC, requestFirstDownloadDLC
+    == <module>.UIMain.startFPSDLCBreakPointResume ==
+      refs: switches, SysEnableFPSModeDownload, fpsDLC, Find, setVisible, True, BigMapDownloader, startPatch, const, DLCType, FPS_MODE, setBigMapDownloadSpeedLimit, False, StopCoroutine, StartCoroutine
+      literals: downloading | queryFPSDownloadState
+    == <module>.UIMain.queryFPSDownloadState ==
+      refs: True, BigMapDownloader, queryBigMapDownloadState, const, DLCType, FPS_MODE, None, WaitForSeconds, doStartDCTool, status, error, extra, version, error_code, len, PatcherErrorCode, ERR_COMPACITY, Globals, uiMgr, enter_ui, _g89na_trans, False, ERR_NETWORK, player, base, requestLogDLCDownload, refreshFPSDownloadStatus, PatcherStatus, STATUS_DONE, STATUS_PRE_DONE
+      literals: UIDialog | fe05a36b9356491cbd27f65138bbaedb | des | cancelVis | d4fca187ebfdbf4e48925adb02948a43 | confirmCB | cancelCB | version | xstatus | xtwhen | status | twhen
+      == <module>.UIMain.queryFPSDownloadState.yes_callback ==
+        refs: BigMapDownloader, clearBigMapPatch, const, DLCType, FPS_MODE, startFPSDLCBreakPointResume
+      == <module>.UIMain.queryFPSDownloadState.no_callback ==
+    == <module>.UIMain.refreshFPSDownloadStatus ==
+      refs: PatcherStatus, STATUS_INIT, fpsDownloadDes, setString, fpsDownloadLoadingBar, setPercent, fpsDownloadPicBar, STATUS_GETPLIST, STATUS_MAKE_DIFF, STATUS_DOWNLOADING, size, total_size, int, STATUS_UPDATE_PROGRESS, STATUS_UPDATE_CLEAR, STATUS_DONE, STATUS_PRE_DONE, setFPSModeCanUseState, STATUS_UPDATE_CONFIRM, game3d, get_network_type, get_platform, PLATFORM_WIN32, pauseDownloadFPSDLC, Globals, uiMgr, enter_ui, _g89na_trans, False, resumeDownloader, True
+      literals: %d%% | 3 | 5 | 85 | 94 | 96 | 100 | UIDialog | 3e86c3c8a314e3eb73a58da1b2393ab8 | des | confirmCB | cancelCB | 1% | 3% | 5% | 94% | 96% | 100%
+      == <module>.UIMain.refreshFPSDownloadStatus.yes_callback ==
+        refs: player, base, requestResumeDownloadDLC, const, DLCType, BIG_MAP
+      == <module>.UIMain.refreshFPSDownloadStatus.no_callback ==
+    == <module>.UIMain.setFPSModeCanUseState ==
+      refs: player, base, requestChangeMatchFPSModeState, True, PatcherStatus, STATUS_DONE, fpsDownloadReady, setVisible, fpsDownloadPause, False, fpsDownloadContinue, fpsDownloadDownload, Globals, reloadFPSNpk
+    == <module>.UIMain.beginDownloadFPSDLC ==
+      refs: fpsDLC, Find, setVisible, True, StopCoroutine, StartCoroutine, fpsDownloadPause, fpsDownloadContinue, False, fpsDownloadDownload, fpsDownloadReady
+      literals: downloading | queryFPSDownloadState
+    == <module>.UIMain.pauseDownloadFPSDLC ==
+      refs: fpsDLC, Find, setVisible, False, fpsDownloadContinue, True, fpsDownloadDownload, fpsDownloadPause, fpsDownloadReady
+      literals: downloading
+    == <module>.UIMain.resumeDownloadFPSDLC ==
+      refs: beginDownloadFPSDLC
+    == <module>.UIMain.requestResumeDownloadFPSDLC ==
+      refs: game3d, get_network_type, get_platform, PLATFORM_WIN32, Globals, uiMgr, enter_ui, _g89na_trans
+      literals: UIDialog | a1e930209dccfa9deade09d10bb7af1a | des | confirmCB | cancelCB
+      == <module>.UIMain.requestResumeDownloadFPSDLC.yes_callback ==
+        refs: BigWorld, player, base, requestResumeDownloadDLC, const, DLCType, FPS_MODE
+      == <module>.UIMain.requestResumeDownloadFPSDLC.no_callback ==
+    == <module>.UIMain.onSetMatchFPSMode ==
+      refs: fpsDownloadReady, setVisible, True, fpsDownloadDownload, False, fpsDownloadContinue, fpsDownloadPause, fpsDLC, Find
+      literals: downloading
+    == <module>.UIMain.resumeDownloader ==
+      refs: getattr, Globals, None, resume, const, DLCType, FPS_MODE
+      literals: download_mgr
+    == <module>.UIMain.doStartDCTool ==
+      refs: status, error, extra, None, PatcherStatus, STATUS_DONE, DCTool, startDCTool, FPSDLC_DOWNLOAD_PACKET_SUCCESS, STATUS_DOWNLOADING, FPSDLC_DOWNLOAD_PACKET_FAIL, STATUS_GETPLIST, FPSDLC_DOWNLOAD_PACKET_LIST_FAIL, FPSDLC_DOWNLOAD_PACKET_LIST_SUCCESS
+      literals: error_log
+    == <module>.UIMain.setFPSDLCDownloadPanelVisible ==
+      refs: fpsDLC, setVisible, fpsDownloadDes, setString, _g89na_trans, fpsDownloadLoadingBar, setPercent, fpsDownloadPicBar, Find, False
+      literals: fe33d81c61bf0b210ce50b8aad62f183 | downloading
+    == <module>.UIMain.convertByteToMByte ==
+      refs: float
+  == <module>.UIModes ==
+    refs: __name__, __module__, None, BtnAudioType, Default, const, DtsMapBaseType, MAP_4K, True, ClickMid, False, GameStart, btn_func_list, property, player, teamType, setter, teamSize, members_num, mapGroup, is_ready, is_leader, _modes_set, _types_set, is_matching, isInTeam, Awake, _get_ui, refreshGameTypeList, resetTypeBoxBeginState, queryDownloadStateInGame, initTypeBox, startBreakPointResume, MessageHandler, onShowSmallMapBtnEvent, convertByteToMByte, refreshDownloadStatus, resumeDownloader, setBigMapCanUseState, beginDownloadBigMap, pauseDownloadBigMap, resumeDownloadBigMap, queryDownloadState, doStartDCTool, onBigMapBgBtnEvent, onDownloadEvent, startDownloadBigMap, onStartPatch, requestResumeDownloadBigMap, doShowSmallMapBtnEvent, setStartDownloadPanelVisible, onShowBigMapBtnEvent, doShowBigMapBtnEvent, onSetMatchBigMap, playDisappearAnim, on_enter, onMatching, onMemberUpdate, onLeaderChange, onFormTeam, onUnformTeam, onEnterTeam, onLeaveTeam, _set_buttons_when_match, _on_matching, _on_match_canceled, _on_match_succeed, onSetChangeEvent, onTypeChoose, canMatchFPSMode, setBeginGamePanelVisible, refreshTabHuobiVisible, _refresh_ready, _refresh_mode, _refresh_ui_leader, _refresh_no_leader_show, _refresh_members, _init_ui_visibilities, _refresh_type, onTypeOpenChange, onMemberReadyChange, onMatchTypeChange, refreshGlodBattleShow, refreshGoldBattleShowNo8KCheck, onMatchingMapChange, disableClosedModes, checkChangeMode, _can_start_mode, _set_mode, _set_type, onUpdateRankedGame, _check_mode, onMatchModeChange, onMatchRandomChange, onRandomSizeChoose, onModeChoose, onGoEvent, onReadyEvent, onUndoReadyEvent, onCommanderBtnEvent, _init_widget_action, move_to_show, _release_widget_action, OnDestroy
+    literals: ready_panel/ready | path | onReadyEvent | func | user_data | audio_type | ready_panel/undo-ready | onUndoReadyEvent | mode_box/mode/random | onRandomSizeChoose | mode_box/mode/solo | onModeChoose | mode | mode_box/mode/dual | 2 | mode_box/mode/quad | 4 | mode_box/mode/five | 5 | type_box/type/terminator | onTypeChoose | type | mapType | set_open | onSetChangeEvent | set | set_close | type-open | onTypeOpenChange | type-close | start | onGoEvent | download_panel/download | onBigMapBgBtnEvent
+    == <module>.UIModes.player ==
+      refs: BigWorld, player, isinstance, PlayerAthlete, None
+    == <module>.UIModes.teamType ==
+      refs: player, hallTeamType, const, GameEnterType, RANKED
+    == <module>.UIModes.teamType ==
+      refs: player, hallTeamType, changeHallTeamType
+    == <module>.UIModes.teamSize ==
+      refs: player, hallTeamSize
+    == <module>.UIModes.teamSize ==
+      refs: player, hallTeamSize, changeHallTeamSize
+    == <module>.UIModes.members_num ==
+      refs: player, isInTeam, len, hallTeamData
+    == <module>.UIModes.mapGroup ==
+      refs: Globals, isInHall, player, hallTeamMapGroup, const, DtsMapBaseType, MAP_4K
+    == <module>.UIModes.is_ready ==
+      refs: player, hasattr, hallTeamReady, False
+      literals: hallTeamReady
+    == <module>.UIModes.is_leader ==
+      refs: player, isInTeam, hallTeamLeaderGID, gid, True
+    == <module>.UIModes._modes_set ==
+      refs: set_close, isVisible
+    == <module>.UIModes._modes_set ==
+      refs: set_close, setVisible, set_open
+    == <module>.UIModes._types_set ==
+      refs: type_close, isVisible
+    == <module>.UIModes._types_set ==
+      refs: type_close, setVisible, type_open
+    == <module>.UIModes.is_matching ==
+      refs: player, isInTeam, matchingState, const, BattleMatchState, NONE, False
+    == <module>.UIModes.isInTeam ==
+      refs: player, isInFormedTeam, True, False
+    == <module>.UIModes.Awake ==
+      refs: super, UIModes, Awake, False, _modes_set, _types_set, const, DtsMapBaseType, MAP_4K, _mapGroupListType
+    == <module>.UIModes._get_ui ==
+      refs: get_widget_by_path, ready_panel, b_ready, b_undo_ready, b_start, modes, setPosition, getParent, getChildByName, getPosition, _init_widget_action, listViewChooseGameType, Globals, ChangeClipTypeToScissor, refreshGameTypeList, const, DtsMapBaseType, MAP_4K, types, setVisible, False, setString, DtsMapBaseName, Find, bigMapDownloadDes, bigMapDownloadLoadingBar, bigMapDownloadPicBar, modes_text, set_open, set_close, type_open, type_close, gameObject, AddComponent, UIBeginGame, AnimateWidget, widget, beginGameTimeLine, download_panel, AnimateWidgetRenderer, disappearTx, _action, setTimeSpeed
+      literals: ready_panel | ready | undo-ready | start | mode_box/mode | hide_node | type_box/type/choose_game_type_list | type_box/type | terminator | mapType | bigPanel/downloading/cnt | bigPanel/downloading/loadingBar | bigPanel/loadingBar | mode-text | set_open | set_close | type-open | type-close | widget | ui/out_game/ui_main_v2/csd/BattleGroundBeginGame.csb | parent | position | download_panel | ui/g89na/ui_gold_battle_pay/tx_disappear.csb
+    == <module>.UIModes.refreshGameTypeList ==
+      refs: listViewChooseGameType, removeAllItems, const, DTS_DICT_MAPTYPE_GAMETYPE_MAPID, _mapGroupListType, DTS_UI_MAIN_SHOWN_GAMETYPE_ORDER, GameEnterType, GOLD_BATTLE, DtsMapBaseType, MAP_8K, maps_utils, isModeOpen, FPS, switches, SysEnableFPSMode, player, isOpenGoldBattle, get_widget_clone, getChildByName, setString, DTS_TYPE_NAME, setName, GameTypeToName, setVisible, True, binder, SetBinding, WidgetTouchBinding, Widget, BtnAudioType, Default, showGoldBattleRedPoint, QUICK_MODE, pushBackCustomItem
+      literals: reuse/game_type | name | onTypeChoose | userData | type | mapType | audioType | new
+    == <module>.UIModes.resetTypeBoxBeginState ==
+      refs: types, Find, setVisible, True, False
+      literals: bigPanel/loadingBar | bigPanel/bg | bigPanel/img_slogan | bigPanel/bg_shade | bigPanel/other | bigPanel/downloading
+    == <module>.UIModes.queryDownloadStateInGame ==
+      refs: BigMapDownloader, queryBigMapDownloadState, const, DLCType, BIG_MAP, None, status, PatcherStatus, STATUS_DONE, True, Globals, reloadBigMapNpk
+    == <module>.UIModes.initTypeBox ==
+      refs: queryDownloadStateInGame, binder, SetBinding, WidgetTouchBinding, types, Find, None, setSwallowTouches, True, setVisible, False, get_widget_by_path, mapGroup, const, DtsMapBaseType, MAP_8K, doShowBigMapBtnEvent, doShowSmallMapBtnEvent, BigWorld, player, base, requestChangeEnterBigMapState, allowFirstDownloadBigMap, isPauseDownloadingBigMap, resetTypeBoxBeginState, startBreakPointResume, type_close, switches, SysEnable8KMapDownload
+      literals: choosePanel/small | onShowSmallMapBtnEvent | choosePanel/big | onShowBigMapBtnEvent | bigPanel/loadingBar/img_edge | download_panel/continue | bigPanel/bg | onBigMapBgBtnEvent | new | choosePanel
+    == <module>.UIModes.startBreakPointResume ==
+      refs: switches, SysEnable8KMapDownload, types, Find, setVisible, False, True, BigMapDownloader, startPatch, const, DLCType, BIG_MAP, setBigMapDownloadSpeedLimit, StopCoroutine, StartCoroutine
+      literals: bigPanel/other | bigPanel/downloading | queryDownloadState
+    == <module>.UIModes.onShowSmallMapBtnEvent ==
+      refs: touch, phase, TouchPhase, Ended, player, changeHallTeamMapGroup, const, DtsMapBaseType, MAP_4K, doShowSmallMapBtnEvent
+    == <module>.UIModes.convertByteToMByte ==
+      refs: float
+    == <module>.UIModes.refreshDownloadStatus ==
+      refs: PatcherStatus, STATUS_INIT, bigMapDownloadDes, setString, _g89na_trans, bigMapDownloadLoadingBar, setPercent, bigMapDownloadPicBar, STATUS_GETPLIST, STATUS_MAKE_DIFF, STATUS_DOWNLOADING, size, total_size, convertByteToMByte, int, STATUS_UPDATE_PROGRESS, STATUS_UPDATE_CLEAR, STATUS_DONE, STATUS_PRE_DONE, setBigMapCanUseState, STATUS_UPDATE_CONFIRM, game3d, get_network_type, get_platform, PLATFORM_WIN32, pauseDownloadBigMap, Globals, uiMgr, enter_ui, False, resumeDownloader, True
+      literals: fe33d81c61bf0b210ce50b8aad62f183 | 1d180a475b6a61ef69d6ec3bbc60fc7f | 3 | 81de3341a5f8294e74dae769d8095e29 | 5 | %.2fM / %.2fM | 85 | ee8efb07c5a50ee08727a6e04d09747a | 94 | f8bccafc1eebb225217e1c039a86badc | 96 | 495d69f36a640443c235ff5d5c88509b | 100 | UIDialog | 3e86c3c8a314e3eb73a58da1b2393ab8 | des | confirmCB | cancelCB
+      == <module>.UIModes.refreshDownloadStatus.yes_callback ==
+        refs: player, base, requestResumeDownloadDLC, const, DLCType, BIG_MAP
+      == <module>.UIModes.refreshDownloadStatus.no_callback ==
+    == <module>.UIModes.resumeDownloader ==
+      refs: getattr, Globals, None, resume, const, DLCType, BIG_MAP
+      literals: download_mgr
+    == <module>.UIModes.setBigMapCanUseState ==
+      refs: types, Find, setVisible, False, player, base, requestChangeEnterBigMapState, True, _mapGroupListType, const, DtsMapBaseType, MAP_8K, mapGroup, changeHallTeamMapGroup, PatcherStatus, STATUS_DONE, Globals, reloadBigMapNpk
+      literals: bigPanel/loadingBar | bigPanel/bg | bigPanel/img_slogan | bigPanel/bg_shade | bigPanel/downloading | bigPanel/other
+    == <module>.UIModes.beginDownloadBigMap ==
+      refs: types, Find, setVisible, False, True, StopCoroutine, StartCoroutine
+      literals: bigPanel/other | bigPanel/downloading | queryDownloadState
+    == <module>.UIModes.pauseDownloadBigMap ==
+      refs: types, Find, setVisible, False, True, get_widget_by_path
+      literals: bigPanel/downloading | bigPanel/other | download_panel/download | download_panel/downloading
+    == <module>.UIModes.resumeDownloadBigMap ==
+      refs: beginDownloadBigMap, get_widget_by_path, setVisible, False, True
+      literals: download_panel/download | download_panel/downloading
+    == <module>.UIModes.queryDownloadState ==
+      refs: True, BigMapDownloader, queryBigMapDownloadState, const, DLCType, BIG_MAP, None, WaitForSeconds, doStartDCTool, status, error, extra, version, error_code, len, PatcherErrorCode, ERR_COMPACITY, Globals, uiMgr, enter_ui, _g89na_trans, False, ERR_NETWORK, player, base, requestLogDLCDownload, refreshDownloadStatus, PatcherStatus, STATUS_DONE, STATUS_PRE_DONE
+      literals: UIDialog | fe05a36b9356491cbd27f65138bbaedb | des | cancelVis | d4fca187ebfdbf4e48925adb02948a43 | confirmCB | cancelCB | version | xstatus | xtwhen | status | twhen
+      == <module>.UIModes.queryDownloadState.yes_callback ==
+        refs: BigMapDownloader, clearBigMapPatch, const, DLCType, BIG_MAP, startBreakPointResume
+      == <module>.UIModes.queryDownloadState.no_callback ==
+    == <module>.UIModes.doStartDCTool ==
+      refs: status, error, extra, None, PatcherStatus, STATUS_DONE, DCTool, startDCTool, BIGMAP_DOWNLOAD_PACKET_SUCCESS, STATUS_DOWNLOADING, BIGMAP_DOWNLOAD_PACKET_FAIL, STATUS_GETPLIST, BIGMAP_DOWNLOAD_PACKET_LIST_FAIL, BIGMAP_DOWNLOAD_PACKET_LIST_SUCCESS
+      literals: error_log
+    == <module>.UIModes.onBigMapBgBtnEvent ==
+      refs: touch, phase, TouchPhase, Ended, player, None, types, Find, visible, allowFirstDownloadBigMap, isPauseDownloadingBigMap, requestResumeDownloadBigMap, base, requestPauseDownloadDLC, const, DLCType, BIG_MAP, startDownloadBigMap
+      literals: bigPanel
+    == <module>.UIModes.onDownloadEvent ==
+      refs: touch, phase, TouchPhase, Ended, startDownloadBigMap
+    == <module>.UIModes.startDownloadBigMap ==
+      refs: player, base, requestFirstDownloadDLC, const, DLCType, BIG_MAP, Globals, uiMgr, UIMain, refreshGoldBattleRedPoint, bool, getGoldBattle
+      literals: isNew
+    == <module>.UIModes.onStartPatch ==
+      refs: const, DLCType, FPS_MODE, get_widget_by_path, setVisible, False, True
+      literals: download_panel/download | download_panel/downloading
+    == <module>.UIModes.requestResumeDownloadBigMap ==
+      refs: game3d, get_network_type, get_platform, PLATFORM_WIN32, Globals, uiMgr, enter_ui, _g89na_trans, BigWorld, player, base, requestResumeDownloadDLC, const, DLCType, BIG_MAP
+      literals: UIDialog | 3e86c3c8a314e3eb73a58da1b2393ab8 | des | confirmCB | cancelCB
+      == <module>.UIModes.requestResumeDownloadBigMap.yes_callback ==
+        refs: BigWorld, player, base, requestResumeDownloadDLC, const, DLCType, BIG_MAP
+      == <module>.UIModes.requestResumeDownloadBigMap.no_callback ==
+    == <module>.UIModes.doShowSmallMapBtnEvent ==
+      refs: types, Find, setVisible, False, setBright, setEnabled, True, setColor, cc, Color3B, refreshGameTypeList, const, DtsMapBaseType, MAP_4K, setStartDownloadPanelVisible
+      literals: bigPanel | choosePanel/small | choosePanel/big | choosePanel/big/map_name | 255 | choosePanel/small/map_name
+    == <module>.UIModes.setStartDownloadPanelVisible ==
+      refs: isInTeam, get_widget_by_path, setVisible, _refresh_ready, beginGameTimeLine, onStateChange, CAN_START, True, teamType, const, GameEnterType, GOLD_BATTLE, Globals, uiMgr, UIMain, refreshGoldBattlePayVisibility
+      literals: ready_panel | start | download_panel
+    == <module>.UIModes.onShowBigMapBtnEvent ==
+      refs: touch, phase, TouchPhase, Ended, player, changeHallTeamMapGroup, const, DtsMapBaseType, MAP_8K, doShowBigMapBtnEvent
+    == <module>.UIModes.doShowBigMapBtnEvent ==
+      refs: types, Find, setVisible, True, refreshGameTypeList, const, DtsMapBaseType, MAP_8K, setBright, setEnabled, False, setColor, cc, Color3B, setStartDownloadPanelVisible, player, None, allowFirstDownloadBigMap, isPauseDownloadingBigMap, get_widget_by_path, canMatchBigMap
+      literals: bigPanel | choosePanel/small | choosePanel/big | choosePanel/big/map_name | choosePanel/small/map_name | 255 | download_panel/download | download_panel/downloading
+    == <module>.UIModes.onSetMatchBigMap ==
+      refs: types, Find, isBright, setStartDownloadPanelVisible, True, False
+      literals: choosePanel/big
+    == <module>.UIModes.playDisappearAnim ==
+      refs: const, DisappearAnimEnum, BLUE, disappearTx, widget, Play, False
+      literals: blue | yellow
+    == <module>.UIModes.on_enter ==
+      refs: typeModeActionMap, super, UIModes, on_enter, _refresh_members, widget, setVisible, True, initTypeBox, refreshGoldBattleShowNo8KCheck, onMatchRandomChange, ready_panel, members_num
+    == <module>.UIModes.onMatching ==
+      refs: _on_match_canceled, const, BattleMatchState, NONE, _on_matching, MATCHING, _on_match_succeed, ENTERING
+    == <module>.UIModes.onMemberUpdate ==
+      refs: _refresh_members
+    == <module>.UIModes.onLeaderChange ==
+      refs: _refresh_members
+    == <module>.UIModes.onFormTeam ==
+      refs: _refresh_members
+    == <module>.UIModes.onUnformTeam ==
+      refs: _refresh_members
+    == <module>.UIModes.onEnterTeam ==
+    == <module>.UIModes.onLeaveTeam ==
+    == <module>.UIModes._set_buttons_when_match ==
+      refs: widget, setVisible, Globals, uiMgr, UIGoldBattlePay, setTabHuobiVisible
+    == <module>.UIModes._on_matching ==
+      refs: _set_buttons_when_match, False
+    == <module>.UIModes._on_match_canceled ==
+      refs: _set_buttons_when_match, True
+    == <module>.UIModes._on_match_succeed ==
+      refs: _set_buttons_when_match, False
+    == <module>.UIModes.onSetChangeEvent ==
+      refs: touch, phase, TouchPhase, Ended, player, matchingRandom, switches, SysEnableRandomMatchSetSize, is_leader, Globals, uiMgr, systemJumpTip, errtxt, I_HALLTEAM_OPERATION_NOT_LEADER, is_matching, I_HALLTEAM_OPERATION_NOT_PERMITTED_WHEN_MATCHING, userData, _modes_set, _refresh_mode
+      literals: set
+    == <module>.UIModes.onTypeChoose ==
+      refs: touch, phase, TouchPhase, Ended, is_leader, Globals, uiMgr, systemJumpTip, errtxt, I_HALLTEAM_OPERATION_NOT_LEADER, is_matching, I_HALLTEAM_OPERATION_NOT_PERMITTED_WHEN_MATCHING, userData, maps_utils, isModeOpen, getModeCloseTips, BigWorld, player, getHallTeamMemberCnt, False, _types_set, _refresh_type, const, GameEnterType, NORMAL, enter_ui, GOLD_BATTLE, checkTeamGoldOpen, tryReadGoldBattleNew, changeHallTeamMapGroup, teamType
+      literals: type | mapType | UIDtsCustomRoomEntrance
+    == <module>.UIModes.canMatchFPSMode ==
+      refs: False, setFPSDLCDownloadPanelVisible, True, player, allowFirstDownloadFPSMode, isPauseDownloadingFPSMode, get_widget_by_path, setVisible, _types_set, _refresh_type, canMatchFPSMode
+      literals: download_panel/download | download_panel/downloading | download_panel
+    == <module>.UIModes.setBeginGamePanelVisible ==
+      refs: _init_ui_visibilities, members_num, ready_panel, setVisible, b_start, beginGameTimeLine
+    == <module>.UIModes.refreshTabHuobiVisible ==
+      refs: Globals, uiMgr, UIGoldBattlePay, setTabHuobiVisible, _modes_set, _types_set
+    == <module>.UIModes._refresh_ready ==
+      refs: ready_panel, isVisible, is_ready, beginGameTimeLine, onStateChange, CAN_CANCEL_READY, b_undo_ready, CAN_READY, b_ready, setVisible
+    == <module>.UIModes._refresh_mode ==
+      refs: is_leader, False, _modes_set, move_to_show, modes, refreshTabHuobiVisible
+    == <module>.UIModes._refresh_ui_leader ==
+      refs: _refresh_mode, _refresh_type, _refresh_no_leader_show
+    == <module>.UIModes._refresh_no_leader_show ==
+      refs: is_leader, get_widget_by_path, setVisible, False, b_start, members_num, ready_panel
+      literals: download_panel
+    == <module>.UIModes._refresh_members ==
+      refs: _init_ui_visibilities, _refresh_ready, _refresh_ui_leader, onMatchingMapChange
+    == <module>.UIModes._init_ui_visibilities ==
+      refs: get_widget_by_path, isVisible, b_start, setVisible, members_num, ready_panel, beginGameTimeLine, True, False, onStateChange, CAN_START
+      literals: download_panel
+    == <module>.UIModes._refresh_type ==
+      refs: is_leader, False, _types_set, move_to_show, types, refreshTabHuobiVisible
+    == <module>.UIModes.onTypeOpenChange ==
+      refs: touch, phase, TouchPhase, Ended, player, matchingRandom, is_leader, Globals, uiMgr, systemJumpTip, errtxt, I_HALLTEAM_OPERATION_NOT_LEADER, is_matching, I_HALLTEAM_OPERATION_NOT_PERMITTED_WHEN_MATCHING, userData, _types_set, _refresh_type
+      literals: type
+    == <module>.UIModes.onMemberReadyChange ==
+      refs: player, gid, _refresh_ready
+    == <module>.UIModes.onMatchTypeChange ==
+      refs: player, matchingRandom, get_widget_by_path, setString, errtxt, I_MATCH_RANDOM_MAP, const, DTS_TYPE_NAME, teamType, _set_type, _set_mode, refreshGlodBattleShow
+      literals: type-text
+    == <module>.UIModes.refreshGlodBattleShow ==
+      refs: maps_utils, isMap8K, player, matchingMapID, canMatchBigMap, Globals, uiMgr, UIGoldBattlePay, leave_ui, UIMain, refreshGoldBattlePayVisibility, teamType, refreshMemberGoldBattleInfo
+      literals: UIGoldBattlePay
+    == <module>.UIModes.refreshGoldBattleShowNo8KCheck ==
+      refs: Globals, uiMgr, UIMain, refreshGoldBattlePayVisibility, teamType, refreshMemberGoldBattleInfo
+    == <module>.UIModes.onMatchingMapChange ==
+      refs: player, matchingRandom, get_widget_by_path, setString, errtxt, I_MATCH_RANDOM_MAP, const, DtsMapBaseName, hallTeamMapGroup, onMatchTypeChange
+      literals: mapType
+    == <module>.UIModes.disableClosedModes ==
+      refs: const, TeamSizeToName, modes, getChildByName, NUM_TO_MODE_STR, maps_utils, isSubModeOpen, mapGroup, teamType, player, matchingRandom, setEnabled, True, setBright, False, setVisible
+      literals: choose
+    == <module>.UIModes.checkChangeMode ==
+      refs: MEMBER_NUM_TO_MODE_NUM, members_num, Globals, uiMgr, systemJumpTip, _g89na_trans, teamSize, player, matchingRandom, base, changeHallTeamMatchingRandom, False
+      literals: 0250319686113e988bd7d2e13ea41b21
+    == <module>.UIModes._can_start_mode ==
+      refs: teamType, const, GameEnterType, RANKED, teamSize, player, openRankedGame, True
+    == <module>.UIModes._set_mode ==
+      refs: MEMBER_NUM_TO_MODE_NUM, members_num, NUM_TO_MODE_STR, iteritems, modes, getChildByName, setEnabled, setBright, player, matchingRandom, matchingRandomSize, setVisible, False, teamSize, True, modes_text, setString, errtxt, I_MATCH_RANDOM, const, TeamSizeToName, disableClosedModes
+      literals: choose | bg | bg_random | random
+    == <module>.UIModes._set_type ==
+      refs: listViewChooseGameType, getItems, getChildByName, setVisible, const, GameTypeToName, teamType, getName, Globals, uiMgr, UIMain, setOccupationButtenVisible, GameEnterType, MATCHING
+      literals: choose
+    == <module>.UIModes.onUpdateRankedGame ==
+      refs: _set_mode
+    == <module>.UIModes._check_mode ==
+      refs: _set_mode
+    == <module>.UIModes.onMatchModeChange ==
+      refs: _set_mode
+    == <module>.UIModes.onMatchRandomChange ==
+      refs: _types_set, False, move_to_show, types, _modes_set, modes, player, matchingRandom, type_open, setBright, getChildByName, setVisible, True, switches, SysEnableRandomMatchSetSize, set_open, setStartDownloadPanelVisible
+      literals: img_up | img_locked
+    == <module>.UIModes.onRandomSizeChoose ==
+      refs: touch, phase, TouchPhase, Ended, is_leader, Globals, uiMgr, systemJumpTip, errtxt, I_HALLTEAM_OPERATION_NOT_LEADER, is_matching, I_HALLTEAM_OPERATION_NOT_PERMITTED_WHEN_MATCHING, False, _modes_set, _refresh_mode, player, matchingRandom, base, changeHallTeamMatchingRandom, True
+    == <module>.UIModes.onModeChoose ==
+      refs: touch, phase, TouchPhase, Ended, is_leader, Globals, uiMgr, systemJumpTip, errtxt, I_HALLTEAM_OPERATION_NOT_LEADER, is_matching, I_HALLTEAM_OPERATION_NOT_PERMITTED_WHEN_MATCHING, userData, False, _modes_set, _refresh_mode, checkChangeMode
+      literals: mode
+    == <module>.UIModes.onGoEvent ==
+      refs: touch, phase, TouchPhase, Ended, player, isInTeam, base, createHallTeam, hallTeamType, getReadyForBattleGround
+    == <module>.UIModes.onReadyEvent ==
+      refs: touch, phase, TouchPhase, Ended, player, getReadyForBattleGround
+    == <module>.UIModes.onUndoReadyEvent ==
+      refs: touch, phase, TouchPhase, Ended, player, base, notReadyForBattleGround
+    == <module>.UIModes.onCommanderBtnEvent ==
+      refs: touch, phase, TouchPhase, Ended, player, isInFormedTeam, is_matching, Globals, uiMgr, systemJumpTip, errtxt, I_CANNOT_ENTER_UI_WHEN_MATCHING, base, startCommanderMode
+    == <module>.UIModes._init_widget_action ==
+      refs: getParent, getChildByName, getPosition, cc, MoveTo, create, EaseOut, hideAction, retain, showAction
+      literals: hide_node | 2 | show_node
+    == <module>.UIModes.move_to_show ==
+      refs: stopAction, showAction, hideAction, runAction, typeModeActionMap, append, remove, Globals, uiMgr, UIGoldBattlePay, len, setHuoBiVisible, False, True
+    == <module>.UIModes._release_widget_action ==
+      refs: stopAction, showAction, hideAction, release
+    == <module>.UIModes.OnDestroy ==
+      refs: _release_widget_action, modes, types, super, UIModes, OnDestroy
+  == <module>.UIBeginGame ==
+    refs: __name__, __module__, Awake, setVisible, property, state, setter, cancelReadyCallBack, playChange, prepareCallBack, None, False, play_ui_anim, MessageHandler, onStateChange
+    == <module>.UIBeginGame.Awake ==
+      refs: super, UIBeginGame, Awake, NONE_STATE, _state, None, currentWidget, widget, setEnabled, False, getChildByName, anchor, _action, setTimeSpeed
+      literals: anchor-bottom-right
+    == <module>.UIBeginGame.setVisible ==
+      refs: widget, setVisible
+    == <module>.UIBeginGame.state ==
+      refs: _state
+    == <module>.UIBeginGame.state ==
+      refs: state, anchor, setVisible, True, NONE_STATE, play_ui_anim, CAN_START, CAN_READY, playChange, prepareCallBack, CAN_CANCEL_READY, cancelReadyCallBack, _state
+      literals: start
+    == <module>.UIBeginGame.cancelReadyCallBack ==
+      refs: anchor, setVisible, False, play_ui_anim
+    == <module>.UIBeginGame.playChange ==
+      refs: play_ui_anim, False, currentWidget, cc, FadeIn, create, runAction
+      literals: change
+    == <module>.UIBeginGame.prepareCallBack ==
+      refs: play_ui_anim, True
+      literals: prepare
+    == <module>.UIBeginGame.play_ui_anim ==
+      refs: widget, Stop, None, removeEndCallback, Play
+    == <module>.UIBeginGame.onStateChange ==
+      refs: state, currentWidget
+  == <module>.SpringFestival ==
+    refs: __name__, __module__, prefix, Awake, MessageHandler, onMatching, _on_matching, _resumeIdle, _onNewYearEnd, _on_match_canceled, _on_match_succeed
+    literals: tps/chr/1p/vo/new_year/vo_newyear_{}_{}
+    == <module>.SpringFestival.Awake ==
+      refs: GetComponent, panel, rands, lastVoiceList, eventDict, map, xrange, prefix, format
+      literals: UIMain | 5
+      == <module>.SpringFestival.Awake.<lambda> ==
+        refs: AudioClip, prefix, format
+    == <module>.SpringFestival.onMatching ==
+      refs: switches, URGENT_SWITCH_ENABLE_SPRING_WISHES, _on_match_canceled, const, BattleMatchState, NONE, _on_matching, MATCHING, _on_match_succeed, ENTERING
+    == <module>.SpringFestival._on_matching ==
+      refs: world, panel, models, random, choice, rands, lastRand, len, filter, itervalues, eventDict, prefix, format, lastVoiceList, Start, iteritems, dataIdToAniID, register_anim_key_event, None, play_animation, TRANSIT_TYPE_DEFAULT, PLAY_FLAG_NO_LOOP
+      literals: 2 | new_year_0{} | dataID | new_year_03 | model | end
+      == <module>.SpringFestival._on_matching.<lambda> ==
+        literals: characterType | 10002
+      == <module>.SpringFestival._on_matching.<lambda> ==
+        literals: characterType | 10005
+      == <module>.SpringFestival._on_matching.<lambda> ==
+        refs: _onNewYearEnd
+    == <module>.SpringFestival._resumeIdle ==
+      refs: panel, models, iteritems, _onNewYearEnd, None, lastVoiceList, Stop
+      literals: model | dataID
+    == <module>.SpringFestival._onNewYearEnd ==
+      refs: panel, models, world, legacyProperties, getSelectcharacterData, play_animation, IDLE_ANIM_NAME, TRANSIT_TYPE_CROSS, PLAY_FLAG_LOOP
+    == <module>.SpringFestival._on_match_canceled ==
+      refs: _resumeIdle
+    == <module>.SpringFestival._on_match_succeed ==
+  == <module>.DebugCheat ==
+    refs: __name__, __module__, Awake, _init_widgets, _bind_buttons, None, _bind, MessageHandler, onQaPanelButtonEvent, onGmCommandButtonEvent, onGmPanelButtonEvent, onRecorderButtonEvent
+    == <module>.DebugCheat.Awake ==
+      refs: GetComponent, panel, debug_path, _init_widgets, _bind_buttons
+      literals: UIMain | anchor-bottom-middle/debug-cheat
+    == <module>.DebugCheat._init_widgets ==
+      refs: shared, switches, panel, get_widget_by_path, debug_path, setVisible, EnableDebugUI
+    == <module>.DebugCheat._bind_buttons ==
+      refs: _bind, panel, get_widget_by_path, debug_path
+      literals: /qa-panel | onQaPanelButtonEvent | /gm-command | onGmCommandButtonEvent | /gm-panel | onGmPanelButtonEvent | /recorder | onRecorderButtonEvent
+    == <module>.DebugCheat._bind ==
+      refs: panel, binder, SetBinding, WidgetTouchBinding
+    == <module>.DebugCheat.onQaPanelButtonEvent ==
+      refs: True, handled, touch, phase, TouchPhase, Ended, game, NeoXKey, VK_F6, virtualKey, MSG_KEY_UP, Input, ____keys__, append
+    == <module>.DebugCheat.onGmCommandButtonEvent ==
+      refs: touch, phase, TouchPhase, Ended, Globals, uiMgr, enter_ui
+      literals: UIDebug
+    == <module>.DebugCheat.onGmPanelButtonEvent ==
+      refs: touch, phase, TouchPhase, Ended, Globals, uiMgr, enter_ui
+      literals: UIDebugGM
+    == <module>.DebugCheat.onRecorderButtonEvent ==
+      refs: touch, phase, TouchPhase, Ended, ccrecorder, get_show_state, Globals, ccdriverRecorder, switchCCState
+  == <module>.createGO ==
+    refs: Application, CreateGameObject, AddComponent, UIMain, DebugCheat, UIAdvertisementBanner, UIFreeTreasureChest, UIMainDailyActivity, switches, URGENT_SWITCH_ENABLE_SPRING_WISHES, SpringFestival
+    literals: UIMain
+

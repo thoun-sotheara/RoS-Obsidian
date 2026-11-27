@@ -1,0 +1,110 @@
+################################################################
+# MODULE: D:/h45na/pc_tmp/publish/script\helpers\character_scene.py   (sig cec11a91)
+################################################################
+== <module> ==
+  refs: libclaudia.internals, ResourceController, libclaudia, Mathf, Time, GameObject, Vector3, shared, legacyProperties, f4logging, helpers.AsyncLoader, AsyncDressLoader, math3d, world, game3d, BigWorld, math, rc, render, Timer, shared_const, dts_appearance_utils, CAMERA_PHASE_DICT, getCameraTranslateParam, getCameraOldPhaseOffsetVec3, object, HallScene
+  literals: -3 | -18 | ration_bkg | 10 | HallScene
+  == <module>.getCameraTranslateParam ==
+    refs: xrange, min, max, CAMERA_PHASE_DICT
+    literals: ration_bkg
+  == <module>.getCameraOldPhaseOffsetVec3 ==
+    refs: math3d, vector, xrange, min, CAMERA_PHASE_DICT
+  == <module>.HallScene ==
+    refs: __name__, __module__, __init__, gmReloadConfig, init, None, createDressModelAsync, createOtherDressModel, onLoadOtherDressModel, createItemModel, onCreateItemModel, onLoadDressModel, switchCameraToSportModel, getCameraPos, getPartsStyles, setModelVisible, getModelVisible, release, refreshPlayerDressInfo, refreshDressInfo, initDressInfo, resetCharacterModel, enableDOF, disableDOF, init_cam_trans, enterControllerTranslateCamera, leaveControllerTranslateCamera, enterFullScreenTranslateCamera, leaveFullScreenTranslateCamera, translateCameraAndPlayer, _cancelMoveCameraTimer, _moveCameraTimerCallback, zoomInCamera, refreshBoxSfxState, stopAllBoxSfx, _setSfxGroupState, setColorMotorVisible, setFireWorksVisible, showHallScene, showBgEffect
+    == <module>.HallScene.__init__ ==
+      refs: scene, None, model, loaders, characterType, True, modelVisible, get_models, allSceneModel, GameObject, Find, GetComponent, sfx_mgr, bg_effect, False, bg_motor_visible, translateCameraTimer, cameraTranslateParam
+      literals: SfxMgr
+    == <module>.HallScene.gmReloadConfig ==
+      refs: legacyProperties, getSelectcharacterData, scene, active_camera, math3d, vector, CAMERA_POS, CAMERA_FORWARD, set_placement, game3d, get_window_size, set_perspect, CAMERA_ANGLE, CAMERA_ASPECT, CAMERA_MIN_Z, CAMERA_MAX_Z, CHARACTER_SCALE, model, scale, CHARACTER_POS, position
+      literals: 2
+    == <module>.HallScene.init ==
+      refs: characterType, legacyProperties, getSelectcharacterData, math3d, vector, CAMERA_POS, scene, viewer_position, view_range, create_camera, True, CAMERA_FORWARD, set_placement, game3d, get_window_size, CAMERA_ANGLE, math, atan, tan, Mathf, PI, set_perspect, CAMERA_MIN_Z, CAMERA_MAX_Z, enable_render, render, get_render_system_name, world, enable_shadowmap
+      literals: 1000 | 2 | GLES2
+    == <module>.HallScene.createDressModelAsync ==
+      refs: ResourceController, g_resource_controller, preload_resource
+      == <module>.HallScene.createDressModelAsync.<lambda> ==
+        refs: onLoadDressModel
+    == <module>.HallScene.createOtherDressModel ==
+      refs: ResourceController, g_resource_controller, preload_resource
+      == <module>.HallScene.createOtherDressModel.<lambda> ==
+        refs: onLoadOtherDressModel
+    == <module>.HallScene.onLoadOtherDressModel ==
+      refs: scene, None, create_model, True, cast_shadow, receive_shadow, legacyProperties, getSelectcharacterData, math3d, vector, CHARACTER_SCALE, scale, CHARACTER_POS, position, euler_to_matrix, DEFAULT_EULER, matrix, do_rotation, rotation_matrix
+    == <module>.HallScene.createItemModel ==
+      refs: ResourceController, g_resource_controller, preload_resource
+      == <module>.HallScene.createItemModel.<lambda> ==
+        refs: onCreateItemModel
+    == <module>.HallScene.onCreateItemModel ==
+      refs: scene, None, create_model, True, cast_shadow, receive_shadow, legacyProperties, getSelectcharacterData, math3d, vector, CHARACTER_SCALE, scale, CHARACTER_POS, position, euler_to_matrix, DEFAULT_EULER, matrix, do_rotation, rotation_matrix
+    == <module>.HallScene.onLoadDressModel ==
+      refs: scene, None, create_model, model, True, cast_shadow, receive_shadow, legacyProperties, getSelectcharacterData, math3d, vector, CHARACTER_SCALE, scale, CHARACTER_POS, position, euler_to_matrix, DEFAULT_EULER, matrix, do_rotation, rotation_matrix, play_animation, world, TRANSIT_TYPE_CROSS, PLAY_FLAG_LOOP, AsyncDressLoader, modelVisible, wear_all, loaders, append, initDressInfo, characterType, BigWorld, player, dtsBodyAppearanceList, getDtsWearableAppearanceList, getDtsHallPropData, PROP_TYPE, PROP_ITEM_ID
+      literals: login_idle_01 | autoVisible | isVisible
+    == <module>.HallScene.switchCameraToSportModel ==
+      refs: legacyProperties, getSelectcharacterData, math3d, vector, CHARACTER_POS, cross, normalize, getCameraPos, model, set_placement, scene, active_camera, play_animation, world, TRANSIT_TYPE_CROSS, PLAY_FLAG_LOOP
+      literals: stand_rush
+    == <module>.HallScene.getCameraPos ==
+      literals: 5 | 16 | 22 | 2 | -60 | -3
+    == <module>.HallScene.getPartsStyles ==
+      refs: legacyProperties, getCharactersData, GENDER, append, getDtsHallPropData, PROP_TYPE, PART, STYLE, getBattleGroundPropData, APPEAR, ValueError, format, dts_appearance_utils, getBattleGroundPropAppearanceAllPropIDs, getBattleGroundPropAppearancePropPartAndStyle, index
+      literals: [zangxiao][frs] character_scene init: item {} has no corresponding model for gender {}
+    == <module>.HallScene.setModelVisible ==
+      refs: modelVisible, loaders, isVisible, model, visible
+    == <module>.HallScene.getModelVisible ==
+      refs: modelVisible
+    == <module>.HallScene.release ==
+      refs: _cancelMoveCameraTimer, None, model, scene, bg_effect, loaders, release, world, enable_shadowmap, False
+    == <module>.HallScene.refreshPlayerDressInfo ==
+      refs: refreshDressInfo, loaders, characterType
+    == <module>.HallScene.refreshDressInfo ==
+      refs: legacyProperties, getCharactersData, dtsShowDressInfo, getPartsStyles, wear_all
+    == <module>.HallScene.initDressInfo ==
+      refs: legacyProperties, getCharactersData, dtsShowDressInfo, getPartsStyles, wear_all
+    == <module>.HallScene.resetCharacterModel ==
+      refs: model, destroy, None, loaders, release, characterType
+    == <module>.HallScene.enableDOF ==
+      refs: game3d, get_platform, PLATFORM_ANDROID, render, scene, active_camera, z_range, set_post_process_active, True, get_post_process_material, set_var
+      literals: dof_mobile | farPlane | nearPlane | focusDist | focusRange
+    == <module>.HallScene.disableDOF ==
+      refs: game3d, get_platform, PLATFORM_ANDROID, render, set_post_process_active, False
+      literals: dof_mobile
+    == <module>.HallScene.init_cam_trans ==
+      refs: hasattr, cameraPhase, cameraOldPhase, cameraPhaseTarget, scene, get_model, bkg_model1, bkg_model2, bkg_model_motor, position, bkg_pos1, bkg_pos2, bkg_pos_motor, math3d, vector, cam_pos_offset, legacyProperties, getSelectcharacterData, CAMERA_POS, cam_pos, setColorMotorVisible, BigWorld, player, dtsVehicleAppearanceList
+      literals: cameraPhase | plane_bg_1 | plane_bg_2 | plane_motor | 140201
+    == <module>.HallScene.enterControllerTranslateCamera ==
+      refs: init_cam_trans, translateCameraAndPlayer, stopAllBoxSfx
+    == <module>.HallScene.leaveControllerTranslateCamera ==
+      refs: translateCameraAndPlayer
+    == <module>.HallScene.enterFullScreenTranslateCamera ==
+      refs: init_cam_trans, translateCameraAndPlayer
+      literals: 2
+    == <module>.HallScene.leaveFullScreenTranslateCamera ==
+      refs: zoomInCamera, translateCameraAndPlayer
+    == <module>.HallScene.translateCameraAndPlayer ==
+      refs: cameraPhaseTarget, _cancelMoveCameraTimer, Timer, addRepeatTimer, _moveCameraTimerCallback, translateCameraTimer
+    == <module>.HallScene._cancelMoveCameraTimer ==
+      refs: translateCameraTimer, Timer, delTimer
+    == <module>.HallScene._moveCameraTimerCallback ==
+      refs: abs, cameraPhase, cameraPhaseTarget, _cancelMoveCameraTimer, cameraOldPhase, refreshBoxSfxState, Time, deltaTime, Mathf, Lerp, getCameraTranslateParam, math3d, vector, math, floor, getCameraOldPhaseOffsetVec3, scene, active_camera, cam_pos, position, bkg_pos1, bkg_model1, bkg_pos2, bkg_model2, bkg_pos_motor, bkg_model_motor, all_materials, set_var
+      literals: blur_factor | perspect_factor
+    == <module>.HallScene.zoomInCamera ==
+      refs: scene, active_camera, float, fov
+      literals: 100
+    == <module>.HallScene.refreshBoxSfxState ==
+      refs: init_cam_trans, BigWorld, player, None, firstPayStateAdvance, shared_const, FirstPayAwardStatusEnum, DONE, _setSfxGroupState, False, True, blackMarketState, BlackMarketStateEnum, OPENED, render, material_group_data, bkg_model1, set_material_group_data
+      literals: blank | firstpay | blackmarket | model/background/plane_bg1_2.mtg | model/background/plane_bg1.mtg
+    == <module>.HallScene.stopAllBoxSfx ==
+      refs: _setSfxGroupState, False
+      literals: blank | firstpay | blackmarket
+    == <module>.HallScene._setSfxGroupState ==
+      refs: scene, get_sfxes_in_group, restart, shutdown
+    == <module>.HallScene.setColorMotorVisible ==
+      refs: bg_motor_visible, bg_effect, None, bkg_model_motor, visible
+    == <module>.HallScene.setFireWorksVisible ==
+      refs: _setSfxGroupState
+      literals: fireworks
+    == <module>.HallScene.showHallScene ==
+      refs: bkg_model1, visible, bkg_model2, bkg_model_motor, bg_effect, None, bg_motor_visible
+    == <module>.HallScene.showBgEffect ==
+      refs: bg_effect, None, sfx_mgr, castNormalSfx, rc, HALL_WEAPON_BG_EFFECT, Vector3, True, Stop, showHallScene
+      literals: -100 | scale | loop
+

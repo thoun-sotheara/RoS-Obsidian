@@ -1,0 +1,146 @@
+[baseapp-force] RUN-MARKER LOGIN-STAGE5-20260718-A
+[baseapp-force] armed base=0xf10000 bfctx=4168 bytes
+[baseapp-force] live for 300s
+[baseapp-force] forced filter=0x2f1385c8 sched=0x31722e38 at EncryptionFilter::recv
+[baseapp-force] baseApp bare-u32 reply reader reached
+[baseapp-force] baseApp reply consumer reached
+[baseapp-force] ServerConnection::logOnComplete entered
+[baseapp-force] ServerConnection::createBasePlayer entered sc=0x175623e0
+[baseapp-force] createBasePlayer decoded id=0x1000001 type=0x13
+[baseapp-force] ClientApp::onBasePlayerCreate entered clientApp=0x175623d8 id=0x1000001 type=0x13
+[baseapp-force] EntityType::newEntity entered etype=0x1c497948 id=0x1000001
+[baseapp-force] EntityType::newEntity leave id=0x1000001 entity=0x31e5b7d0
+[baseapp-force] PlayerManager::setPlayer entered mgr=0x2ffa28c entity=0x31e5b7d0 desc=0x1c497948 eid=0x1000001
+[baseapp-force] EntityType::pPlayerClass entered etype=0x1c497948
+[baseapp-force] EntityType::pPlayerClass hit key=PlayerLoginProxy playerClass=0x1ee336f0
+[baseapp-force] EntityType::pPlayerClass leave etype=0x1c497948 ret=0x1ee336f0
+[baseapp-force] PlayerManager::setPlayer reject branch: entity description is NOT player-capable
+[baseapp-force] EntityType::pPlayerClass entered etype=0x1c497948
+[baseapp-force] EntityType::pPlayerClass leave etype=0x1c497948 ret=0x1ee336f0
+[baseapp-force] PlayerManager::setPlayer about to call Entity::makePlayer
+[baseapp-force] Entity::makePlayer entered entity=0x31e5b7d0
+[baseapp-force] EntityType::pPlayerClass entered etype=0x1c497948
+[baseapp-force] EntityType::pPlayerClass leave etype=0x1c497948 ret=0x1ee336f0
+[baseapp-force] EntityType::pPlayerClass entered etype=0x1c497948
+[baseapp-force] EntityType::pPlayerClass leave etype=0x1c497948 ret=0x1ee336f0
+[baseapp-force] Player::onBecomePlayer native call site reached entity=0x31e5b7d0
+[baseapp-force] Entity::makePlayer leave entity=0x31e5b7d0 ret=0x1
+[baseapp-force] PlayerManager::setPlayer leave entity=0x31e5b7d0 ret=0x1
+[baseapp-force] ClientApp::onBasePlayerCreate leave id=0x1000001 type=0x13 ret=0xe7f501
+[baseapp-force] scan ClientApp after onBasePlayerCreate type=0x13 0x175623d8 hits +0x100=0x1000001, +0xe88=0x1000001
+[baseapp-force] ServerConnection::createBasePlayer ret=0x0
+[baseapp-force] scan ServerConnection after createBasePlayer 0x175623e0 hits +0xf8=0x1000001, +0xe80=0x1000001
+[baseapp-force] ServerConnection::createBasePlayer entered sc=0x175623e0
+[baseapp-force] createBasePlayer decoded id=0x1000002 type=0x14
+[baseapp-force] ClientApp::onBasePlayerCreate entered clientApp=0x175623d8 id=0x1000002 type=0x14
+[baseapp-force] EntityType::newEntity entered etype=0x1c498ba8 id=0x1000002
+[baseapp-force] EntityType::newEntity leave id=0x1000002 entity=0x31e5c358
+[baseapp-force] PlayerManager::setPlayer entered mgr=0x2ffa28c entity=0x31e5c358 desc=0x1c498ba8 eid=0x1000002
+[baseapp-force] EntityType::pPlayerClass entered etype=0x1c498ba8
+[baseapp-force] EntityType::pPlayerClass hit key=PlayerAccount playerClass=0x1ee2ffa8
+[baseapp-force] EntityType::pPlayerClass leave etype=0x1c498ba8 ret=0x1ee2ffa8
+[baseapp-force] PlayerManager::setPlayer reject branch: entity description is NOT player-capable
+[baseapp-force] EntityType::pPlayerClass entered etype=0x1c498ba8
+[baseapp-force] EntityType::pPlayerClass leave etype=0x1c498ba8 ret=0x1ee2ffa8
+[baseapp-force] PlayerManager::setPlayer about to call Entity::makePlayer
+[baseapp-force] Entity::makePlayer entered entity=0x31e5c358
+[baseapp-force] EntityType::pPlayerClass entered etype=0x1c498ba8
+[baseapp-force] EntityType::pPlayerClass leave etype=0x1c498ba8 ret=0x1ee2ffa8
+[baseapp-force] EntityType::pPlayerClass entered etype=0x1c498ba8
+[baseapp-force] EntityType::pPlayerClass leave etype=0x1c498ba8 ret=0x1ee2ffa8
+[baseapp-force] Player::onBecomePlayer native call site reached entity=0x31e5c358
+[baseapp-force] Entity::makePlayer leave entity=0x31e5c358 ret=0x1
+[baseapp-force] PlayerManager::setPlayer leave entity=0x31e5c358 ret=0x1
+[baseapp-force] ClientApp::onBasePlayerCreate leave id=0x1000002 type=0x14 ret=0xe7f501
+[baseapp-force] scan ClientApp after onBasePlayerCreate type=0x14 0x175623d8 hits +0x100=0x1000002, +0xe88=0x1000002
+[baseapp-force] ServerConnection::createBasePlayer ret=0x0
+[baseapp-force] scan ServerConnection after createBasePlayer 0x175623e0 hits +0xf8=0x1000002, +0xe80=0x1000002
+[baseapp-force] heartbeat forced=11
+[baseapp-force] heartbeat forced=16
+[baseapp-force] heartbeat forced=21
+[baseapp-force] heartbeat forced=26
+[baseapp-force] heartbeat forced=31
+[baseapp-force] heartbeat forced=36
+[baseapp-force] heartbeat forced=40
+[baseapp-force] heartbeat forced=44
+[baseapp-force] heartbeat forced=51
+[baseapp-force] heartbeat forced=56
+[baseapp-force] heartbeat forced=61
+[baseapp-force] PlayerManager::setPlayer entered mgr=0x2ffa28c entity=0x0 desc=0x0 eid=0x0
+[baseapp-force] PlayerManager::setPlayer reject branch: new entity missing or not player-capable
+[baseapp-force] PlayerManager::setPlayer leave entity=0x0 ret=0x1
+[baseapp-force] PlayerManager::setPlayer entered mgr=0x2ffa28c entity=0x0 desc=0x0 eid=0x0
+[baseapp-force] PlayerManager::setPlayer leave entity=0x0 ret=0x1
+^C[baseapp-force] RUN-MARKER LOGIN-STAGE5-20260718-A
+[baseapp-force] RUN-MARKER LOGIN-STAGE5-20260718-A
+[baseapp-force] forced filter=0x16a233a0 sched=0x1e050ae0 at EncryptionFilter::recv
+[baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[baseapp-force] RUN-MARKER LOGIN-STAGE5-20260718-A
+[baseapp-force] forced filter=0xd2492e0 sched=0x17a006c0 at EncryptionFilter::recv
+[baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[baseapp-force] RUN-MARKER LOGIN-STAGE5-20260718-A
+[baseapp-force] forced filter=0x175de440 sched=0x11835f48 at EncryptionFilter::recv
+[baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[baseapp-force] RUN-MARKER LOGIN-STAGE5-20260718-A
+[baseapp-force] forced filter=0x1fe7b0b8 sched=0x20371e30 at EncryptionFilter::recv
+[baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[baseapp-force] RUN-MARKER LOGIN-STAGE5-20260718-A
+[baseapp-force] forced filter=0x1a5ed240 sched=0x204f7120 at EncryptionFilter::recv
+[baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[baseapp-force] RUN-MARKER LOGIN-STAGE5-20260718-A
+[baseapp-force] RUN-MARKER LOGIN-STAGE5-20260718-A
+[baseapp-force] forced filter=0x15e2d290 sched=0x20c57ad8 at EncryptionFilter::recv
+[baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc

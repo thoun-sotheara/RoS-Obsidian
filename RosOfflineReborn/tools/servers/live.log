@@ -1,0 +1,49 @@
+[*] RUN-MARKER LOGIN-STAGE5-20260718-A
+[*] RoS stub server. manifest = 287 entries (18679 B)
+[*] >>> SHAPE SWEEP: ROS_SHAPE=1 (NESTED) <<<  (npk_version + file_list_* use this shape)
+[!] COULD NOT edit hosts (RUN AS ADMINISTRATOR): [Errno 13] Permission denied: 'C:\\WINDOWS\\System32\\drivers\\etc\\hosts'
+[!] certutil CA install FAILED (run as admin) -- strict-TLS hosts (the patch server) will reject
+[!] loopback IP redirect FAILED (need admin, or 'Loopback Pseudo-Interface 1' interface name differs)
+[*] DES HTTPDNS: ENABLED (wsdns DES-ECB-PKCS5)
+[*] CRL distribution point baked into certs: http://127.0.0.1/rosrevival.crl
+[server] 0.0.0.0:80 plain OK
+[HIT] optsdk.gameyw.easebar.com POST /acsdk/initbox_h45na.html  from=127.0.0.1
+      body(152): eyJpbmZvIjp7ImRldmljZWlkIjoiNTcwRC05RUZGLUM1MUQtQUMyQi1CNjVGIiwiZ2FtZWlkIjoiaDQ1bmEiLCJuZXR3b3JrIjoid2lmaSIsInN5cyI6ImNwcCIsInZlcnNpb24iOiIxLjAuMCJ9fQ==
+  -> [application/json] sdk-init ok
+[server] 0.0.0.0:443 TLS OK
+[*] serving. Launch the game now (the connect-hook attaches automatically). Ctrl+C to stop.
+[*] connect-hook: waiting for the LAUNCHER (ros.exe / ros_launcher.exe) ...
+[hook] ws2_32 connect/WSAConnect hooked -> all connections -> 127.0.0.1
+[*] connect-hook attached to ros.exe pid=1260
+[ros.exe] connect -> 34.87.70.103:443 [redirected]
+[TLS-SNI] client connected for host: mgbsdksgtest.matrix.netease.com
+[!] sni cert for mgbsdksgtest.matrix.netease.com failed: No module named 'cryptography'
+[HIT] g61.update.netease.com GET /pl/h45na_hc  from=127.0.0.1
+  -> [text/plain] hotfix 'ok'
+[HIT] whoami.nie.easebar.com GET /v1  from=127.0.0.1
+  -> [application/json] whoami (sig+payload present -> _check False, graceful)
+[HIT] impression.update.netease.com GET /lighten/pharos_isp.txt  from=127.0.0.1
+  -> >>> UNHANDLED (maybe the PATCH endpoint!): impression.update.netease.com /lighten/pharos_isp.txt  -> returned {} <<<
+[HIT] h45na.update.netease.com GET /server_list_pc.txt  from=127.0.0.1
+  -> [serverlist] served 1 server line(s) -> select-server shows 'RosOfflineReborn' (111B)
+[HIT] h45na.update.netease.com GET /server_list_pc.txt  from=127.0.0.1
+  -> [serverlist] served 1 server line(s) -> select-server shows 'RosOfflineReborn' (111B)
+[ros.exe] connect -> 8.221.190.59:80 [redirected]
+[HIT] sigma-keypoint-h45.proxima.nie.netease.com POST /  from=127.0.0.1
+      body(93): {"keypoint": "requestServerList", "extraData": "{\"success\": true}", "time": 1791623846.066}
+  -> [application/json] *** LOGIN/GAS keypoint -> ntGameLoginSuccess (aid=900000001 sdkuid=900000001, unisdk_login_json 212B b64) ***
+[ros.exe] connect -> 8.221.190.59:80 [redirected]
+[HIT] sigma-keypoint-h45.proxima.nie.netease.com POST /  from=127.0.0.1
+      body(320): {"keypoint": "connectLoginHostCallback", "extraData": "{\"status\": 2}", "time": 1791623855.393, "platform": "pc", "device_id": "localdevice", "sdk_version": "1.0", "uid": "10001", "udid": "localudid"
+  -> [application/json] *** LOGIN/GAS keypoint -> ntGameLoginSuccess (aid=900000001 sdkuid=900000001, unisdk_login_json 212B b64) ***
+[HIT] impression.update.netease.com GET /lighten/pharos_isp.txt  from=127.0.0.1
+  -> >>> UNHANDLED (maybe the PATCH endpoint!): impression.update.netease.com /lighten/pharos_isp.txt  -> returned {} <<<
+[HIT] appdump.x.netease.com POST /upload?appkey=5a1de1a0db2c202682e3d84876c893ef&client_v=1.146371(153333)&error_type=SCRIPT_ERROR&identify=f304155ef578020b52460e64d8a128cd&os_type=windesktop&project=h45na&server_name=unknown_servername&uid=unknown_uid&username=unknown_username  from=127.0.0.1
+  [*] CRASH DUMP saved -> D:\Game\RosOfflineReborn\tools\servers\CRASH_2136.bin (2136 bytes)
+      body(2136): ------------ThIs_Is_tHe_bouNdaRY_ForwIn32cRasH_$
+Content-Disposition: form-data; name="appkey"
+
+5a1de1a0db2c202682e3d84876c893ef
+------------ThIs_Is_tHe_bouNdaRY_ForwIn32cRasH_$
+Content-Dispositi
+  -> >>> UNHANDLED (maybe the PATCH endpoint!): appdump.x.netease.com /upload?appkey=5a1de1a0db2c202682e3d84876c893ef&client_v=1.146371(153333)&error_type=SCRIPT_ERROR&identify=f304155ef578020b52460e64d8a128cd&os_type=windesktop&project=h45na&server_name=unknown_servername&uid=unknown_uid&username=unknown_username  -> returned {} <<<

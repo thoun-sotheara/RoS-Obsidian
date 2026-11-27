@@ -1,0 +1,273 @@
+################################################################
+# MODULE: D:/h45na/pc_tmp/publish/script\player\logic_ctrls\PlayerAvatarController.py   (sig 167d3c83)
+################################################################
+== <module> ==
+  refs: libclaudia, Application, GameObject, WaitForSeconds, MessageHandler, Camera, MessageArgs, RaycastHit, Vector3, Vector2, Quaternion, Physics, PhysicsMask, EffectsSystem, AudioClip, Object, MeshFilter, Mesh, MeshRenderer, shared, legacyProperties, CombatUnit, ClientConsts, PlayerStateEnum, PWEventEnum, ArmorStateEnum, player.logic_ctrls.iController, iController, player.state_machine, infos, Timer, time, vehicle.logic_ctrls, VehicleUtils, weakref, ui.UIConst, FullScreenAnimationEnum, Globals, InputInterpred, maps_utils, math3d, math, WeaponDataHandler, switches, errtxt, const, rc, utils, BigWorld, shared.shared_const, HitTypeEnum, PlayerAvatarController
+  literals: PlayerAvatarController
+  == <module>.PlayerAvatarController ==
+    refs: __name__, __module__, None, weaponBag, Awake, Start, OnDestroy, getInfo, property, maxHp, scenarioContext, setPlayerWeaponVisible, hidePlayerWeaponForAWhile, _hidePlayerWeaponForAWhile, initWeaponBag, initBombBag, setCampType, MessageHandler, onDtsBorn, playDtsBorn, onUseInteractUI, onUseInteractUIEnd, onDie, delayEnterObserverMode, enterObserverMode, leaveObserverMode, switchObservePosition, switchObserveEntity, onLoseObserveTarget, delayObserveOther, onObservePoseChange, updateObserverPosition, setHp, onRecoverHP, onReborn, _delayMove, onDamage, showBadge, showBadgePVE, _getPlayerStus, selectQuitOrReborn, StartLookAtKiller, _getEulerAngleOffsetToDirection, rotateUpCamera, lookAtKiller, StopLookAtKiller, doSkillStart, doSkillFinish, True, False, onEnterVehicle, onRestoreEnterVehicle, onExitVehicle, onEnterVehicleAsFight, onExitVehicleAsFight, onSwitchOperateMode, OnHitAway, canDirectHitAway, canHitFly, canJump, tryChangePose, tryVault, canSquat, canStand, canSwim, canCrawl, inSquating, canSliding, onChangePose, resetFireState, onHealed, syncShieldValue, onShieldDamage, syncRage, MakeBomb, playSfx_VehicleFireSkill, stopSfx_VehicleFireSkill, msgGetOnVehicle, getDrivePoint, naviToDrivePoint, playDriveTip, naviDriveCallback, stopDriveTip, msgUserInput, breakGetOnVehicle, breakNaviDrivePoint, msgAutoRequestDrive, getOnVehicle, delayGetOnVehicle, getPropFromChest, openChest, playSfx_UseShotgun10301Lowest, playSfx_UseShotgun10300Highest, isFullBullet, onSpeedFactorChange, onEnterSnipeMode, doSnipe, leaveSnipeMode, msgLeftStickUp, msgLeftStickDown, markPath, onStartMark, _beginMark, _findMarkTarget, onStopMark, onCriticalStrike, startOpenParachute, _startOpenParachute, onUpdateVehicleFireDirection
+    == <module>.PlayerAvatarController.Awake ==
+      refs: super, PlayerAvatarController, Awake, skillIDMapping, GameObject, Find, userInputGO, True, isFPS, player_mgr, run, PlayerStateEnum, PLAYER_NORMAL, False, _needSyncPos, _needSyncForward, None, scenario, sceneGO, _lastHp, isMarking, markGroupID, defaultMarkProximity, gameObject, entity, ent, id, entityID, inCmdNaviDrive, naviDriveTip, naviDriveProximity, bulletStateID, bulletRecoveRreserve, _lastStuckTime, startOpenParaCor, playerWeapon, canCrawl, const, PlayerPose, CRAWL, canStand, STAND, canSquat, SQUAT, changePoseChecker
+      literals: UserInput | Scene | 100 | 50 | 30
+    == <module>.PlayerAvatarController.Start ==
+      refs: Globals, player, transform, Find, playerWeapon, userInputGO, SendMessage, MessageArgs, True, GetComponent, moveUnit
+      literals: HP_hand/weaponGO | enableUserMove | enable | setCanRotateCamera | MoveUnit
+    == <module>.PlayerAvatarController.OnDestroy ==
+      refs: CombatUnit, OnDestroy, inCmdNaviDrive, stopDriveTip, changePoseChecker, clear
+    == <module>.PlayerAvatarController.getInfo ==
+      refs: isFPS, True, gameObject, entity, campType
+      literals: isFPS | isPlayerAvatar | campType
+    == <module>.PlayerAvatarController.maxHp ==
+      refs: gameObject, entity, maxHp
+    == <module>.PlayerAvatarController.scenarioContext ==
+      refs: scenario, None, GameObject, Find, GetComponent
+      literals: ScenarioContext | ScneraioMsgHandler
+    == <module>.PlayerAvatarController.setPlayerWeaponVisible ==
+      refs: playerWeapon, meshRenderer, enabled
+    == <module>.PlayerAvatarController.hidePlayerWeaponForAWhile ==
+      refs: playerWeapon, meshRenderer, enabled, StartCoroutine
+      literals: _hidePlayerWeaponForAWhile
+    == <module>.PlayerAvatarController._hidePlayerWeaponForAWhile ==
+      refs: setPlayerWeaponVisible, False, WaitForSeconds, True
+    == <module>.PlayerAvatarController.initWeaponBag ==
+      refs: gameObject, GetComponent, iteritems, addGun
+      literals: WeaponBag
+    == <module>.PlayerAvatarController.initBombBag ==
+      refs: gameObject, GetComponent, iteritems, addBombType
+      literals: WeaponBag
+    == <module>.PlayerAvatarController.setCampType ==
+      refs: super, PlayerAvatarController, setCampType, GetComponent, Physics, RemoveGameObject, gameObject, AddGameObject
+      literals: Collider
+    == <module>.PlayerAvatarController.onDtsBorn ==
+      refs: StartCoroutine
+      literals: playDtsBorn
+    == <module>.PlayerAvatarController.playDtsBorn ==
+      refs: BigWorld, player, getshouldCreateRedCometValue, userInputGO, SendMessage, MessageArgs, False, player_mgr, onTrigger, PWEventEnum, TRIGGER_STILL_START, None, WaitForSeconds, const, PLAYER_BORN_TIME, True, TRIGGER_STILL_END
+      literals: enableUserMove | enable
+    == <module>.PlayerAvatarController.onUseInteractUI ==
+      refs: userInputGO, SendMessage, MessageArgs, False, player_mgr, onTrigger, PWEventEnum, TRIGGER_STILL_START, None
+      literals: enableUserMove | enable
+    == <module>.PlayerAvatarController.onUseInteractUIEnd ==
+      refs: userInputGO, SendMessage, MessageArgs, True, player_mgr, onTrigger, PWEventEnum, TRIGGER_STILL_END, None
+      literals: enableUserMove | enable
+    == <module>.PlayerAvatarController.onDie ==
+      refs: super, PlayerAvatarController, onDie, Globals, uiMgr, leave_ui, setHp, resetFireState, gameObject, SendMessage, player_mgr, onTrigger, PWEventEnum, TRIGGER_DIE, infos, DieInfo, False, entityID, weapon_bag, resetAllWeapons, speed_mgr, brake, isDriving, userInputGO, MessageArgs, inCmdNaviDrive, breakGetOnVehicle, switches, DEBUG_UIBATTLEGROUNDS_INGAME, UIMainInGame, FullScreenAnimationEnum, PLAYER_LOW_HP, GetComponent, _doShow, maps_utils, isBlastMap, MAP_ID, StopCoroutine, StartCoroutine
+      literals: UIPopUpBox | prePlayerDie | weaponID | enableUserMove | enable | StopFullScreenAni | aniId | Aim | delayEnterObserverMode
+    == <module>.PlayerAvatarController.delayEnterObserverMode ==
+      refs: WaitForSeconds, BigWorld, player, cell, requestObserve
+    == <module>.PlayerAvatarController.enterObserverMode ==
+      refs: player_mgr, onTrigger, PWEventEnum, TRIGGER_OBSERVER, None
+    == <module>.PlayerAvatarController.leaveObserverMode ==
+      refs: StopCoroutine, player_mgr, onTrigger, PWEventEnum, TRIGGER_LEAVE_OBSERVER, None
+      literals: updateObserverPosition
+    == <module>.PlayerAvatarController.switchObservePosition ==
+      refs: StopCoroutine, player_mgr, onTrigger, PWEventEnum, TRIGGER_SWITCH_OBSERVE_TARGET
+      literals: delayObserveOther | updateObserverPosition
+    == <module>.PlayerAvatarController.switchObserveEntity ==
+      refs: StopCoroutine, StartCoroutine
+      literals: delayObserveOther | updateObserverPosition
+    == <module>.PlayerAvatarController.onLoseObserveTarget ==
+      refs: BigWorld, player, isGod, observeType, const, ObserveTypeEnum, TEAMMATE, StopCoroutine, StartCoroutine
+      literals: delayObserveOther | updateObserverPosition
+    == <module>.PlayerAvatarController.delayObserveOther ==
+      refs: WaitForSeconds, BigWorld, player, cell, requestGodObserveNext, True
+    == <module>.PlayerAvatarController.onObservePoseChange ==
+      refs: player_mgr, onTrigger, PWEventEnum, TRIGGER_OBSERVE_POSE_CHANGE
+    == <module>.PlayerAvatarController.updateObserverPosition ==
+      refs: None, BigWorld, entities, get, gameObject, player_mgr, onTrigger, PWEventEnum, TRIGGER_SWITCH_OBSERVE_TARGET, WaitForSeconds, onLoseObserveTarget, position, distTo, player, moveUnit, setCharacterPosNoTeleport, math3d, vector
+      literals: 10
+    == <module>.PlayerAvatarController.setHp ==
+      refs: maxHp, switches, DEBUG_UIBATTLEGROUNDS_INGAME, Globals, uiMgr, UIMainInGame, None, SendMessage, MessageArgs, FullScreenAnimationEnum, PLAYER_LOW_HP, _lastHp, player, GetComponent, playSoundRandom
+      literals: PlayFullScreenAni | aniId | StopFullScreenAni | 50 | PlayerFPSound | tps/vo/1p/mary_nowmotivated
+    == <module>.PlayerAvatarController.onRecoverHP ==
+      refs: setHp
+    == <module>.PlayerAvatarController.onReborn ==
+      refs: player_mgr, onTrigger, PWEventEnum, TRIGGER_REBORN, None, setHp, gameObject, entity, hp, switches, DEBUG_UIBATTLEGROUNDS_INGAME, Globals, uiMgr, UIMainInGame, GetComponent, _doShow, True, operateMode, const, OperateModeType, FREE_SHOOT, SendMessage, isDriving, StartCoroutine, StopCoroutine
+      literals: Aim | onSwitchOperateMode | _delayMove | delayEnterObserverMode | delayObserveOther | updateObserverPosition
+    == <module>.PlayerAvatarController._delayMove ==
+      refs: WaitForSeconds, userInputGO, SendMessage, MessageArgs, True
+      literals: enableUserMove | enable
+    == <module>.PlayerAvatarController.onDamage ==
+      refs: HitTypeEnum, POISON, WOUNDED, time, _lastStuckTime, speed_mgr, onStuck, setHp, Globals, needShowVN18, rc, POISON_DAMAGE_EFFECT_VN, POISON_DAMAGE_EFFECT, GameObject, Find, GetComponent, castScreenFx, uiMgr, UIBloodScreen, None, SendMessage, MessageArgs, transform, position, UIBattlegroundsInGame
+      literals: SfxMgr | showBloodScreenbyHit | avtID | origin | pos | UIPanelSkill | cancelBeforeAtkMsg
+    == <module>.PlayerAvatarController.showBadge ==
+      refs: switches, DEBUG_UIBATTLEGROUNDS_INGAME, Globals, uiMgr, UIMainInGame, SendMessage, MessageArgs
+      literals: showPvpBadge | firstLevel | thirdLevel
+    == <module>.PlayerAvatarController.showBadgePVE ==
+      refs: switches, DEBUG_UIBATTLEGROUNDS_INGAME, Globals, uiMgr, UIMainInGame, SendMessage, MessageArgs
+      literals: showPveBadge | typeID
+    == <module>.PlayerAvatarController._getPlayerStus ==
+      refs: Globals, vehicle, None
+    == <module>.PlayerAvatarController.selectQuitOrReborn ==
+    == <module>.PlayerAvatarController.StartLookAtKiller ==
+      refs: transform, Find, meshRenderer, False, enabled, Camera, main, GetComponent, ClientConsts, CAMERA_DIE_DIS, pivotMaxDist, position, Vector3, math, isnan, forward, Normalize, onRotateCamera, _getEulerAngleOffsetToDirection, RaycastHit, Physics, RaycastWithScene, PhysicsMask, GROUP_AIR, FILTER_AIR, distance, BigWorld, player, id, entities, get, None, knockDownPlayerID, len, filter, getAliveBattleMates, StartCoroutine, userInputGO, SendMessage, MessageArgs
+      literals: HP_hand/weaponGO | PlayerCameraController | 14 | group | filter | lookAtKiller | rotateUpCamera | setCanRotateCamera | enable
+      == <module>.PlayerAvatarController.StartLookAtKiller.<lambda> ==
+        refs: getBattleMate, state, const, PlayerState, Wounded
+    == <module>.PlayerAvatarController._getEulerAngleOffsetToDirection ==
+      refs: Camera, main, transform, eulerAngles, forward, utils, standardAngle, Vector2
+    == <module>.PlayerAvatarController.rotateUpCamera ==
+      refs: Camera, main, GetComponent, ClientConsts, CAMERA_DIE_ANGLE, onRotateCamera, Vector2, True, WaitForSeconds, float, CAMERA_DIE_TIME
+      literals: PlayerCameraController
+    == <module>.PlayerAvatarController.lookAtKiller ==
+      refs: BigWorld, entities, get, gameObject, transform, Camera, main, GetComponent, True, WaitForSeconds, position, onRotateCamera, _getEulerAngleOffsetToDirection
+      literals: PlayerCameraController
+    == <module>.PlayerAvatarController.StopLookAtKiller ==
+      refs: StopCoroutine, Camera, main, GetComponent, Reset, userInputGO, SendMessage, MessageArgs, True
+      literals: rotateUpCamera | lookAtKiller | PlayerCameraController | setCanRotateCamera | enable
+    == <module>.PlayerAvatarController.doSkillStart ==
+      refs: player_mgr, onTrigger, PWEventEnum, TRIGGER_STARTSKILL
+    == <module>.PlayerAvatarController.doSkillFinish ==
+      refs: player_mgr, onTrigger, PWEventEnum, TRIGGER_FINISHSKILL
+    == <module>.PlayerAvatarController.onEnterVehicle ==
+      refs: player_mgr, onTrigger, PWEventEnum, TRIGGER_DRIVE_START, None
+    == <module>.PlayerAvatarController.onRestoreEnterVehicle ==
+      refs: player_mgr, onTrigger, PWEventEnum, TRIGGER_DRIVE_START, None
+    == <module>.PlayerAvatarController.onExitVehicle ==
+      refs: player_mgr, onTrigger, PWEventEnum, TRIGGER_DRIVE_END, None
+    == <module>.PlayerAvatarController.onEnterVehicleAsFight ==
+    == <module>.PlayerAvatarController.onExitVehicleAsFight ==
+    == <module>.PlayerAvatarController.onSwitchOperateMode ==
+      refs: Camera, main, SendMessage, playerWeapon, switches, DEBUG_UIBATTLEGROUNDS_INGAME, Globals, uiMgr, UIMainInGame, onSwitchOperateMode, UIBattlegroundsInGame
+      literals: onSwitchOperateMode | onChangeOperateMode
+    == <module>.PlayerAvatarController.OnHitAway ==
+      refs: gameObject, GetComponent, _player_physics, setOuterForce
+      literals: SpeedManager
+    == <module>.PlayerAvatarController.canDirectHitAway ==
+      refs: False
+    == <module>.PlayerAvatarController.canHitFly ==
+      refs: False
+    == <module>.PlayerAvatarController.canJump ==
+      refs: moveUnit, canJump, gameObject, entity, isSkillCasting
+    == <module>.PlayerAvatarController.tryChangePose ==
+      refs: gameObject, entity, clientPose, True, const, PoseCanSwitch, False, PlayerPose, STAND, moveUnit, canChangeToStand, battleState, PlayerState, Died, Wounded, isJumping, changePoseChecker, __call__, Globals, uiMgr, UIBattlegroundsInGame, SendMessage, changePose
+      literals: onChangePoseFailed
+    == <module>.PlayerAvatarController.tryVault ==
+      refs: switches, SysEnableVault, False, GetComponent, isVelocityForward, gameObject, entity, getAbility, const, AvatarAbility, VAULT, transform, position, y, ClientConsts, VAULT_TEST_HEIGHT, forward, Vector3, VAULT_TEST_WALL_TEST_LENGTH, z, down, VAULT_DEBUG_DRAW, helpers, visual_debug, draw_box, x, rotation, RaycastHit, Physics, BoxCast, int, PhysicsMask, GROUP_CAMERA, GROUP_TERRAIN, FILTER_CAMERA, point, VAULT_TEST_PATH_LENGTH, draw_sphere, SphereCast, GROUP_SCENE, FILTER_AIR, up, moveUnit, vaultStart, True
+      literals: SpeedManager | 3 | 16711935 | 1000 | group | filter | 65535
+    == <module>.PlayerAvatarController.canSquat ==
+      refs: gameObject, entity, isSkillCasting, False, clientPose, const, PlayerPose, STAND, True, Vector3, position, y, RaycastHit, Physics, SphereCast, PhysicsMask, GROUP_SCENE, FILTER_AIR
+      literals: group | filter
+    == <module>.PlayerAvatarController.canStand ==
+      refs: gameObject, entity, isSkillCasting, False, Vector3, position, y, RaycastHit, Physics, SphereCast, PhysicsMask, GROUP_SCENE, FILTER_AIR, True
+      literals: group | filter
+    == <module>.PlayerAvatarController.canSwim ==
+      refs: True
+    == <module>.PlayerAvatarController.canCrawl ==
+      refs: Vector3, gameObject, entity, position, y, yaw, math, sin, cos, RaycastHit, Physics, SphereCast, PhysicsMask, GROUP_SCENE, FILTER_AIR, False, isSkillCasting
+      literals: 5 | 8 | group | filter
+    == <module>.PlayerAvatarController.inSquating ==
+      refs: gameObject, entity, inSquating
+    == <module>.PlayerAvatarController.canSliding ==
+      refs: gameObject, entity, clientPose, const, PlayerPose, STAND, SQUAT, getAbility, AvatarAbility, SLIDING
+    == <module>.PlayerAvatarController.onChangePose ==
+      refs: Camera, main, SendMessage, MessageArgs, Globals, userInput, const, PlayerPose, STAND, switches, DEBUG_UIBATTLEGROUNDS_INGAME, uiMgr, UIMainInGame, onSquatEnd, SQUAT, onSquatStart, WOUNDED, resetFireState, player_mgr, onTrigger, PWEventEnum, TRIGGER_WOUNDED, None
+      literals: onChangePose | poseIdx
+    == <module>.PlayerAvatarController.resetFireState ==
+      refs: Globals, userInput, SendMessage, False, const, OperateModeType, FREE_SHOOT
+      literals: breakFire | onSwitchDtsScope | onSwitchOperateMode
+    == <module>.PlayerAvatarController.onHealed ==
+      refs: player_mgr, onTrigger, PWEventEnum, TRIGGER_HEALED, None, SendMessage
+      literals: onPlayerHealed
+    == <module>.PlayerAvatarController.syncShieldValue ==
+    == <module>.PlayerAvatarController.onShieldDamage ==
+    == <module>.PlayerAvatarController.syncRage ==
+      refs: switches, DEBUG_UIBATTLEGROUNDS_INGAME, Globals, uiMgr, UIMainInGame, SendMessage
+      literals: OnRageChanged
+    == <module>.PlayerAvatarController.MakeBomb ==
+      refs: legacyProperties, getBombData, Application, CreateGameObject, AddComponent, EffectsSystem, BOMB_SFX, True, IS_DROP_GROUND, Physics, DropToGround, transform, position, Quaternion, FromToRotation, Vector3, up, rotation, Play, audio, PlayBy, AudioClip, BOMB_SOUND, SKILL_ID, math3d, vector, x, y, z, GetScene, scene_detour, get_nearest_nav_point, length, FirstHitWithScene, cell, clientCastSkill, None
+      literals: tmp | sfxPath | destroyOnDead | tps/impact/exp/wp_rpg_exp | world_detour | 2 | skillID | sequenceID | targetID | targetPos | paramDict
+    == <module>.PlayerAvatarController.playSfx_VehicleFireSkill ==
+      refs: Globals, vehicle, SendMessage
+      literals: playSfx_VehicleFireSkill
+    == <module>.PlayerAvatarController.stopSfx_VehicleFireSkill ==
+      refs: Globals, vehicle, SendMessage
+      literals: stopSfx_VehicleFireSkill
+    == <module>.PlayerAvatarController.msgGetOnVehicle ==
+      refs: gameObject, isDriving, cell, forbidDrive, Globals, uiMgr, showGlobalTip, getDrivePoint, naviToDrivePoint
+      literals: last_time
+    == <module>.PlayerAvatarController.getDrivePoint ==
+      refs: Application, scene, roadMap, None, errtxt, W_NAVI_DRIVE_NO_ROAD_MAP, movement, navi_utils, gameObject, transform, position, getNearestNodes, to_neox_vector, getNodePosition, getNaviDist, W_NAVI_DRIVE_NO_NAVI_MESH, const, MAX_NAVI_DIST_TO_DRIVE, W_NAVI_DRIVE_DIST_TOO_LONG, Vector3, from_neox_vector, normalized, Cross, Dot, up, switches, ENABLE_NAVI_RIGHT_ROAD, DRIVE_RIGHT_OFFSET_LENGTH
+      literals: 3
+    == <module>.PlayerAvatarController.naviToDrivePoint ==
+      refs: True, inCmdNaviDrive, gameObject, entity, inReqVehicle, GetComponent, startTaskNavi, x, y, z, naviDriveProximity, playDriveTip, switches, DEBUG_UIBATTLEGROUNDS_INGAME, Globals, uiMgr, UIMainInGame, SendMessage
+      literals: AutoTaskComp | onPreEnterVehicle
+      == <module>.PlayerAvatarController.naviToDrivePoint.<lambda> ==
+        refs: naviDriveCallback
+    == <module>.PlayerAvatarController.playDriveTip ==
+      refs: Globals, uiMgr, showGlobalTip, errtxt, I_NAVI_DRIVE_START, Application, CreateGameObject, Mesh, rc, VEHICLE_TIP, AddComponent, MeshFilter, mesh, True, MeshRenderer, enabled, transform, position, Quaternion, LookRotation, Vector3, up, eulerAngles, y, naviDriveTip
+      literals: last_time | driveTipModel
+    == <module>.PlayerAvatarController.naviDriveCallback ==
+      refs: stopDriveTip, getOnVehicle, False, inCmdNaviDrive
+    == <module>.PlayerAvatarController.stopDriveTip ==
+      refs: naviDriveTip, Object, Destroy, None
+    == <module>.PlayerAvatarController.msgUserInput ==
+      refs: breakGetOnVehicle
+    == <module>.PlayerAvatarController.breakGetOnVehicle ==
+      refs: stopDriveTip, inCmdNaviDrive, breakNaviDrivePoint
+    == <module>.PlayerAvatarController.breakNaviDrivePoint ==
+      refs: Globals, uiMgr, showGlobalTip, errtxt, I_NAVI_DRIVE_CANCELED, switches, DEBUG_UIBATTLEGROUNDS_INGAME, UIMainInGame, SendMessage, False, gameObject, entity, inReqVehicle, inCmdNaviDrive
+      literals: last_time | onEnterVehicleFailed
+    == <module>.PlayerAvatarController.msgAutoRequestDrive ==
+      refs: getOnVehicle
+    == <module>.PlayerAvatarController.getOnVehicle ==
+      refs: StartCoroutine
+      literals: delayGetOnVehicle
+    == <module>.PlayerAvatarController.delayGetOnVehicle ==
+      refs: Quaternion, LookRotation, Vector3, up, eulerAngles, y, math, pi, gameObject, entity, forceSetCamYaw, WaitForSeconds, cell, getOnVehicle
+      literals: 180
+    == <module>.PlayerAvatarController.getPropFromChest ==
+      refs: None, _treasureChest
+    == <module>.PlayerAvatarController.openChest ==
+      refs: _treasureChest, opend, open, cell, server, call_server_method, chestID
+      literals: openChest | cid
+    == <module>.PlayerAvatarController.playSfx_UseShotgun10301Lowest ==
+      refs: gameObject, GetComponent, weapon_mgr, _weapon, _curRail, weaponData, rail, CHANGE_GUN_EFFECT, GameObject, Find, SendMessage, MessageArgs, Vector3, transform, appearance, forward, False
+      literals: WeaponManager | SfxMgr | castBindSfxInPool | sfx_path | pos | parent | fp_weapon | normal | loop | destroyOnDead
+    == <module>.PlayerAvatarController.playSfx_UseShotgun10300Highest ==
+      refs: gameObject, GetComponent, weapon_mgr, _weapon, _curRail, weaponData, rail, CHANGE_GUN_EFFECT, GameObject, Find, SendMessage, MessageArgs, Vector3, transform, appearance, forward, False
+      literals: WeaponManager | SfxMgr | castBindSfxInPool | sfx_path | pos | parent | fp_weapon | normal | loop | destroyOnDead
+    == <module>.PlayerAvatarController.isFullBullet ==
+      refs: gameObject, GetComponent, isFullBullet
+      literals: WeaponBag
+    == <module>.PlayerAvatarController.onSpeedFactorChange ==
+      refs: speed_mgr, onSpeedFactorChange
+    == <module>.PlayerAvatarController.onEnterSnipeMode ==
+      refs: SendMessage, False, Camera, main, gameObject, speed_mgr, brake
+      literals: setCanShootAssist | setToSnipeMode | setVisible
+    == <module>.PlayerAvatarController.doSnipe ==
+      refs: curWeapon, fire
+    == <module>.PlayerAvatarController.leaveSnipeMode ==
+      refs: SendMessage, True, Camera, main
+      literals: setCanShootAssist | setToAvatarMode | setVisible
+    == <module>.PlayerAvatarController.msgLeftStickUp ==
+      refs: SendMessage, speed_mgr, isSprinting
+      literals: onBrake
+    == <module>.PlayerAvatarController.msgLeftStickDown ==
+      refs: SendMessage, Globals, uiMgr, UIBattlegroundsInGame, GetComponent
+      literals: onStart | UIPanelSkill | cancelBeforeAtkMsg
+    == <module>.PlayerAvatarController.markPath ==
+      refs: shared.levelConfig, levelData, getGeneralRoute, cell, mapID, markGroupID
+    == <module>.PlayerAvatarController.onStartMark ==
+      refs: isMarking, markGroupID, defaultMarkProximity, markProximity, True, StartCoroutine
+      literals: _beginMark
+    == <module>.PlayerAvatarController._beginMark ==
+      refs: ClientConsts, PLAYER_MARK_INTERVAL, markPath, True, _findMarkTarget, Globals, uiMgr, UISceneRoot, addSceneHint, WaitForSeconds
+    == <module>.PlayerAvatarController._findMarkTarget ==
+      refs: VehicleUtils, getIntersectSegment, transform, position, len, None, Vector3, magnitude, markProximity
+    == <module>.PlayerAvatarController.onStopMark ==
+      refs: False, isMarking, StopCoroutine, Globals, uiMgr, UISceneRoot, delSceneHint
+      literals: _beginMark
+    == <module>.PlayerAvatarController.onCriticalStrike ==
+      refs: bulletStateID, BigWorld, player, getGunCompFactor, const, EquipProperties, BulleRecover, getCombatProperty, BulleRecoverDamageFactor, bulletRecoveRreserve, SendMessage, MessageArgs, int
+      literals: recoverMainWeaponBullet | bulletFactor
+    == <module>.PlayerAvatarController.startOpenParachute ==
+      refs: startOpenParaCor, StartCoroutine
+      literals: _startOpenParachute
+    == <module>.PlayerAvatarController._startOpenParachute ==
+      refs: Camera, main, SendMessage, WaitForSeconds, None, startOpenParaCor, const, FallPhase, PARACHUTE_OPENED, tryChangePose, PlayerPose, PARACHUTE
+      literals: setToBeforeParachuteMode | changeFallPhase
+    == <module>.PlayerAvatarController.onUpdateVehicleFireDirection ==
+      refs: math, radians, x, ent, pitch, y, yaw, BigWorld, entities, get, vehicleEntID, SendMessage
+      literals: onUpdateFireDirection
+

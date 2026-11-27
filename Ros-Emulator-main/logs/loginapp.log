@@ -1,0 +1,110 @@
+[2026-11-26 19:17:39.872] [LOGINAPP] [INFO] Listening on UDP 0.0.0.0:20013 (Redirects to BaseApp :20015)
+[2026-11-26 19:53:50.246] [LOGINAPP] [INFO] Listening on UDP 0.0.0.0:20013 (Redirects to BaseApp :20015)
+[2026-11-26 19:55:20.121] [LOGINAPP] [INFO] LoginApp stopped.
+[2026-11-26 19:57:46.662] [LOGINAPP] [INFO] Listening on UDP 0.0.0.0:20013 (Redirects to BaseApp :20015)
+[2026-11-26 20:16:03.929] [LOGINAPP] [INFO] LoginApp stopped.
+[2026-11-26 20:16:23.597] [LOGINAPP] [INFO] Listening on UDP 0.0.0.0:20013 (Redirects to BaseApp :20015)
+[2026-11-26 20:29:09.312] [LOGINAPP] [INFO] LoginApp stopped.
+[2026-11-26 20:29:12.061] [LOGINAPP] [INFO] Listening on UDP 0.0.0.0:20013 (Redirects to BaseApp :20015)
+[2026-11-26 20:44:30.308] [LOGINAPP] [INFO] Accepted login from ('127.0.0.1', 4273): user='embege', reply_id=108989
+[2026-11-26 20:44:30.309] [LOGINAPP] [DEBUG] Negotiated Blowfish Session Key: 311bd10b
+[2026-11-26 20:44:30.316] [LOGINAPP] [INFO] Sent LOGGED_ON reply (44 bytes) to ('127.0.0.1', 4273) -> BaseApp 127.0.0.1:20015
+[2026-11-26 20:44:35.468] [LOGINAPP] [WARN] Invalid bf_key length (0B). Reusing cached key 311bd10b.
+[2026-11-26 20:44:35.470] [LOGINAPP] [INFO] Accepted login from ('127.0.0.1', 29622): user='embege', reply_id=108990
+[2026-11-26 20:44:35.472] [LOGINAPP] [DEBUG] Negotiated Blowfish Session Key: 311bd10b
+[2026-11-26 20:44:35.473] [LOGINAPP] [INFO] Sent LOGGED_ON reply (44 bytes) to ('127.0.0.1', 29622) -> BaseApp 127.0.0.1:20015
+[2026-11-26 20:44:40.597] [LOGINAPP] [WARN] Invalid bf_key length (0B). Reusing cached key 311bd10b.
+[2026-11-26 20:44:40.598] [LOGINAPP] [INFO] Accepted login from ('127.0.0.1', 26745): user='embege', reply_id=108991
+[2026-11-26 20:44:40.600] [LOGINAPP] [DEBUG] Negotiated Blowfish Session Key: 311bd10b
+[2026-11-26 20:44:40.602] [LOGINAPP] [INFO] Sent LOGGED_ON reply (44 bytes) to ('127.0.0.1', 26745) -> BaseApp 127.0.0.1:20015
+[2026-11-26 20:44:45.801] [LOGINAPP] [WARN] Invalid bf_key length (0B). Reusing cached key 311bd10b.
+[2026-11-26 20:44:45.802] [LOGINAPP] [INFO] Accepted login from ('127.0.0.1', 50767): user='embege', reply_id=108992
+[2026-11-26 20:44:45.804] [LOGINAPP] [DEBUG] Negotiated Blowfish Session Key: 311bd10b
+[2026-11-26 20:44:45.806] [LOGINAPP] [INFO] Sent LOGGED_ON reply (44 bytes) to ('127.0.0.1', 50767) -> BaseApp 127.0.0.1:20015
+[2026-11-26 20:44:50.994] [LOGINAPP] [WARN] Invalid bf_key length (0B). Reusing cached key 311bd10b.
+[2026-11-26 20:44:50.997] [LOGINAPP] [INFO] Accepted login from ('127.0.0.1', 12228): user='embege', reply_id=108993
+[2026-11-26 20:44:50.998] [LOGINAPP] [DEBUG] Negotiated Blowfish Session Key: 311bd10b
+[2026-11-26 20:44:51.002] [LOGINAPP] [INFO] Sent LOGGED_ON reply (44 bytes) to ('127.0.0.1', 12228) -> BaseApp 127.0.0.1:20015
+[2026-11-26 20:44:56.091] [LOGINAPP] [WARN] Invalid bf_key length (0B). Reusing cached key 311bd10b.
+[2026-11-26 20:44:56.095] [LOGINAPP] [INFO] Accepted login from ('127.0.0.1', 27595): user='embege', reply_id=108994
+[2026-11-26 20:44:56.099] [LOGINAPP] [DEBUG] Negotiated Blowfish Session Key: 311bd10b
+[2026-11-26 20:44:56.100] [LOGINAPP] [INFO] Sent LOGGED_ON reply (44 bytes) to ('127.0.0.1', 27595) -> BaseApp 127.0.0.1:20015
+[2026-11-26 20:45:01.403] [LOGINAPP] [WARN] Invalid bf_key length (0B). Reusing cached key 311bd10b.
+[2026-11-26 20:45:01.418] [LOGINAPP] [INFO] Accepted login from ('127.0.0.1', 11535): user='embege', reply_id=108995
+[2026-11-26 20:45:01.419] [LOGINAPP] [DEBUG] Negotiated Blowfish Session Key: 311bd10b
+[2026-11-26 20:45:01.420] [LOGINAPP] [INFO] Sent LOGGED_ON reply (44 bytes) to ('127.0.0.1', 11535) -> BaseApp 127.0.0.1:20015
+[2026-11-26 20:45:06.569] [LOGINAPP] [WARN] Invalid bf_key length (0B). Reusing cached key 311bd10b.
+[2026-11-26 20:45:06.573] [LOGINAPP] [INFO] Accepted login from ('127.0.0.1', 56401): user='embege', reply_id=108996
+[2026-11-26 20:45:06.606] [LOGINAPP] [DEBUG] Negotiated Blowfish Session Key: 311bd10b
+[2026-11-26 20:45:06.608] [LOGINAPP] [INFO] Sent LOGGED_ON reply (44 bytes) to ('127.0.0.1', 56401) -> BaseApp 127.0.0.1:20015
+[2026-11-26 22:26:39.973] [LOGINAPP] [INFO] LoginApp stopped.
+[2026-11-26 22:26:42.663] [LOGINAPP] [INFO] Listening on UDP 0.0.0.0:20013 (Redirects to BaseApp :20015)
+[2026-11-26 22:28:03.309] [LOGINAPP] [INFO] LoginApp stopped.
+[2026-11-26 22:28:28.073] [LOGINAPP] [INFO] Listening on UDP 0.0.0.0:20013 (Redirects to BaseApp :20015)
+[2026-11-26 22:29:06.328] [LOGINAPP] [INFO] Accepted login from ('127.0.0.1', 30675): user='embege', reply_id=41309
+[2026-11-26 22:29:06.328] [LOGINAPP] [DEBUG] Negotiated Blowfish Session Key: 6d80d278
+[2026-11-26 22:29:06.338] [LOGINAPP] [INFO] Sent LOGGED_ON reply (44 bytes) to ('127.0.0.1', 30675) -> BaseApp 127.0.0.1:20015
+[2026-11-26 22:29:11.513] [LOGINAPP] [WARN] Invalid bf_key length (0B). Reusing cached key 6d80d278.
+[2026-11-26 22:29:11.514] [LOGINAPP] [INFO] Accepted login from ('127.0.0.1', 12821): user='embege', reply_id=41310
+[2026-11-26 22:29:11.516] [LOGINAPP] [DEBUG] Negotiated Blowfish Session Key: 6d80d278
+[2026-11-26 22:29:11.517] [LOGINAPP] [INFO] Sent LOGGED_ON reply (44 bytes) to ('127.0.0.1', 12821) -> BaseApp 127.0.0.1:20015
+[2026-11-26 22:29:16.689] [LOGINAPP] [WARN] Invalid bf_key length (0B). Reusing cached key 6d80d278.
+[2026-11-26 22:29:16.690] [LOGINAPP] [INFO] Accepted login from ('127.0.0.1', 55448): user='embege', reply_id=41311
+[2026-11-26 22:29:16.692] [LOGINAPP] [DEBUG] Negotiated Blowfish Session Key: 6d80d278
+[2026-11-26 22:29:16.693] [LOGINAPP] [INFO] Sent LOGGED_ON reply (44 bytes) to ('127.0.0.1', 55448) -> BaseApp 127.0.0.1:20015
+[2026-11-26 22:29:21.854] [LOGINAPP] [WARN] Invalid bf_key length (0B). Reusing cached key 6d80d278.
+[2026-11-26 22:29:21.856] [LOGINAPP] [INFO] Accepted login from ('127.0.0.1', 5629): user='embege', reply_id=41312
+[2026-11-26 22:29:21.857] [LOGINAPP] [DEBUG] Negotiated Blowfish Session Key: 6d80d278
+[2026-11-26 22:29:21.858] [LOGINAPP] [INFO] Sent LOGGED_ON reply (44 bytes) to ('127.0.0.1', 5629) -> BaseApp 127.0.0.1:20015
+[2026-11-26 22:29:26.987] [LOGINAPP] [WARN] Invalid bf_key length (0B). Reusing cached key 6d80d278.
+[2026-11-26 22:29:26.990] [LOGINAPP] [INFO] Accepted login from ('127.0.0.1', 45338): user='embege', reply_id=41313
+[2026-11-26 22:29:26.993] [LOGINAPP] [DEBUG] Negotiated Blowfish Session Key: 6d80d278
+[2026-11-26 22:29:26.995] [LOGINAPP] [INFO] Sent LOGGED_ON reply (44 bytes) to ('127.0.0.1', 45338) -> BaseApp 127.0.0.1:20015
+[2026-11-26 22:29:32.154] [LOGINAPP] [WARN] Invalid bf_key length (0B). Reusing cached key 6d80d278.
+[2026-11-26 22:29:32.156] [LOGINAPP] [INFO] Accepted login from ('127.0.0.1', 34111): user='embege', reply_id=41314
+[2026-11-26 22:29:32.157] [LOGINAPP] [DEBUG] Negotiated Blowfish Session Key: 6d80d278
+[2026-11-26 22:29:32.158] [LOGINAPP] [INFO] Sent LOGGED_ON reply (44 bytes) to ('127.0.0.1', 34111) -> BaseApp 127.0.0.1:20015
+[2026-11-26 22:29:37.336] [LOGINAPP] [WARN] Invalid bf_key length (0B). Reusing cached key 6d80d278.
+[2026-11-26 22:29:37.349] [LOGINAPP] [INFO] Accepted login from ('127.0.0.1', 5183): user='embege', reply_id=41315
+[2026-11-26 22:29:37.350] [LOGINAPP] [DEBUG] Negotiated Blowfish Session Key: 6d80d278
+[2026-11-26 22:29:37.352] [LOGINAPP] [INFO] Sent LOGGED_ON reply (44 bytes) to ('127.0.0.1', 5183) -> BaseApp 127.0.0.1:20015
+[2026-11-26 22:29:42.418] [LOGINAPP] [WARN] Invalid bf_key length (0B). Reusing cached key 6d80d278.
+[2026-11-26 22:29:42.434] [LOGINAPP] [INFO] Accepted login from ('127.0.0.1', 18886): user='embege', reply_id=41316
+[2026-11-26 22:29:42.435] [LOGINAPP] [DEBUG] Negotiated Blowfish Session Key: 6d80d278
+[2026-11-26 22:29:42.436] [LOGINAPP] [INFO] Sent LOGGED_ON reply (44 bytes) to ('127.0.0.1', 18886) -> BaseApp 127.0.0.1:20015
+[2026-11-26 22:38:17.579] [LOGINAPP] [INFO] LoginApp stopped.
+[2026-11-26 22:38:21.418] [LOGINAPP] [INFO] Listening on UDP 0.0.0.0:20013 (Redirects to BaseApp :20015)
+[2026-11-26 22:39:01.371] [LOGINAPP] [INFO] Accepted login from ('127.0.0.1', 20758): user='embege', reply_id=89276
+[2026-11-26 22:39:01.372] [LOGINAPP] [DEBUG] Negotiated Blowfish Session Key: 7838a1a8
+[2026-11-26 22:39:01.383] [LOGINAPP] [INFO] Sent LOGGED_ON reply (44 bytes) to ('127.0.0.1', 20758) -> BaseApp 127.0.0.1:20015
+[2026-11-26 23:08:03.096] [LOGINAPP] [INFO] LoginApp stopped.
+[2026-11-26 23:08:06.561] [LOGINAPP] [INFO] Listening on UDP 0.0.0.0:20013 (Redirects to BaseApp :20015)
+[2026-11-26 23:08:29.501] [LOGINAPP] [INFO] Accepted login from ('127.0.0.1', 21978): user='embege', reply_id=51209
+[2026-11-26 23:08:29.504] [LOGINAPP] [DEBUG] Negotiated Blowfish Session Key: 91046dab
+[2026-11-26 23:08:29.505] [LOGINAPP] [INFO] Sent LOGGED_ON reply (44 bytes) to ('127.0.0.1', 21978) -> BaseApp 127.0.0.1:20015
+[2026-11-26 23:24:13.830] [LOGINAPP] [INFO] LoginApp stopped.
+[2026-11-26 23:24:17.680] [LOGINAPP] [INFO] Listening on UDP 0.0.0.0:20013 (Redirects to BaseApp :20015)
+[2026-11-26 23:24:36.509] [LOGINAPP] [INFO] Accepted login from ('127.0.0.1', 31876): user='embege', reply_id=77925
+[2026-11-26 23:24:36.512] [LOGINAPP] [DEBUG] Negotiated Blowfish Session Key: 42d2bc5f
+[2026-11-26 23:24:36.514] [LOGINAPP] [INFO] Sent LOGGED_ON reply (44 bytes) to ('127.0.0.1', 31876) -> BaseApp 127.0.0.1:20015
+[2026-11-26 23:24:39.870] [LOGINAPP] [WARN] Invalid bf_key length (0B). Reusing cached key 42d2bc5f.
+[2026-11-26 23:24:39.871] [LOGINAPP] [INFO] Accepted login from ('127.0.0.1', 55513): user='embege', reply_id=77926
+[2026-11-26 23:24:39.874] [LOGINAPP] [DEBUG] Negotiated Blowfish Session Key: 42d2bc5f
+[2026-11-26 23:24:39.875] [LOGINAPP] [INFO] Sent LOGGED_ON reply (44 bytes) to ('127.0.0.1', 55513) -> BaseApp 127.0.0.1:20015
+[2026-11-26 23:24:46.277] [LOGINAPP] [WARN] Invalid bf_key length (0B). Reusing cached key 42d2bc5f.
+[2026-11-26 23:24:46.277] [LOGINAPP] [INFO] Accepted login from ('127.0.0.1', 12375): user='embege', reply_id=77927
+[2026-11-26 23:24:46.279] [LOGINAPP] [DEBUG] Negotiated Blowfish Session Key: 42d2bc5f
+[2026-11-26 23:24:46.280] [LOGINAPP] [INFO] Sent LOGGED_ON reply (44 bytes) to ('127.0.0.1', 12375) -> BaseApp 127.0.0.1:20015
+[2026-11-26 23:24:52.638] [LOGINAPP] [WARN] Invalid bf_key length (0B). Reusing cached key 42d2bc5f.
+[2026-11-26 23:24:52.638] [LOGINAPP] [INFO] Accepted login from ('127.0.0.1', 54344): user='embege', reply_id=77928
+[2026-11-26 23:24:52.641] [LOGINAPP] [DEBUG] Negotiated Blowfish Session Key: 42d2bc5f
+[2026-11-26 23:24:52.642] [LOGINAPP] [INFO] Sent LOGGED_ON reply (44 bytes) to ('127.0.0.1', 54344) -> BaseApp 127.0.0.1:20015
+[2026-11-26 23:24:58.905] [LOGINAPP] [WARN] Invalid bf_key length (0B). Reusing cached key 42d2bc5f.
+[2026-11-26 23:24:58.906] [LOGINAPP] [INFO] Accepted login from ('127.0.0.1', 22750): user='embege', reply_id=77929
+[2026-11-26 23:24:58.907] [LOGINAPP] [DEBUG] Negotiated Blowfish Session Key: 42d2bc5f
+[2026-11-26 23:24:58.907] [LOGINAPP] [INFO] Sent LOGGED_ON reply (44 bytes) to ('127.0.0.1', 22750) -> BaseApp 127.0.0.1:20015
+[2026-11-26 23:25:05.236] [LOGINAPP] [WARN] Invalid bf_key length (0B). Reusing cached key 42d2bc5f.
+[2026-11-26 23:25:05.237] [LOGINAPP] [INFO] Accepted login from ('127.0.0.1', 27931): user='embege', reply_id=77930
+[2026-11-26 23:25:05.240] [LOGINAPP] [DEBUG] Negotiated Blowfish Session Key: 42d2bc5f
+[2026-11-26 23:25:05.244] [LOGINAPP] [INFO] Sent LOGGED_ON reply (44 bytes) to ('127.0.0.1', 27931) -> BaseApp 127.0.0.1:20015
+[2026-11-26 23:42:40.818] [LOGINAPP] [INFO] LoginApp stopped.

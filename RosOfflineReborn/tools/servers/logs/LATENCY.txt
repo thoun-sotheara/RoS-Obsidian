@@ -1,0 +1,306 @@
+04:39:00.006  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+04:39:00.006  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+04:39:06.924  [latency] #1 probe from 127.0.0.1:53199  9B  hex=68656c6c6f20726f73  -> echoed 9B
+04:39:06.925  [latency] #2 probe from 127.0.0.1:53200  9B  hex=68656c6c6f20726f73  -> echoed 9B
+04:39:06.925  [latency] #3 probe from 127.0.0.1:53201  9B  hex=68656c6c6f20726f73  -> echoed 9B
+04:39:06.925  [latency] #4 probe from 127.0.0.1:53202  9B  hex=68656c6c6f20726f73  -> echoed 9B
+04:39:09.162  [latency] #5 probe from 127.0.0.1:53203  9B  hex=68656c6c6f20726f73  -> echoed 9B
+04:39:09.172  [latency] #6 probe from 127.0.0.1:53204  9B  hex=68656c6c6f20726f73  -> echoed 9B
+04:39:09.172  [latency] #7 probe from 127.0.0.1:53205  9B  hex=68656c6c6f20726f73  -> echoed 9B
+04:39:09.173  [latency] #8 probe from 127.0.0.1:53206  9B  hex=68656c6c6f20726f73  -> echoed 9B
+04:47:11.604  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+04:47:11.604  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+04:48:12.665  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+04:48:12.665  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+04:48:55.721  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+04:48:55.722  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+04:57:09.182  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+04:57:09.183  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+14:17:19.727  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+14:17:19.728  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+14:17:47.928  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+14:17:47.928  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+14:33:27.554  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+14:33:27.554  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+14:33:55.261  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+14:33:55.261  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+14:44:46.374  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+14:44:46.375  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+14:53:55.267  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+14:53:55.268  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+14:56:27.725  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+14:56:27.726  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+15:19:18.001  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+15:19:18.001  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+15:27:13.963  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+15:27:13.964  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+15:31:10.867  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+15:31:10.868  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+15:46:49.798  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+15:46:49.799  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+15:56:04.699  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+15:56:04.699  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+16:08:43.231  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+16:08:43.231  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+16:09:57.733  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+16:09:57.734  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+16:14:23.394  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+16:14:23.394  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+16:20:24.499  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+16:20:24.500  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+17:29:29.000  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+17:29:29.000  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+17:30:56.308  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+17:30:56.309  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+17:37:08.782  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+17:37:08.783  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+18:02:40.372  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+18:02:40.372  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+18:11:00.463  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+18:11:00.463  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+18:24:16.732  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+18:24:16.732  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+18:39:57.885  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+18:39:57.885  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+18:55:50.534  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+18:55:50.534  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+19:26:04.563  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+19:26:04.563  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+19:46:28.141  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+19:46:28.142  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+19:51:29.623  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+19:51:29.624  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+20:03:57.844  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+20:03:57.844  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+20:08:08.241  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+20:08:08.241  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+00:04:38.740  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+00:04:38.741  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+00:08:59.205  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+00:08:59.205  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+00:15:18.969  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+00:15:18.970  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+00:17:52.382  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+00:17:52.382  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+00:23:04.492  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+00:23:04.492  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+00:27:39.871  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+00:27:39.871  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+00:34:36.009  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+00:34:36.009  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+00:39:18.620  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+00:39:18.620  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+00:46:13.451  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+00:46:13.451  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+00:48:06.153  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+00:48:06.153  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+00:53:56.846  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+00:53:56.847  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+00:54:34.207  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+00:54:34.207  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+01:04:32.810  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+01:04:32.810  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+15:07:39.469  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+15:07:39.470  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+15:33:44.345  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+15:33:44.346  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+15:52:34.594  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+15:52:34.594  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+16:09:18.055  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+16:09:18.056  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+16:43:34.676  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+16:43:34.676  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+16:56:55.029  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+16:56:55.029  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+17:27:12.164  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+17:27:12.164  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+18:05:51.620  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+18:05:51.620  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+18:06:57.287  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+18:06:57.287  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+18:20:28.492  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+18:20:28.493  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+18:31:46.677  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+18:31:46.677  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+18:36:02.048  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+18:36:02.048  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+18:37:28.618  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+18:37:28.619  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+19:16:22.954  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+19:16:22.954  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+19:29:31.562  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+19:29:31.562  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+20:21:26.060  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+20:21:26.060  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+20:28:36.675  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+20:28:36.676  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+20:43:18.423  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+20:43:18.423  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+23:01:55.160  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+23:01:55.160  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+19:39:47.834  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+19:39:47.834  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+19:40:27.257  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+19:40:27.257  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+19:48:05.783  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+19:48:05.783  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+19:52:49.983  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+19:52:49.983  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+19:56:00.671  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+19:56:00.671  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+19:59:39.861  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+19:59:39.861  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+20:01:33.710  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+20:01:33.711  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+20:05:15.189  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+20:05:15.189  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+20:08:45.798  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+20:08:45.798  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+20:11:46.538  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+20:11:46.539  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+20:18:12.510  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+20:18:12.510  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+20:21:00.558  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+20:21:00.559  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+20:23:05.568  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+20:23:05.568  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+20:26:32.664  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+20:26:32.664  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+20:29:39.341  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+20:29:39.341  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+20:33:00.334  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+20:33:00.334  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+20:36:02.788  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+20:36:02.788  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+20:40:41.762  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+20:40:41.762  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+20:42:59.596  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+20:42:59.597  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+20:43:36.216  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+20:43:36.216  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+20:47:12.636  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+20:47:12.636  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+20:57:00.586  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+20:57:00.587  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+20:58:41.094  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+20:58:41.095  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+21:01:08.430  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+21:01:08.430  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+21:04:27.878  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+21:04:27.878  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+21:07:21.478  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+21:07:21.479  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+21:15:35.116  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+21:15:35.117  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+21:20:15.357  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+21:20:15.358  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+21:23:14.807  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+21:23:14.808  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+21:24:59.113  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+21:24:59.114  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+21:27:11.527  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+21:27:11.527  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+21:33:04.513  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+21:33:04.513  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+21:36:02.630  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+21:36:02.630  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+21:39:25.419  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+21:39:25.420  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+21:41:16.807  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+21:41:16.807  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+22:20:30.673  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+22:20:30.673  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+22:23:00.274  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+22:23:00.275  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+22:25:10.096  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+22:25:10.096  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+22:28:57.039  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+22:28:57.039  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+22:32:00.314  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+22:32:00.314  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+22:34:11.904  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+22:34:11.904  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+22:39:28.272  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+22:39:28.272  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+22:52:29.407  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+22:52:29.407  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+23:32:46.185  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+23:32:46.185  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+23:45:08.280  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+23:45:08.280  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+23:53:14.225  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+23:53:14.225  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+00:57:58.510  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+00:57:58.510  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+00:58:59.186  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+00:58:59.186  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+01:50:40.835  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+01:50:40.835  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+02:23:04.522  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+02:23:04.523  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+02:29:09.592  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+02:29:09.593  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+02:42:16.624  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+02:42:16.625  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+02:46:10.199  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+02:46:10.199  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+03:08:01.210  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+03:08:01.211  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+03:26:08.854  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+03:26:08.854  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+03:29:55.686  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+03:29:55.687  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+03:44:21.282  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+03:44:21.282  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+05:28:36.112  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+05:28:36.113  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+05:37:14.362  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+05:37:14.362  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+05:42:12.845  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+05:42:12.845  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+05:46:08.870  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+05:46:08.870  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+05:56:23.307  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+05:56:23.307  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+06:01:38.351  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+06:01:38.351  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+06:05:06.427  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+06:05:06.427  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+06:11:01.310  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+06:11:01.310  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+06:32:15.612  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+06:32:15.612  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+06:35:16.206  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+06:35:16.206  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+17:20:55.785  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+17:20:55.785  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+05:15:57.795  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+05:15:57.796  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+05:28:38.254  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+05:28:38.254  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+05:31:01.259  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+05:31:01.259  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+05:33:35.029  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+05:33:35.029  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+05:35:50.995  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+05:35:50.995  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+05:38:27.306  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+05:38:27.306  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+05:42:07.439  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+05:42:07.439  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+05:46:36.314  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+05:46:36.314  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+05:48:23.277  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+05:48:23.277  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+06:00:09.260  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+06:00:09.261  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+06:18:37.039  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+06:18:37.039  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+00:25:45.515  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+00:25:45.517  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+16:07:19.508  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+16:07:19.508  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+16:09:00.654  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+16:09:00.655  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.
+16:17:19.865  [latency] listening UDP 0.0.0.0:9999 -- echoing probes so Select Server rates this server 'Fast' (green)
+16:17:19.866  [latency] logging every probe below; if it still isn't green, these bytes reveal the exact reply the client expects.

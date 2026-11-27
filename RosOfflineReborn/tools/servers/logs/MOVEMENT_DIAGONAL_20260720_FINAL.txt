@@ -1,0 +1,57 @@
+PROBLEM-009 / VQ-009 FINAL MOVEMENT VERDICT
+Date: 2026-07-20
+
+PRE-FIX REPRODUCTION
+- Evidence: MOVEMENT_DIAGONAL_ANIM_20260720_PRE.txt
+- 529 captured backward-diagonal fallback switch lines.
+- A+S repeatedly alternated left/back while input stayed (-1,-1).
+- D+S repeatedly alternated right/back while input stayed (1,-1).
+- Representative flips occurred with sub-unit and often sub-0.1 differences around abs(local_x)==abs(local_z).
+- Native input/capsule direction was not the diverging leaf. The flat fallback's dominant-axis clip reduction was.
+
+SHIPPED SOURCE
+- PlayerAnimationTreeManager.updateVelocity, script.npk signature e4c22e49.
+- Native animation consumes continuous vel_x and vel_z blend floats.
+- Source-recovered moving threshold: 3.
+- Source-recovered velocity refresh deadband: 1.
+
+CORRECTION
+- tools/battle_character.py: VELOCITY2_REFRESH_THRESHOLD and _stable_ground_dir_bucket.
+- Grounded dual-axis fallback animation only.
+- Retains the previous sign-valid side of the blend boundary while dominance difference is <=1.
+- Accepts a new actual-velocity direction when dominance difference is >1.
+- Resets state on idle, fallback reset, skydive, vault, and airborne transitions.
+- Did not change WASD axes, speed factors, yaw, setWalkDirection, native displacement, or collision.
+
+POST-FIX PHYSICAL DIAGONALS
+Evidence: MOVEMENT_DIAGONAL_PHYSICAL_20260720_POST.utf8.txt
+- A+S: 114 samples, axis only (-1,-1), held state only a,s, speed/velocity only 47.
+- D+S: 119 samples, axis only (1,-1), held state only d,s, speed/velocity only 47.
+
+POST-FIX SIDECAR DIAGONALS
+Evidence: MOVEMENT_DIAGONAL_SIDECAR_20260720_POST.utf8.txt
+- A+S: 120 command samples, one exact axis, speed/target/velocity 47; 119 moving native frames; mean dXZ 1.5660; total 186.354; wall frames 0; one stable fed vector; animation states only back/idle.
+- D+S: 126 command samples, one exact axis, speed/target/velocity 47; 119 moving native frames; mean dXZ 1.5723; total 187.109; wall frames 0; one stable fed vector; animation states only back/idle.
+- A+S vs D+S mean native displacement differs by 0.0063, within runtime sampling tolerance.
+
+POST-FIX ANIMATION TRANSITIONS
+Evidence: MOVEMENT_DIAGONAL_ANIM_20260720_POST.txt
+- Six total transition lines across the physical and sidecar trials instead of 529 repeated alternations.
+- No steady-hold back/left or back/right oscillation remains.
+- One physical A+S transition to left occurred when actual local-velocity dominance exceeded the shipped deadband (64.427 vs 61.703, difference 2.724), then did not thrash back. This confirms material actual-velocity direction changes remain enabled.
+- Sidecar steady holds stayed back/idle only for both A+S and D+S.
+
+FRESH CARDINAL REGRESSION
+Evidence: MOVEMENT_CARDINAL_PHYSICAL_20260720_POST.utf8.txt and MOVEMENT_CARDINAL_SIDECAR_20260720_POST.utf8.txt
+- Physical A: 68 samples, only (-1,0), speed 47.
+- Physical D: 67 samples, only (1,0), speed 47.
+- Physical W: 68 samples, only (0,1), speed 62.98.
+- Physical S: 68 samples, only (0,-1), speed 47.
+- Sidecar A/D/W/S retained exact signed axes and source-defined speeds with zero wall frames in the sampled windows.
+
+FRESH GAMEPLAY EVIDENCE
+- CLIENT_SHOT_MOVEMENT_DIAGONAL_20260720_POST.png
+- Native HUD, character, terrain, and on-foot battle state are visible.
+
+VERDICT
+PASS. The reported A+S / D+S bug was real and was the fallback animation clip classifier, not native movement. The source-backed stabilization removes clip thrashing while preserving native movement, collision, cardinal controls, and material actual-velocity direction changes.

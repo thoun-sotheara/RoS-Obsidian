@@ -1,0 +1,5 @@
+﻿ros_hwnd=32442168
+PHYSICAL HOLD A+S
+PHYSICAL HOLD D+S
+A+S samples=114 axes=[(-1.0, -1.0)] heldStates=['a,s'] speed=[47.0] velocity=[47.0]
+D+S samples=119 axes=[(1.0, -1.0)] heldStates=['d,s'] speed=[47.0] velocity=[47.0]

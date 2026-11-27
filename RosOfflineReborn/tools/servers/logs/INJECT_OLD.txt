@@ -1,0 +1,361 @@
+=== RUN-BEGIN PROBLEM-006-VERIFY-20260718-B ===
+attempt 1: attaching to ros.exe pid=12048 ...
+ATTACHED ok to pid=12048
+[f] injector armed: hook PyEval_EvalFrameEx @ 0x1dd52b0, PyRun @ 0x1dbb280
+[f] ### PyRun returned 0
+injector loaded; payload dispatched.
+injector armed: hook PyEval_EvalFrameEx @ 0x1dd52b0, PyRun @ 0x1dbb280
+### PyRun ERROR Error: access violation accessing 0x0
+injector armed: hook PyEval_EvalFrameEx @ 0x1dd52b0, PyRun @ 0x1dbb280
+### PyRun returned 0
+injector armed: hook PyEval_EvalFrameEx @ 0x1dd52b0, PyRun @ 0x1dbb280
+### PyRun returned 0
+injector armed: hook PyEval_EvalFrameEx @ 0x14252b0, PyRun @ 0x140b280
+### PyRun returned 0
+injector armed: hook PyEval_EvalFrameEx @ 0x10a52b0, PyRun @ 0x108b280
+### PyRun returned 0
+injector armed: hook PyEval_EvalFrameEx @ 0x10a52b0, PyRun @ 0x108b280
+### PyRun returned 0
+injector armed: hook PyEval_EvalFrameEx @ 0x10a52b0, PyRun @ 0x108b280
+injector armed: hook PyEval_EvalFrameEx @ 0x10a52b0, PyRun @ 0x108b280
+### PyRun returned 0
+[2026-10-10 17:39:41] --- client_injector attached to ros.exe ---
+[2026-10-10 17:39:41] [baseapp-force] EncryptionFilter::recv hook armed at 0x356ce0
+[2026-10-10 17:39:41] [injector] PyEval injection hook armed at 0x10a52b0
+[2026-10-10 17:39:42] [injector] PyRun(login_fix_hall.py) executed with ret=-1
+[2026-10-10 18:00:08] --- client_injector attached to ros.exe ---
+[2026-10-10 18:00:08] [baseapp-force] EncryptionFilter::recv hook armed at 0x356ce0
+[2026-10-10 18:00:08] [injector] PyEval injection hook armed at 0x10a52b0
+[2026-10-10 18:00:09] [injector] PyRun attempt 1 returned -1, retrying when engine is ready...
+[2026-10-10 18:00:09] [injector] PyRun ERROR: Error: access violation accessing 0x0
+[2026-10-10 18:00:09] [injector] PyRun(login_fix_hall.py) SUCCESS (ret=0, attempt 6)
+[2026-10-10 18:00:34] --- client_injector attached to ros.exe ---
+[2026-10-10 18:00:34] [baseapp-force] EncryptionFilter::recv hook armed at 0x356ce0
+[2026-10-10 18:00:34] [injector] PyEval injection hook armed at 0x10a52b0
+[2026-10-10 18:00:35] [injector] PyRun attempt 1 returned -1, retrying when engine is ready...
+[2026-10-10 18:00:35] [injector] PyRun ERROR: Error: access violation accessing 0x0
+[2026-10-10 18:00:35] [injector] PyRun(login_fix_hall.py) SUCCESS (ret=0, attempt 6)
+[2026-10-10 18:01:55] --- client_injector attached to ros.exe ---
+[2026-10-10 18:01:55] [baseapp-force] EncryptionFilter::recv hook armed at 0x356ce0
+[2026-10-10 18:01:55] [injector] PyEval injection hook armed at 0x10a52b0
+[2026-10-10 18:01:56] [injector] PyRun attempt 1 returned -1, retrying when engine is ready...
+[2026-10-10 18:01:56] [injector] PyRun ERROR: Error: access violation accessing 0x0
+[2026-10-10 18:01:56] [injector] PyRun(login_fix_hall.py) SUCCESS (ret=0, attempt 6)
+[2026-10-10 18:04:50] --- client_injector attached to ros.exe ---
+[2026-10-10 18:04:50] [baseapp-force] EncryptionFilter::recv hook armed at 0x356ce0
+[2026-10-10 18:04:50] [injector] PyEval injection hook armed at 0x10a52b0
+[2026-10-10 18:04:50] [injector] PyRun(login_fix_hall.py) SUCCESS (ret=0, attempt 1)
+[2026-10-10 18:09:42] --- client_injector attached to ros.exe ---
+[2026-10-10 18:09:42] [baseapp-force] EncryptionFilter::recv hook armed at 0x356ce0
+[2026-10-10 18:09:42] [injector] PyEval injection hook armed at 0x10a52b0
+[2026-10-10 18:09:43] [injector] PyRun(login_fix_hall.py) SUCCESS (ret=0, attempt 1)
+[2026-10-10 18:09:43] [baseapp-force] BaseApp filter forced at EncryptionFilter::recv
+[2026-10-10 18:09:43] [baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[2026-10-10 18:09:43] [baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[2026-10-10 18:09:44] [baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[2026-10-10 18:09:44] [baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[2026-10-10 18:09:44] [baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[2026-10-10 18:09:45] [baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[2026-10-10 18:09:45] [baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[2026-10-10 18:09:46] [baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[2026-10-10 18:09:46] [baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[2026-10-10 18:09:47] [baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[2026-10-10 18:11:00] --- client_injector attached to ros.exe ---
+[2026-10-10 18:11:00] [baseapp-force] EncryptionFilter::recv hook armed at 0x356ce0
+[2026-10-10 18:11:00] [injector] PyEval injection hook armed at 0x10a52b0
+[2026-10-10 18:11:01] [injector] PyRun(login_fix_hall.py) SUCCESS (ret=0, attempt 1)
+[2026-10-10 18:11:01] [baseapp-force] BaseApp filter forced at EncryptionFilter::recv
+[2026-10-10 18:11:01] [baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[2026-10-10 18:11:01] [baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[2026-10-10 18:11:02] [baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[2026-10-10 18:11:02] [baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[2026-10-10 18:11:02] [baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[2026-10-10 18:11:02] [baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[2026-10-10 18:11:03] [baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[2026-10-10 18:11:03] [baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[2026-10-10 18:11:04] [baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[2026-10-10 18:11:04] [baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[2026-10-10 18:11:04] [baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[2026-10-10 18:11:05] [baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[2026-10-10 18:11:44] --- client_injector attached to ros.exe ---
+[2026-10-10 18:11:44] [baseapp-force] EncryptionFilter::recv hook armed at 0x356ce0
+[2026-10-10 18:11:44] [injector] PyEval injection hook armed at 0x10a52b0
+[2026-10-10 18:11:44] [injector] PyRun(login_fix_hall.py) SUCCESS (ret=0, attempt 1)
+[2026-10-10 18:11:44] [baseapp-force] BaseApp filter forced at EncryptionFilter::recv
+[2026-10-10 18:11:44] [baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[2026-10-10 18:11:45] [baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[2026-10-10 18:11:45] [baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[2026-10-10 18:11:46] [baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[2026-10-10 18:11:46] [baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[2026-10-10 18:11:46] [baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[2026-10-10 18:11:46] [baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[2026-10-10 18:11:47] [baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[2026-10-10 18:11:47] [baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[2026-10-10 18:11:48] [baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[2026-10-10 18:11:48] [baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[2026-10-10 18:11:48] [baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[2026-10-10 18:12:30] --- client_injector attached to ros.exe ---
+[2026-10-10 18:12:30] [baseapp-force] EncryptionFilter::recv hook armed at 0x356ce0
+[2026-10-10 18:12:30] [injector] PyEval injection hook armed at 0x10a52b0
+[2026-10-10 18:12:31] [injector] PyRun(login_fix_hall.py) SUCCESS (ret=0, attempt 1)
+[2026-10-10 18:12:31] [baseapp-force] BaseApp filter forced at EncryptionFilter::recv
+[2026-10-10 18:12:31] [baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[2026-10-10 18:12:31] [baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[2026-10-10 18:12:32] [baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[2026-10-10 18:12:32] [baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[2026-10-10 18:12:32] [baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[2026-10-10 18:12:32] [baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[2026-10-10 18:12:33] [baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[2026-10-10 18:12:33] [baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[2026-10-10 18:12:34] [baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[2026-10-10 18:12:34] [baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[2026-10-10 18:12:34] [baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[2026-10-10 18:12:34] [baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[2026-10-10 18:38:35] --- client_injector attached to ros.exe ---
+[2026-10-10 18:38:35] [baseapp-force] EncryptionFilter::recv hook armed at 0x356ce0
+[2026-10-10 18:38:35] [injector] PyEval injection hook armed at 0x10a52b0
+[2026-10-10 18:38:36] [injector] PyRun(login_fix_hall.py) SUCCESS (ret=0, attempt 1)
+[2026-10-10 18:38:36] [baseapp-force] BaseApp filter forced at EncryptionFilter::recv
+[2026-10-10 18:38:36] [baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[2026-10-10 18:38:36] [baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[2026-10-10 18:38:37] [baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[2026-10-10 18:38:37] [baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[2026-10-10 18:38:37] [baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[2026-10-10 18:38:38] [baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[2026-10-10 18:38:38] [baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[2026-10-10 18:38:40] [baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[2026-10-10 18:38:41] [baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[2026-10-10 18:38:41] [baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[2026-10-10 19:22:20] --- client_injector attached to ros.exe ---
+[2026-10-10 19:22:20] [baseapp-force] EncryptionFilter::recv hook armed at 0xba6ce0
+[2026-10-10 19:22:20] [injector] PyEval injection hook armed at 0x18f52b0
+[2026-10-10 19:22:20] [injector] PyRun(login_fix_hall.py) SUCCESS (ret=0, attempt 1)
+[2026-10-10 19:28:13] --- client_injector attached to ros.exe ---
+[2026-10-10 19:28:13] [baseapp-force] EncryptionFilter::recv hook armed at 0xba6ce0
+[2026-10-10 19:28:13] [injector] PyEval injection hook armed at 0x18f52b0
+[2026-10-10 19:28:13] [injector] PyRun(login_fix_hall.py) SUCCESS (ret=0, attempt 1)
+[2026-10-10 19:28:17] [baseapp-force] BaseApp filter forced at EncryptionFilter::recv
+[2026-10-10 19:28:17] [baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[2026-10-10 19:28:18] [baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[2026-10-10 19:28:18] [baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[2026-10-10 19:28:18] [baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[2026-10-10 19:28:19] [baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[2026-10-10 19:28:19] [baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[2026-10-10 19:28:19] [baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[2026-10-10 19:28:20] [baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[2026-10-10 19:28:20] [baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[2026-10-10 19:28:20] [baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[2026-10-10 19:28:21] [baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[2026-10-10 19:28:21] [baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[2026-10-10 19:29:48] --- client_injector attached to ros.exe ---
+[2026-10-10 19:29:48] [baseapp-force] EncryptionFilter::recv hook armed at 0xba6ce0
+[2026-10-10 19:29:48] [injector] PyEval injection hook armed at 0x18f52b0
+[2026-10-10 19:29:48] [injector] PyRun(login_fix_hall.py) SUCCESS (ret=0, attempt 1)
+[2026-10-10 19:45:12] --- client_injector attached to ros.exe ---
+[2026-10-10 19:45:12] [baseapp-force] EncryptionFilter::recv hook armed at 0xba6ce0
+[2026-10-10 19:45:12] [injector] PyEval injection hook armed at 0x18f52b0
+[2026-10-10 19:45:13] [injector] PyRun(login_fix_hall.py) SUCCESS (ret=0, attempt 1)
+[2026-10-10 19:52:11] --- client_injector attached to ros.exe ---
+[2026-10-10 19:52:11] [baseapp-force] EncryptionFilter::recv hook armed at 0xba6ce0
+[2026-10-10 19:52:11] [injector] PyEval injection hook armed at 0x18f52b0
+[2026-10-10 19:52:11] [injector] PyRun(login_fix_hall.py) SUCCESS (ret=0, attempt 1)
+[2026-10-10 19:52:54] --- client_injector attached to ros.exe ---
+[2026-10-10 19:52:54] [baseapp-force] EncryptionFilter::recv hook armed at 0xba6ce0
+[2026-10-10 19:52:54] [injector] PyEval injection hook armed at 0x18f52b0
+[2026-10-10 19:52:55] [injector] PyRun(login_fix_hall.py) SUCCESS (ret=0, attempt 1)
+[2026-10-10 19:52:55] [baseapp-force] BaseApp filter forced at EncryptionFilter::recv
+[2026-10-10 19:52:55] [baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[2026-10-10 19:52:55] [baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[2026-10-10 19:52:56] [baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[2026-10-10 19:52:56] [baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[2026-10-10 19:52:56] [baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[2026-10-10 19:52:57] [baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[2026-10-10 19:52:57] [baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[2026-10-10 19:52:57] [baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[2026-10-10 19:52:59] [baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[2026-10-10 19:52:59] [baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[2026-10-10 19:53:00] [baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[2026-10-10 19:53:00] [baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[2026-10-10 19:53:00] [baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[2026-10-10 20:02:30] --- client_injector attached to ros.exe ---
+[2026-10-10 20:02:30] [baseapp-force] EncryptionFilter::recv hook armed at 0xba6ce0
+[2026-10-10 20:02:30] [injector] PyEval injection hook armed at 0x18f52b0
+[2026-10-10 20:02:31] [injector] PyRun(login_fix_hall.py) SUCCESS (ret=0, attempt 1)
+[2026-10-10 20:07:29] --- client_injector attached to ros.exe ---
+[2026-10-10 20:07:29] [baseapp-force] EncryptionFilter::recv hook armed at 0xba6ce0
+[2026-10-10 20:07:29] [injector] PyEval injection hook armed at 0x18f52b0
+[2026-10-10 20:07:29] [injector] PyRun(login_fix_hall.py) SUCCESS (ret=0, attempt 1)
+[2026-10-10 20:08:01] --- client_injector attached to ros.exe ---
+[2026-10-10 20:08:01] [baseapp-force] EncryptionFilter::recv hook armed at 0xba6ce0
+[2026-10-10 20:08:01] [injector] PyEval injection hook armed at 0x18f52b0
+[2026-10-10 20:08:02] [injector] PyRun(login_fix_hall.py) SUCCESS (ret=0, attempt 1)
+[2026-10-10 20:14:16] --- client_injector attached to ros.exe ---
+[2026-10-10 20:14:16] [baseapp-force] EncryptionFilter::recv hook armed at 0xba6ce0
+[2026-10-10 20:14:16] [injector] PyEval injection hook armed at 0x18f52b0
+[2026-10-10 20:14:17] [injector] PyRun(login_fix_hall.py) SUCCESS (ret=0, attempt 1)
+[2026-10-10 20:17:32] --- client_injector attached to ros.exe ---
+[2026-10-10 20:17:32] [baseapp-force] EncryptionFilter::recv hook armed at 0xba6ce0
+[2026-10-10 20:17:32] [injector] PyEval injection hook armed at 0x18f52b0
+[2026-10-10 20:17:32] [injector] PyRun(login_fix_hall.py) SUCCESS (ret=0, attempt 1)
+[2026-10-10 20:19:13] --- client_injector attached to ros.exe ---
+[2026-10-10 20:19:13] [baseapp-force] EncryptionFilter::recv hook armed at 0xba6ce0
+[2026-10-10 20:19:13] [injector] PyEval injection hook armed at 0x18f52b0
+[2026-10-10 20:19:14] [injector] PyRun(login_fix_hall.py) SUCCESS (ret=0, attempt 1)
+[2026-10-10 20:19:51] --- client_injector attached to ros.exe ---
+[2026-10-10 20:19:51] [baseapp-force] EncryptionFilter::recv hook armed at 0xba6ce0
+[2026-10-10 20:19:51] [injector] PyEval injection hook armed at 0x18f52b0
+[2026-10-10 20:19:51] [injector] PyRun(login_fix_hall.py) SUCCESS (ret=0, attempt 1)
+[2026-10-10 20:22:58] --- client_injector attached to ros.exe ---
+[2026-10-10 20:22:58] [baseapp-force] EncryptionFilter::recv hook armed at 0xba6ce0
+[2026-10-10 20:22:58] [injector] PyEval injection hook armed at 0x18f52b0
+[2026-10-10 20:22:58] [injector] PyRun(login_fix_hall.py) SUCCESS (ret=0, attempt 1)
+[2026-10-10 20:25:41] --- client_injector attached to ros.exe ---
+[2026-10-10 20:25:41] [baseapp-force] EncryptionFilter::recv hook armed at 0xba6ce0
+[2026-10-10 20:25:41] [injector] PyEval injection hook armed at 0x18f52b0
+[2026-10-10 20:25:42] [injector] PyRun(login_fix_hall.py) SUCCESS (ret=0, attempt 1)
+[2026-10-10 20:27:27] --- client_injector attached to ros.exe ---
+[2026-10-10 20:27:27] [baseapp-force] EncryptionFilter::recv hook armed at 0xba6ce0
+[2026-10-10 20:27:27] [injector] PyEval injection hook armed at 0x18f52b0
+[2026-10-10 20:27:27] [injector] PyRun(login_fix_hall.py) SUCCESS (ret=0, attempt 1)
+[2026-10-10 20:29:17] --- client_injector attached to ros.exe ---
+[2026-10-10 20:29:17] [baseapp-force] EncryptionFilter::recv hook armed at 0xba6ce0
+[2026-10-10 20:29:17] [injector] PyEval injection hook armed at 0x18f52b0
+[2026-10-10 20:29:17] [injector] PyRun(login_fix_hall.py) SUCCESS (ret=0, attempt 1)
+[2026-10-10 20:48:22] --- client_injector attached to ros.exe ---
+[2026-10-10 20:48:22] [baseapp-force] EncryptionFilter::recv hook armed at 0xba6ce0
+[2026-10-10 20:48:22] [injector] PyEval injection hook armed at 0x18f52b0
+[2026-10-10 20:48:22] [injector] PyRun(login_fix_hall.py) SUCCESS (ret=0, attempt 1)
+[2026-10-10 20:50:52] --- client_injector attached to ros.exe ---
+[2026-10-10 20:50:52] [baseapp-force] EncryptionFilter::recv hook armed at 0xba6ce0
+[2026-10-10 20:50:52] [injector] PyEval injection hook armed at 0x18f52b0
+[2026-10-10 20:50:52] [injector] PyRun(login_fix_hall.py) SUCCESS (ret=0, attempt 1)
+[2026-10-10 20:52:26] --- client_injector attached to ros.exe ---
+[2026-10-10 20:52:26] [baseapp-force] EncryptionFilter::recv hook armed at 0xba6ce0
+[2026-10-10 20:52:26] [injector] PyEval injection hook armed at 0x18f52b0
+[2026-10-10 20:52:26] [injector] PyRun(login_fix_hall.py) SUCCESS (ret=0, attempt 1)
+[2026-10-10 21:06:24] --- client_injector attached to ros.exe ---
+[2026-10-10 21:06:24] [baseapp-force] EncryptionFilter::recv hook armed at 0xba6ce0
+[2026-10-10 21:06:24] [injector] PyEval injection hook armed at 0x18f52b0
+[2026-10-10 21:06:25] [injector] PyRun(login_fix_hall.py) SUCCESS (ret=0, attempt 1)
+[2026-10-10 21:10:05] --- client_injector attached to ros.exe ---
+[2026-10-10 21:10:05] [baseapp-force] EncryptionFilter::recv hook armed at 0xba6ce0
+[2026-10-10 21:10:05] [injector] PyEval injection hook armed at 0x18f52b0
+[2026-10-10 21:10:05] [injector] PyRun(login_fix_hall.py) SUCCESS (ret=0, attempt 1)
+[2026-10-10 21:10:30] --- client_injector attached to ros.exe ---
+[2026-10-10 21:10:30] [baseapp-force] EncryptionFilter::recv hook armed at 0xba6ce0
+[2026-10-10 21:10:30] [injector] PyEval injection hook armed at 0x18f52b0
+[2026-10-10 21:10:30] [injector] PyRun(login_fix_hall.py) SUCCESS (ret=0, attempt 1)
+[2026-10-10 21:11:10] --- client_injector attached to ros.exe ---
+[2026-10-10 21:11:10] [baseapp-force] EncryptionFilter::recv hook armed at 0xba6ce0
+[2026-10-10 21:11:10] [injector] PyEval injection hook armed at 0x18f52b0
+[2026-10-10 21:11:10] [injector] PyRun(login_fix_hall.py) SUCCESS (ret=0, attempt 1)
+[2026-10-10 21:11:41] --- client_injector attached to ros.exe ---
+[2026-10-10 21:11:41] [baseapp-force] EncryptionFilter::recv hook armed at 0xba6ce0
+[2026-10-10 21:11:41] [injector] PyEval injection hook armed at 0x18f52b0
+[2026-10-10 21:11:41] [injector] PyRun(login_fix_hall.py) SUCCESS (ret=0, attempt 1)
+[2026-10-10 21:16:54] --- client_injector attached to ros.exe ---
+[2026-10-10 21:16:54] [baseapp-force] EncryptionFilter::recv hook armed at 0xba6ce0
+[2026-10-10 21:16:54] [injector] PyEval injection hook armed at 0x18f52b0
+[2026-10-10 21:16:54] [injector] PyRun(login_fix_hall.py) SUCCESS (ret=0, attempt 1)
+[2026-10-10 21:22:03] --- client_injector attached to ros.exe ---
+[2026-10-10 21:22:03] [baseapp-force] EncryptionFilter::recv hook armed at 0xba6ce0
+[2026-10-10 21:22:03] [injector] PyEval injection hook armed at 0x18f52b0
+[2026-10-10 21:22:04] [injector] PyRun(login_fix_hall.py) SUCCESS (ret=0, attempt 1)
+[2026-10-10 21:24:18] --- client_injector attached to ros.exe ---
+[2026-10-10 21:24:18] [baseapp-force] EncryptionFilter::recv hook armed at 0xba6ce0
+[2026-10-10 21:24:18] [injector] PyEval injection hook armed at 0x18f52b0
+[2026-10-10 21:24:18] [injector] PyRun(login_fix_hall.py) SUCCESS (ret=0, attempt 1)
+[2026-10-10 21:44:52] --- client_injector attached to ros.exe ---
+[2026-10-10 21:44:52] [baseapp-force] EncryptionFilter::recv hook armed at 0xf86ce0
+[2026-10-10 21:44:52] [injector] PyEval injection hook armed at 0x1cd52b0
+[2026-10-10 21:44:52] [injector] PyRun(login_fix_hall.py) SUCCESS (ret=0, attempt 1)
+[2026-10-10 21:58:20] --- client_injector attached to ros.exe ---
+[2026-10-10 21:58:20] [baseapp-force] EncryptionFilter::recv hook armed at 0xf86ce0
+[2026-10-10 21:58:20] [injector] PyEval injection hook armed at 0x1cd52b0
+[2026-10-10 21:58:21] [injector] PyRun(login_fix_hall.py) SUCCESS (ret=0, attempt 1)
+[2026-10-10 22:33:48] --- client_injector attached to ros.exe ---
+[2026-10-10 22:33:48] [baseapp-force] EncryptionFilter::recv hook armed at 0xf86ce0
+[2026-10-10 22:33:48] [injector] PyEval injection hook armed at 0x1cd52b0
+[2026-10-10 22:33:48] [injector] PyRun(login_fix_hall.py) SUCCESS (ret=0, attempt 1)
+[2026-10-10 22:46:33] --- client_injector attached to ros.exe ---
+[2026-10-10 22:46:33] [baseapp-force] EncryptionFilter::recv hook armed at 0xf86ce0
+[2026-10-10 22:46:33] [injector] PyEval injection hook armed at 0x1cd52b0
+[2026-10-10 22:46:33] [injector] PyRun(login_fix_hall.py) SUCCESS (ret=0, attempt 1)
+[2026-10-10 22:58:40] --- client_injector attached to ros.exe ---
+[2026-10-10 22:58:40] [baseapp-force] EncryptionFilter::recv hook armed at 0xf86ce0
+[2026-10-10 22:58:40] [injector] PyEval injection hook armed at 0x1cd52b0
+[2026-10-10 22:58:40] [injector] PyRun(login_fix_hall.py) SUCCESS (ret=0, attempt 1)
+[2026-10-10 23:12:20] --- client_injector attached to ros.exe ---
+[2026-10-10 23:12:20] [baseapp-force] EncryptionFilter::recv hook armed at 0xf86ce0
+[2026-10-10 23:12:20] [injector] PyEval injection hook armed at 0x1cd52b0
+[2026-10-10 23:12:20] [injector] PyRun(login_fix_hall.py) SUCCESS (ret=0, attempt 1)
+[2026-10-10 23:18:49] --- client_injector attached to ros.exe ---
+[2026-10-10 23:18:49] [baseapp-force] EncryptionFilter::recv hook armed at 0xf86ce0
+[2026-10-10 23:18:49] [injector] PyEval injection hook armed at 0x1cd52b0
+[2026-10-10 23:18:49] [injector] PyRun(login_fix_hall.py) SUCCESS (ret=0, attempt 1)
+[2026-10-10 23:25:37] --- client_injector attached to ros.exe ---
+[2026-10-10 23:25:37] [baseapp-force] EncryptionFilter::recv hook armed at 0xf86ce0
+[2026-10-10 23:25:37] [injector] PyEval injection hook armed at 0x1cd52b0
+[2026-10-10 23:25:37] [injector] PyRun(login_fix_hall.py) SUCCESS (ret=0, attempt 1)
+[2026-10-10 23:35:15] --- client_injector attached to ros.exe ---
+[2026-10-10 23:35:15] [baseapp-force] EncryptionFilter::recv hook armed at 0xf86ce0
+[2026-10-10 23:35:15] [injector] PyEval injection hook armed at 0x1cd52b0
+[2026-10-10 23:35:15] [injector] PyRun(login_fix_hall.py) SUCCESS (ret=0, attempt 1)
+[2026-11-26 19:59:55] --- client_injector attached to ros.exe ---
+[2026-11-26 19:59:55] [baseapp-force] EncryptionFilter::recv hook armed at 0xcc6ce0
+[2026-11-26 19:59:55] [injector] PyEval injection hook armed at 0x1a152b0
+[2026-11-26 20:00:00] [injector] PyRun(login_fix_hall.py) SUCCESS (ret=0, attempt 1)
+[2026-11-26 20:16:57] --- client_injector attached to ros.exe ---
+[2026-11-26 20:16:57] [baseapp-force] EncryptionFilter::recv hook armed at 0xcc6ce0
+[2026-11-26 20:16:57] [injector] PyEval injection hook armed at 0x1a152b0
+[2026-11-26 20:16:57] [injector] PyRun(login_fix_hall.py) SUCCESS (ret=0, attempt 1)
+[2026-11-26 20:29:26] --- client_injector attached to ros.exe ---
+[2026-11-26 20:29:26] [baseapp-force] EncryptionFilter::recv hook armed at 0xcc6ce0
+[2026-11-26 20:29:26] [injector] PyEval injection hook armed at 0x1a152b0
+[2026-11-26 20:29:27] [injector] PyRun(login_fix_hall.py) SUCCESS (ret=0, attempt 1)
+[2026-11-26 20:31:14] --- client_injector attached to ros.exe ---
+[2026-11-26 20:31:14] [baseapp-force] EncryptionFilter::recv hook armed at 0xcc6ce0
+[2026-11-26 20:31:14] [injector] PyEval injection hook armed at 0x1a152b0
+[2026-11-26 20:31:14] [injector] PyRun(login_fix_hall.py) SUCCESS (ret=0, attempt 1)
+[2026-11-26 20:44:23] --- client_injector attached to ros.exe ---
+[2026-11-26 20:44:23] [baseapp-force] EncryptionFilter::recv hook armed at 0xcc6ce0
+[2026-11-26 20:44:23] [injector] PyEval injection hook armed at 0x1a152b0
+[2026-11-26 20:44:24] [injector] PyRun(login_fix_hall.py) SUCCESS (ret=0, attempt 1)
+[2026-11-26 20:44:30] [baseapp-force] BaseApp filter forced at EncryptionFilter::recv
+[2026-11-26 20:44:30] [baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[2026-11-26 20:44:30] [baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[2026-11-26 20:44:30] [baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[2026-11-26 20:44:31] [baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[2026-11-26 20:44:31] [baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[2026-11-26 20:44:32] [baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[2026-11-26 20:44:32] [baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[2026-11-26 20:44:32] [baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[2026-11-26 20:44:32] [baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[2026-11-26 20:44:33] [baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[2026-11-26 20:44:33] [baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[2026-11-26 20:44:34] [baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[2026-11-26 20:44:34] [baseapp-force] EncryptionFilter::recv drop ret=0xfffffffc
+[2026-11-26 22:26:56] --- client_injector attached to ros.exe ---
+[2026-11-26 22:26:56] [baseapp-force] EncryptionFilter::recv hook armed at 0xcc6ce0
+[2026-11-26 22:26:56] [injector] PyEval injection hook armed at 0x1a152b0
+[2026-11-26 22:26:57] [injector] PyRun(login_fix_hall.py) SUCCESS (ret=0, attempt 1)
+[2026-11-26 22:28:50] --- client_injector attached to ros.exe ---
+[2026-11-26 22:28:50] [baseapp-force] EncryptionFilter::recv hook armed at 0xcc6ce0
+[2026-11-26 22:28:50] [injector] PyEval injection hook armed at 0x1a152b0
+[2026-11-26 22:28:50] [injector] PyRun(login_fix_hall.py) SUCCESS (ret=0, attempt 1)
+[2026-11-26 22:29:06] [baseapp-force] BaseApp filter forced at EncryptionFilter::recv
+[2026-11-26 22:38:51] --- client_injector attached to ros.exe ---
+[2026-11-26 22:38:51] [baseapp-force] EncryptionFilter::recv hook armed at 0xcc6ce0
+[2026-11-26 22:38:51] [injector] PyEval injection hook armed at 0x1a152b0
+[2026-11-26 22:38:52] [injector] PyRun(login_fix_hall.py) SUCCESS (ret=0, attempt 1)
+[2026-11-26 22:39:01] [baseapp-force] BaseApp filter forced at EncryptionFilter::recv
+[2026-11-26 23:08:20] --- client_injector attached to ros.exe ---
+[2026-11-26 23:08:20] [baseapp-force] EncryptionFilter::recv hook armed at 0xcc6ce0
+[2026-11-26 23:08:20] [injector] PyEval injection hook armed at 0x1a152b0
+[2026-11-26 23:08:20] [injector] PyRun(login_fix_hall.py) SUCCESS (ret=0, attempt 1)
+[2026-11-26 23:08:29] [baseapp-force] BaseApp filter forced at EncryptionFilter::recv
+[2026-11-26 23:24:29] --- client_injector attached to ros.exe ---
+[2026-11-26 23:24:29] [baseapp-force] EncryptionFilter::recv hook armed at 0xcc6ce0
+[2026-11-26 23:24:29] [injector] PyEval injection hook armed at 0x1a152b0
+[2026-11-26 23:24:29] [injector] PyRun(login_fix_hall.py) SUCCESS (ret=0, attempt 1)
+[2026-11-26 23:24:36] [baseapp-force] BaseApp filter forced at EncryptionFilter::recv

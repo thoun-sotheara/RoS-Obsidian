@@ -1,0 +1,22 @@
+PROBLEM-010 pre-fix live evidence, captured 2026-07-20 from:
+  D:\Game\RosOfflineReborn\tools\logs\FLOW.txt
+Diagnostics were already enabled by WJ_LOG_JUMP_ARC.txt. Excerpts are verbatim.
+
+=== HEALTHY NATIVE/PUMP JUMP ARC ===
+MAPN [jumparc START phase=jump frame=432 y=-966.855 vy=109.5445 sprint=False fwdHeld=True pendingJumpForward=True held=['SPACE', 'W']]
+MAPN [jumparc frame=441 t=0.296 phase=jump y=-948.758 dY=18.097 vy=6.6445 jumping=True falling=False vaultActive=False vaultKind=jump floorProbeMode=current-rise floorY=-981.117 floorDY=-0.2555 targetY=-969.367 activeTargetY=-969.367 landingTargetMode=probe targetRise=-20.403 floorDist=20.403 canFloorSnap=True airFloorRise=-2.512 airFloorValid=True landingCrossed=False landingClose=False stickyGround=False landBlocked=False minLandBlocked=True belowFloor=False emergencyLand=False hspeed=62.98 sprint=False fwdHeld=True heldNow=['W']]
+MAPN [jumparc frame=454 t=0.719 phase=jump y=-972.651 dY=-5.797 vy=0.0000 jumping=False falling=False vaultActive=False vaultKind=fall floorProbeMode=target floorY=-984.401 floorDY=-0.1575 targetY=-972.651 activeTargetY=-972.651 landingTargetMode=probe targetRise=-1.497 floorDist=1.497 canFloorSnap=True airFloorRise=-5.797 airFloorValid=True landingCrossed=True landingClose=False stickyGround=False landBlocked=False minLandBlocked=False belowFloor=False emergencyLand=False hspeed=62.98 sprint=False fwdHeld=True heldNow=['W']]
+MAPN [jumparc END reason=vy-crossing takeoffY=-966.855 peakY=-948.758 peakRel=18.097 airtimeSec=0.719 endY=-972.651 expectedPeakRel=20.00 expectedAirtime=0.73 verdict=OK]
+
+=== PRE-FIX FALLBACK PRESENTATION ===
+BCHAR [jump-fallback-anim LEGACY mode (WJ_ENABLE_JUMP_FALLBACK_ANIM.txt absent) -- takeoff-only: jump/jump_fwd loop hand_jump_1-family through the air, no air/landing clip switching, fixed 0.20s landing hold]
+BCHAR [space-press held=('space',) pose=0 vaultActive=False canJump=True]
+BCHAR [space-press outcome=jump (normal ballistic arc)]
+BCHAR [jump-fallback-anim LEGACY mode (WJ_ENABLE_JUMP_FALLBACK_ANIM.txt absent) -- takeoff-only: jump/jump_fwd loop through the air, no air/landing switching; first gated state=jump]
+BCHAR [fallback anim switch state=0:jump:hand clip='hand_jump_1' basis=jumpStart input=(0.0, 0.0) localVel=(0.0, 0.0)]
+BCHAR [landing EVENT kind=set_ground_mode frame=122 touchSpeed=106.0034 wasAirborne=True prevJumping=True prevFalling=False prevVaultActive=False offlineVertical=False]
+BCHAR [landing EVENT kind=onJumpEnd frame=122 ok=False args=(106.00343322753906,) fallbackLandingUntil=1784584643.788 realAppearReady=True]
+BCHAR [fallback anim switch state=0:idle:hand clip='hand_stand_idle' basis=state input=(0.0, 0.0) localVel=(0.0, 0.0)]
+
+=== ROOT-CAUSE VERDICT ===
+The arc reaches a single normal landing with verdict=OK. The active visible fallback cannot dispatch onJumpEnd (ok=False), suppresses jump_end, keeps the looping takeoff clip through touchdown, and then cuts directly to idle. The divergence is presentation-only.

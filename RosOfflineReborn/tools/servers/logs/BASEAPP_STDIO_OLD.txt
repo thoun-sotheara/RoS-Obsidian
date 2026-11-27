@@ -1,0 +1,43 @@
+======================================================================
+RoS/NeoX BASEAPP server -- UDP bind 127.0.0.1:20015 advertise=127.0.0.1:20015  (reply variant 0, bfctx=loaded)
+[BASEAPP] RUN-MARKER LOGIN-STAGE5-20260718-A
+[BASEAPP] config: key_mode=bfctx len=32 push=1 stage=5 repeat=1 on_reliable=1 width=2 athlete=0 keepalive=1.0
+======================================================================
+[BASEAPP] listening UDP 127.0.0.1:20015 advertise=127.0.0.1:20015
+[BASEAPP] keepalive ack every 1.0s to the active connection
+
+[BASEAPP] LOGIN REQUEST from ('127.0.0.1', 42073): flags=0x0001 msgid=0x00 len=11 replyID=11014 nro=0 footer=2
+           payload: 00 00 00 00 01 00 00 00 14 00 00
+           -> SENT reply (16 bytes, attempt 1, default inner=0x0008 enc=plain key=bfctx): f7a195d262b2ac1cf1c72835f0a80582
+           (watch: client STOPS retrying replyID=11014 => MATCHED; keeps retrying => rejected)
+[BASEAPP] (ignored 1 channel keepalive/ack packets -- not login requests)
+[ACK->] ('127.0.0.1', 42073) seq=0 (client flags=0x0058 merc=27B): 58 00 01 78 56 34 12 08 00 00 00 00 00 00 00 00 0c 04 00 14 00 01 54 00 00 00 00
+[BASEAPP] ('127.0.0.1', 42073) active channel -> PUSHING entity chain (STAGE=5, push_any=0, on_reliable=1)
+           -> [stage1] createBasePlayer(LoginProxy 0x13) eid=0x01000001 payload=010000011300
+[ACK->] ('127.0.0.1', 42073) seq=1 (client flags=0x0058 merc=391B): 58 00 01 78 56 34 12 c2 79 01 07 77 69 6e 64 6f 77 73 03 31 2e 30 11 33 30 2d 43 35 2d 39 39 2d 43 45 2d 35 41 2d 39 39 00 0e 6e 65 74 65 61 73 65 5f 67 6c 6f 62 61 6c 0f 31 2e 31 34 36 33 37 31 2e 31 35 33 33 33 33 08 75 6e 75 73 61 62 6c 65 48 70 63 23 70 63 23 41 4d 44 20 52 79 7a 65 6e 20 35 20 37 35 30 30 46 20 36 2d 43 6f 72 65 20 50 72 6f 63 65 73 73 6f 72 23 31 32 23 33 36 39 33 23 4e 56 49 44 49 41 20 47 65 46 6f 72 63 65 20 52 54 58 20 33 30 36 30 d0 02 00 00 00 05 00 00 00 00 01 11 33 30 2d 43 35 2d 39 39 2d 43 45 2d 35 41 2d 39 39 02 70 63 c3 3b 02 00 0f 31 2e 31 34 36 33 37 31 2e 31 35 33 33 33 33 10 28 31 34 36 33 37 31 2c 20 31 35 33 33 33 33 29 00 00 00 05 31 30 30 30 31 0c 6c 6f 63 61 6c 73 65 73 73 69 6f 6e 02 70 63 0b 6c 6f 63 61 6c 64 65 76 69 63 65 09 6c 6f 63 61 6c 75 64 69 64 0e 6e 65 74 65 61 73 65 5f 67 6c 6f 62 61 6c 0e 6e 65 74 65 61 73 65 5f 67 6c 6f 62 61 6c 0e 6e 65 74 65 61 73 65 5f 67 6c 6f 62 61 6c 03 31 2e 30 01 30 02 7b 7d 01 30 0e 6e 65 74 65 61 73 65 5f 67 6c 6f 62 61 6c 2d 7b 22 70 75 62 6c 69 73 68 5f 74 79 70 65 22 3a 20 30 2c 20 22 63 6f 75 6e 74 72 79 5f 63 6f 64 65 5f 62 79 5f 69 70 22 3a 20 22 22 7d 01 00 00 00
+           -> [stage2] createBasePlayer(Account 0x14) eid=0x01000002 payload=020000011400100000000000000000000000000000000008526f53477565737408526f53477565737408526f534775657374085375727669766f72112700000000000000
+[ACK->] ('127.0.0.1', 42073) seq=2 (client flags=0x0058 merc=397B): 58 00 01 78 56 34 12 c4 7f 01 00 07 77 69 6e 64 6f 77 73 03 31 2e 30 11 33 30 2d 43 35 2d 39 39 2d 43 45 2d 35 41 2d 39 39 00 0e 6e 65 74 65 61 73 65 5f 67 6c 6f 62 61 6c 0f 31 2e 31 34 36 33 37 31 2e 31 35 33 33 33 33 08 75 6e 75 73 61 62 6c 65 48 70 63 23 70 63 23 41 4d 44 20 52 79 7a 65 6e 20 35 20 37 35 30 30 46 20 36 2d 43 6f 72 65 20 50 72 6f 63 65 73 73 6f 72 23 31 32 23 33 36 39 33 23 4e 56 49 44 49 41 20 47 65 46 6f 72 63 65 20 52 54 58 20 33 30 36 30 d0 02 00 00 00 05 00 00 00 00 01 11 33 30 2d 43 35 2d 39 39 2d 43 45 2d 35 41 2d 39 39 02 70 63 c3 3b 02 00 0f 31 2e 31 34 36 33 37 31 2e 31 35 33 33 33 33 10 28 31 34 36 33 37 31 2c 20 31 35 33 33 33 33 29 00 00 00 05 31 30 30 30 31 0c 6c 6f 63 61 6c 73 65 73 73 69 6f 6e 02 70 63 0b 6c 6f 63 61 6c 64 65 76 69 63 65 09 6c 6f 63 61 6c 75 64 69 64 0e 6e 65 74 65 61 73 65 5f 67 6c 6f 62 61 6c 0e 6e 65 74 65 61 73 65 5f 67 6c 6f 62 61 6c 0e 6e 65 74 65 61 73 65 5f 67 6c 6f 62 61 6c 03 31 2e 30 01 30 02 7b 7d 01 30 0e 6e 65 74 65 61 73 65 5f 67 6c 6f 62 61 6c 2d 7b 22 70 75 62 6c 69 73 68 5f 74 79 70 65 22 3a 20 30 2c 20 22 63 6f 75 6e 74 72 79 5f 63 6f 64 65 5f 62 79 5f 69 70 22 3a 20 22 22 7d 00 00 00 40 01 02 00 00 00
+           -> [stage3] login-completion: onChannelLogin(idx=12)+onLogin(idx=11) on Account 0x01000002
+           -> [login] Account.onChannelLogin(OK=0, sauth={'uid': '1', 'aid': '1', 'username': 'player', 'server_name': 'RosOfflineReborn'}) idx=12 msgid=140 args=006b80027d7100285803000000756964710158010000003171025803000000616964710368025808000000757365726e616d6571045806000000706c617965727105580b0000007365727665725f6e616d6571065810000000526f734f66666c696e655265626f726e7107752e
+           -> [login] Account.onLogin(OK=0,'') idx=11 msgid=139 args=0000000000  (leave UILoginLoop -> Create-Character)
+[BASEAPP] (ignored 100 channel keepalive/ack packets -- not login requests)
+[BASEAPP] recv err: [WinError 10054] An existing connection was forcibly closed by the remote host
+[BASEAPP] recv err: [WinError 10054] An existing connection was forcibly closed by the remote host
+[BASEAPP] recv err: [WinError 10054] An existing connection was forcibly closed by the remote host
+[BASEAPP] recv err: [WinError 10054] An existing connection was forcibly closed by the remote host
+[BASEAPP] recv err: [WinError 10054] An existing connection was forcibly closed by the remote host
+[BASEAPP] recv err: [WinError 10054] An existing connection was forcibly closed by the remote host
+[BASEAPP] recv err: [WinError 10054] An existing connection was forcibly closed by the remote host
+[BASEAPP] recv err: [WinError 10054] An existing connection was forcibly closed by the remote host
+[BASEAPP] recv err: [WinError 10054] An existing connection was forcibly closed by the remote host
+[BASEAPP] recv err: [WinError 10054] An existing connection was forcibly closed by the remote host
+[BASEAPP] recv err: [WinError 10054] An existing connection was forcibly closed by the remote host
+[BASEAPP] recv err: [WinError 10054] An existing connection was forcibly closed by the remote host
+[BASEAPP] recv err: [WinError 10054] An existing connection was forcibly closed by the remote host
+[BASEAPP] recv err: [WinError 10054] An existing connection was forcibly closed by the remote host
+[BASEAPP] recv err: [WinError 10054] An existing connection was forcibly closed by the remote host
+[BASEAPP] recv err: [WinError 10054] An existing connection was forcibly closed by the remote host
+[BASEAPP] recv err: [WinError 10054] An existing connection was forcibly closed by the remote host
+[BASEAPP] recv err: [WinError 10054] An existing connection was forcibly closed by the remote host
+[BASEAPP] recv err: [WinError 10054] An existing connection was forcibly closed by the remote host
+^C

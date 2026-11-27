@@ -1,0 +1,42 @@
+################################################################
+# MODULE: D:/h45na/pc_tmp/publish/script\ui\UIMainLiveIcon.py   (sig 8bafc6d7)
+################################################################
+== <module> ==
+  refs: libclaudia, UIBase, ui.UIConst, UIZOrderEnum, UITypeEnum, Globals, patch.patch_utils, patch_utils, game3d, BigWorld, client_utils, requestLiveSign, UIMainLiveIcon, createGO
+  literals: UIMainLiveIcon
+  == <module>.requestLiveSign ==
+    refs: game3d, get_platform, PLATFORM_IOS, Globals, uiMgr, enter_ui, _g89na_trans, False, time, BigWorld, player, base, queryQuiz201701Sign
+    literals: UIDialog | 9d29758951e75874841520d9adcfd6ce | des | confirmCB | cancelVis
+    == <module>.requestLiveSign._cb1 ==
+      refs: time, BigWorld, player, base, queryQuiz201701Sign, client_utils, stopSound, Globals, uiMgr, enter_ui, _g89na_trans, False
+      literals: UIDialog | 3bdb9036f4879fec162d8be7b7e8a115 | des | confirmCB | cancelVis
+    == <module>.requestLiveSign._cb2 ==
+      refs: client_utils, resumeSound
+  == <module>.UIMainLiveIcon ==
+    refs: __name__, __module__, String, widget_ui_path, Integer, UIZOrderEnum, UI_ZORDER_BG_MAIN, ui_zorder, UITypeEnum, UI_TYPE_PANEL_MAIN_ADD, ui_type, None, BtnAudioType, Default, btn_func_list, Awake, _get_ui, on_enter, MessageHandler, onClickedGoToCCLive, onClickedActivity, onClickedGoToQuiz, showActivityRedBadge, updateDtsFestival
+    literals: ui/g89na/ui_main_icon_live/ui_main_icon_live.csb | live_icon/activity_live | path | onClickedGoToQuiz | func | user_data | audio_type | live_icon/activity_festival | onClickedActivity
+    == <module>.UIMainLiveIcon.Awake ==
+      refs: super, UIMainLiveIcon, Awake, Refresh
+    == <module>.UIMainLiveIcon._get_ui ==
+      refs: get_widget_by_path, setVisible, False
+      literals: live_icon/activity_live | live_icon/activity_festival/red_hint | live_icon/activity_festival
+    == <module>.UIMainLiveIcon.on_enter ==
+      refs: updateDtsFestival
+    == <module>.UIMainLiveIcon.onClickedGoToCCLive ==
+      refs: touch, phase, TouchPhase, Ended, game3d, get_platform, PLATFORM_IOS, open_web_view, open_url
+      literals: https://cc.163.com/act/m/2017/G89NA/
+    == <module>.UIMainLiveIcon.onClickedActivity ==
+      refs: touch, phase, TouchPhase, Ended, BigWorld, player, iDtsFestivalActivityActData, UIHolidayActivityController, ActivityTabType, Globals, uiMgr, enter_ui, UIMain, TYPE_LIMIT_ACTIVITY
+      literals: open | UIHolidayActivityController | parent | tabType
+    == <module>.UIMainLiveIcon.onClickedGoToQuiz ==
+      refs: touch, phase, TouchPhase, Ended, requestLiveSign
+    == <module>.UIMainLiveIcon.showActivityRedBadge ==
+      refs: get_widget_by_path, setVisible
+      literals: live_icon/activity_festival/red_hint
+    == <module>.UIMainLiveIcon.updateDtsFestival ==
+      refs: BigWorld, player, iDtsFestivalActivityActData, get_widget_by_path, setVisible, True, False
+      literals: open | live_icon/activity_festival
+  == <module>.createGO ==
+    refs: Application, CreateGameObject, AddComponent, UIMainLiveIcon
+    literals: UIMainLiveIcon
+

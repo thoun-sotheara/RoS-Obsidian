@@ -1,0 +1,7 @@
+[launcher] root=D:\Game\RosOfflineReborn\
+[launcher] game=D:\Game\RosOfflineReborn\ros
+[launcher] server=D:\Game\RosOfflineReborn\tools\servers
+[launcher] log=D:\Game\RosOfflineReborn\tools\servers\logs
+[launcher] starting ros.exe cwd=D:\Game\RosOfflineReborn\ros
+[launcher] ros.exe target_pid=12048
+[launcher] ros.exe process detected

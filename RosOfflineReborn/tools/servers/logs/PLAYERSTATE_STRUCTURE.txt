@@ -1,0 +1,213 @@
+################################################################
+# MODULE: D:/h45na/pc_tmp/publish/script\player\state_machine\PlayerState.py   (sig 70d77223)
+################################################################
+== <module> ==
+  refs: cython, libclaudia, GameObject, MessageArgs, Camera, Vector3, SendMessageOptions, helpers, f4_state, ClientConsts, PlayerStateEnum, ps, PWEventEnum, game3d, BigWorld, shared, switches, ServiceAPI, Globals, const, legacyProperties, time, State, PlayerState, PlayerNormal, PlayerWounded, SingBase, PlayerSinging, PlayerSingingDrive, PlayerDying, PlayerBulletTime, PlayerObserve, PlayerDrive, PlayerStretch, PlayerSnipe, PlayerStill, PlayerAutoFight, PlayerSwim, PlayerZipLine, PlayerWeaponDance, PlayerEquipVehicleWeapon
+  literals: PlayerState | PlayerNormal | PlayerWounded | SingBase | PlayerSinging | PlayerSingingDrive | PlayerDying | PlayerBulletTime | PlayerObserve | PlayerDrive | PlayerStretch | PlayerSnipe | PlayerStill | PlayerAutoFight | PlayerSwim | PlayerZipLine | PlayerWeaponDance | PlayerEquipVehicleWeapon
+  == <module>.PlayerState ==
+    refs: __name__, __module__, __init__, check, onTrigger, _initNextStates
+    == <module>.PlayerState.__init__ ==
+      refs: super, PlayerState, __init__, _global, _valid_stats, _next_state_map, _next_state_idx, _initData
+    == <module>.PlayerState.check ==
+      refs: _next_state_map, get, _next_state_idx
+    == <module>.PlayerState.onTrigger ==
+    == <module>.PlayerState._initNextStates ==
+      refs: _valid_stats, machine, getState, _next_state_map
+  == <module>.PlayerNormal ==
+    refs: __name__, __module__, _initData, onTrigger, onEnter
+    == <module>.PlayerNormal._initData ==
+      refs: ps, PLAYER_NORMAL, identifier, PLAYER_NORMAL_SING, PLAYER_DYING, PLAYER_DRIVE, PLAYER_SNIPE, PLAYER_STILL, PLAYER_AUTO_FIGHT, PLAYER_OBSERVE, PLAYER_WOUNDED, PLAYER_SWIM, PLAYER_ZIPLINE, PLAYER_WEAPON_DANCE, _valid_stats
+    == <module>.PlayerNormal.onTrigger ==
+      refs: PWEventEnum, TRIGGER_DIE, ps, PLAYER_DYING, _next_state_idx, _global, push_data, srcPos, killer, TRIGGER_SELECT_FIRST_WEAPON, weapon_bag, selectFirstWeapon, TRIGGER_CHANGE_WEAPON, player, canUseWeapon, changeWeapon, TRIGGER_MOVE, canMove, speed_mgr, moveByDir, TRIGGER_JOYSTICK_DELTA, onJoyStickDeltaChange, TRIGGER_LOCK_SPEED, onLockSpeed, TRIGGER_OP_JUMP, canJump, inSquating, tryChangePose, const, PlayerPose, STAND, tryVault, SendMessage, TRIGGER_OP_SQUAT, SQUAT, True, TRIGGER_OP_CRAWL, CRAWL, TRIGGER_OP_RUN, BigWorld, clientPose, MSG_REQUESTSKILL, clientCastSkill, TRIGGER_DRIVE_REQ, msgGetOnVehicle, TRIGGER_DRIVE_START, PLAYER_DRIVE, TRIGGER_ENTER_SNIPE, PLAYER_SNIPE, TRIGGER_STILL_START, PLAYER_STILL, TRIGGER_AUTO_FIGHT_START, PLAYER_AUTO_FIGHT, TRIGGER_OBSERVER, PLAYER_OBSERVE, TRIGGER_WOUNDED, PLAYER_WOUNDED, TRIGGER_SINGING_START, False, PLAYER_NORMAL_SING, TRIGGER_DTS_SCOPE, Globals, userInput, TRIGGER_DTS_MIX_FIRE, TRIGGER_SWITCH_OPERATE_MODE, TRIGGER_DTS_CHANGE_WEAPON, changeDtsWeapon, TRIGGER_DTS_RESTORE_SCOPE, TRIGGER_START_SWIM, PLAYER_SWIM, TRIGGER_STOP_SWIM, stopSwimming, TRIGGER_OP_ZIPLINE, canSliding, onReqStartZipSliding, TRIGGER_START_ZIPLINE, PLAYER_ZIPLINE, TRIGGER_STOP_ZIPLINE, TRIGGER_WEAPON_DANCE_START, uiMgr, UIBattlegroundsInGame, PLAYER_WEAPON_DANCE, weapon_mgr, onTrigger
+      literals: srcPos | killerID | onJumpStart | notifyFailure | enterSnipeMode | cmdDtsScope | sing_data | onSwitchDtsScope | onSwitchDtsMixFire | onSwitchOperateMode | onRestoreDtsScope | detectPhysics | interruptRunningLock
+    == <module>.PlayerNormal.onEnter ==
+      refs: _initData
+  == <module>.PlayerWounded ==
+    refs: __name__, __module__, _initData, onEnter, onLeave, onTrigger
+    == <module>.PlayerWounded._initData ==
+      refs: ps, PLAYER_WOUNDED, identifier, PLAYER_NORMAL, PLAYER_DYING, _valid_stats
+    == <module>.PlayerWounded.onEnter ==
+      refs: _initData
+    == <module>.PlayerWounded.onLeave ==
+    == <module>.PlayerWounded.onTrigger ==
+      refs: PWEventEnum, TRIGGER_HEALED, ps, PLAYER_NORMAL, _next_state_idx, TRIGGER_DIE, PLAYER_DYING, _global, push_data, srcPos, killer, TRIGGER_MOVE, player, canMove, speed_mgr, moveByDir
+      literals: srcPos | killerID
+  == <module>.SingBase ==
+    refs: __name__, __module__, onEnter, release, _enterSing, onSingFinish, onSingCancel, onLeave, getSingingData, getSingingStartTime
+    == <module>.SingBase.onEnter ==
+      refs: _initData, Globals, uiMgr, UIBattlegroundsInGame, GetComponent, showAimCross, False, _enterSing, _global, pop_data
+      literals: AimCross | sing_data
+    == <module>.SingBase.release ==
+      refs: Globals, uiMgr, leave_ui
+      literals: UIGeneralProgressBar
+    == <module>.SingBase._enterSing ==
+      refs: _singData, cancelCB, time, _startTime, ServiceAPI, isSubclass, BigWorld, player, base, onStartPropSing, itemID, num, getSingAnim, _SingBase__anim, hideWeapon, False, SendMessage, MessageArgs, secs, Globals, startSingPosCheck, pos, inrange, uiMgr, enter_ui, getTitle, UIGeneralProgressBar, autoTiming, onSingFinish, onSingCancel, refreshDtsPackage, refreshMedicineListComponent
+      literals: PropSingInfo | playAnimation | anim | animTime | HealSingInfo | onRescueStart | UIGeneralProgressBar | circle | mode | title
+    == <module>.SingBase.onSingFinish ==
+      refs: machine, onTrigger, PWEventEnum, TRIGGER_SINGING_STOP, None
+    == <module>.SingBase.onSingCancel ==
+      refs: machine, onTrigger, PWEventEnum, TRIGGER_SINGING_INT, None
+    == <module>.SingBase.onLeave ==
+      refs: ServiceAPI, isSubclass, _singData, _SingBase__anim, BigWorld, player, canShowWeapon, showWeapon, SendMessage, Globals, cancelSingPosCheck, uiMgr, leave_ui, UIBattlegroundsInGame, GetComponent, showAimCross, True, _sucEnd, finishCB, cancelCB, None
+      literals: PropSingInfo | stopAnimation | HealSingInfo | onRescueEnd | UIGeneralProgressBar | AimCross
+    == <module>.SingBase.getSingingData ==
+      refs: _singData
+    == <module>.SingBase.getSingingStartTime ==
+      refs: _startTime
+  == <module>.PlayerSinging ==
+    refs: __name__, __module__, _initData, onTrigger, getSingAnim
+    == <module>.PlayerSinging._initData ==
+      refs: ps, PLAYER_NORMAL_SING, identifier, PLAYER_NORMAL, PLAYER_WOUNDED, PLAYER_DYING, PLAYER_SWIM, _valid_stats, False, _sucEnd, None, _singData
+    == <module>.PlayerSinging.onTrigger ==
+      refs: PWEventEnum, TRIGGER_MOVE, _global, player, canMove, speed_mgr, moveByDir, MSG_REQUESTSKILL, BigWorld, clientCastSkill, ps, PLAYER_NORMAL, _next_state_idx, TRIGGER_DIE, PLAYER_DYING, push_data, srcPos, killer, TRIGGER_WOUNDED, PLAYER_WOUNDED, TRIGGER_OP_SQUAT, inSquating, tryChangePose, const, PlayerPose, SQUAT, True, TRIGGER_OP_CRAWL, cell, isHealingOther, CRAWL, TRIGGER_OP_RUN, clientPose, STAND, TRIGGER_SINGING_STOP, _sucEnd, TRIGGER_SINGING_INT, TRIGGER_SINGING_START, _enterSing, TRIGGER_START_SWIM, PLAYER_SWIM, MSG_FIRE_END, canUseWeapon, weapon_mgr, onTrigger
+      literals: srcPos | killerID | notifyFailure
+    == <module>.PlayerSinging.getSingAnim ==
+      refs: legacyProperties, getBattleGroundPropData, _singData, itemID, SING_ANIM
+  == <module>.PlayerSingingDrive ==
+    refs: __name__, __module__, _initData, onTrigger, getSingAnim, getNextDriveState
+    == <module>.PlayerSingingDrive._initData ==
+      refs: ps, PLAYER_DRIVE_SING, identifier, PLAYER_DRIVE, PLAYER_WOUNDED, PLAYER_DYING, PLAYER_NORMAL, PLYAER_STRETCH, PLAYER_EQUIP_VEHICLE_WEAPON, _valid_stats, False, _sucEnd, None, _singData
+    == <module>.PlayerSingingDrive.onTrigger ==
+      refs: PWEventEnum, TRIGGER_DIE, ps, PLAYER_DYING, _next_state_idx, _global, push_data, srcPos, killer, TRIGGER_WOUNDED, PLAYER_WOUNDED, TRIGGER_SINGING_STOP, True, _sucEnd, getNextDriveState, TRIGGER_SINGING_INT, TRIGGER_DRIVE_END, PLAYER_NORMAL, TRIGGER_SINGING_START, _enterSing, MSG_FIRE_END, player, canUseWeapon, weapon_mgr, onTrigger
+      literals: srcPos | killerID
+    == <module>.PlayerSingingDrive.getSingAnim ==
+      refs: None
+    == <module>.PlayerSingingDrive.getNextDriveState ==
+      refs: BigWorld, player, inVehicleStretch, ps, PLYAER_STRETCH, inEquipVehWeapon, PLAYER_EQUIP_VEHICLE_WEAPON, inLandVehicle, PLAYER_DRIVE, PLAYER_NORMAL
+  == <module>.PlayerDying ==
+    refs: __name__, __module__, _initData, onTrigger, onEnter, onLeave
+    == <module>.PlayerDying._initData ==
+      refs: ps, PLAYER_DYING, identifier, PLAYER_NORMAL, PLAYER_OBSERVE, _valid_stats
+    == <module>.PlayerDying.onTrigger ==
+      refs: PWEventEnum, TRIGGER_REBORN, ps, PLAYER_NORMAL, _next_state_idx, TRIGGER_OBSERVER, PLAYER_OBSERVE
+    == <module>.PlayerDying.onEnter ==
+      refs: _initData, _global, pop_data, gameObject, SendMessage, MessageArgs, weapon_mgr, onTrigger, PWEventEnum, TRIGGER_DIE, None
+      literals: srcPos | killerID | StartLookAtKiller | killerPos
+    == <module>.PlayerDying.onLeave ==
+      refs: _global, gameObject, SendMessage
+      literals: StopLookAtKiller
+  == <module>.PlayerBulletTime ==
+    refs: __name__, __module__, _initData, onTrigger, onEnter, onLeave
+    == <module>.PlayerBulletTime._initData ==
+      refs: ps, PLAYER_BULLET_TIME, identifier, PLAYER_NORMAL, _valid_stats, False, _casting
+    == <module>.PlayerBulletTime.onTrigger ==
+      refs: PWEventEnum, TRIGGER_MOVE, _casting, x, z, abs, GameObject, Find, SendMessage, MessageArgs, True, _global, player, canMove, speed_mgr, moveByDir, MSG_REQUESTSKILL, canUseSkill, requestSkill, TRIGGER_STARTSKILL, ps, PLAYER_NORMAL, _next_state_idx, TRIGGER_FINISHSKILL
+      literals: Player | msgRequestSkill | skillID | 3
+    == <module>.PlayerBulletTime.onEnter ==
+      refs: _initData, client_utils, set_one_way_bullet_time
+    == <module>.PlayerBulletTime.onLeave ==
+      refs: client_utils, set_time_compress_rate
+  == <module>.PlayerObserve ==
+    refs: __name__, __module__, _initData, onTrigger, onEnter, isTargetVehicle, updateTarget, onLeave
+    == <module>.PlayerObserve._initData ==
+      refs: ps, PLAYER_OBSERVE, identifier, PLAYER_NORMAL, _valid_stats, None, _target
+    == <module>.PlayerObserve.onTrigger ==
+      refs: PWEventEnum, TRIGGER_REBORN, ps, PLAYER_NORMAL, _next_state_idx, TRIGGER_LEAVE_OBSERVER, TRIGGER_SWITCH_OBSERVE_TARGET, _target, SendMessage, SendMessageOptions, DontRequireReceiver, updateTarget, TRIGGER_OBSERVE_POSE_CHANGE, Camera, main, GetComponent, updateObserverCamByPose
+      literals: onLeaveObserveMode | options | onEnterObserveMode | PlayerCameraController
+    == <module>.PlayerObserve.onEnter ==
+      refs: _initData, _global, speed_mgr, brake
+    == <module>.PlayerObserve.isTargetVehicle ==
+      refs: isinstance, GameObject, False, entity, ServiceAPI, isVehicle
+    == <module>.PlayerObserve.updateTarget ==
+      refs: _target, isTargetVehicle, Camera, main, SendMessage, True
+      literals: setToVehicleModeWatch | switchCtrlMode | setToObserverMode
+    == <module>.PlayerObserve.onLeave ==
+      refs: _target, SendMessage, SendMessageOptions, DontRequireReceiver, None, Camera, main
+      literals: onLeaveObserveMode | options | setToAvatarMode
+  == <module>.PlayerDrive ==
+    refs: __name__, __module__, _initData, onEnter, onLeave, onTrigger
+    == <module>.PlayerDrive._initData ==
+      refs: ps, PLAYER_DRIVE, identifier, PLAYER_DRIVE_SING, PLAYER_NORMAL, PLAYER_DYING, PLAYER_WOUNDED, PLYAER_STRETCH, PLAYER_EQUIP_VEHICLE_WEAPON, _valid_stats, False, _isDead, _isWounded
+    == <module>.PlayerDrive.onEnter ==
+      refs: _initData
+    == <module>.PlayerDrive.onLeave ==
+    == <module>.PlayerDrive.onTrigger ==
+      refs: PWEventEnum, TRIGGER_DRIVE_END, ps, PLAYER_NORMAL, _next_state_idx, TRIGGER_DIE, PLAYER_DYING, _global, push_data, srcPos, killer, TRIGGER_ENTER_EQUIP_VEHICLE_WEAPON, PLAYER_EQUIP_VEHICLE_WEAPON, TRIGGER_WOUNDED, PLAYER_WOUNDED, TRIGGER_SINGING_START, PLAYER_DRIVE_SING, TRIGGER_STRETCH_REQ_IN, BigWorld, player, reqStretchInVehicle, TRIGGER_STRETCH_START, PLYAER_STRETCH, TRIGGER_DTS_CHANGE_WEAPON, changeDtsWeapon, MSG_FIRE_END, canUseWeapon, weapon_mgr, onTrigger
+      literals: srcPos | killerID | sing_data
+  == <module>.PlayerStretch ==
+    refs: __name__, __module__, _initData, onEnter, onLeave, onTrigger
+    == <module>.PlayerStretch._initData ==
+      refs: ps, PLYAER_STRETCH, identifier, PLAYER_DRIVE_SING, PLAYER_NORMAL, PLAYER_DYING, PLAYER_WOUNDED, PLAYER_DRIVE, _valid_stats, False, _isDead, _isWounded
+    == <module>.PlayerStretch.onEnter ==
+      refs: _initData
+    == <module>.PlayerStretch.onLeave ==
+    == <module>.PlayerStretch.onTrigger ==
+      refs: PWEventEnum, TRIGGER_STRETCH_REQ_OUT, BigWorld, player, reqStretchOutVehicle, TRIGGER_STRETCH_END, ps, PLAYER_DRIVE, _next_state_idx, TRIGGER_DRIVE_END, PLAYER_NORMAL, TRIGGER_DIE, PLAYER_DYING, _global, push_data, srcPos, killer, TRIGGER_SELECT_FIRST_WEAPON, weapon_bag, selectFirstWeapon, TRIGGER_CHANGE_WEAPON, canUseWeapon, changeWeapon, TRIGGER_DTS_SCOPE, Globals, userInput, SendMessage, TRIGGER_DTS_MIX_FIRE, TRIGGER_SWITCH_OPERATE_MODE, TRIGGER_DTS_CHANGE_WEAPON, changeDtsWeapon, TRIGGER_DTS_RESTORE_SCOPE, TRIGGER_WOUNDED, PLAYER_WOUNDED, TRIGGER_SINGING_START, PLAYER_DRIVE_SING, weapon_mgr, onTrigger
+      literals: srcPos | killerID | onSwitchDtsScope | onSwitchDtsMixFire | onSwitchOperateMode | onRestoreDtsScope | sing_data
+  == <module>.PlayerSnipe ==
+    refs: __name__, __module__, _initData, onEnter, onLeave, onTrigger
+    == <module>.PlayerSnipe._initData ==
+      refs: ps, PLAYER_SNIPE, identifier, PLAYER_NORMAL, _valid_stats
+    == <module>.PlayerSnipe.onEnter ==
+      refs: _initData
+    == <module>.PlayerSnipe.onLeave ==
+    == <module>.PlayerSnipe.onTrigger ==
+      refs: PWEventEnum, TRIGGER_LEAVE_SNIPE, _global, player, SendMessage, ps, PLAYER_NORMAL, _next_state_idx, TRIGGER_FIRE
+      literals: leaveSnipeMode | doSnipe
+  == <module>.PlayerStill ==
+    refs: __name__, __module__, _initData, onEnter, onLeave, onTrigger
+    == <module>.PlayerStill._initData ==
+      refs: ps, PLAYER_STILL, identifier, PLAYER_NORMAL, PLAYER_OBSERVE, _valid_stats
+    == <module>.PlayerStill.onEnter ==
+      refs: _initData, _global, speed_mgr, brake
+    == <module>.PlayerStill.onLeave ==
+    == <module>.PlayerStill.onTrigger ==
+      refs: PWEventEnum, TRIGGER_STILL_END, ps, PLAYER_NORMAL, _next_state_idx, TRIGGER_OBSERVER, PLAYER_OBSERVE
+  == <module>.PlayerAutoFight ==
+    refs: __name__, __module__, _initData, onEnter, onLeave, onTrigger
+    == <module>.PlayerAutoFight._initData ==
+      refs: ps, PLAYER_AUTO_FIGHT, identifier, PLAYER_NORMAL, PLAYER_DYING, _valid_stats
+    == <module>.PlayerAutoFight.onEnter ==
+      refs: _initData
+    == <module>.PlayerAutoFight.onLeave ==
+    == <module>.PlayerAutoFight.onTrigger ==
+      refs: PWEventEnum, TRIGGER_DIE, ps, PLAYER_DYING, _next_state_idx, _global, push_data, srcPos, killer, TRIGGER_SELECT_FIRST_WEAPON, weapon_bag, selectFirstWeapon, TRIGGER_CHANGE_WEAPON, player, canUseWeapon, changeWeapon, MSG_REQUESTSKILL, TRIGGER_BULLET_TIME, TRIGGER_MOVE, TRIGGER_AUTO_FIGHT_END, PLAYER_NORMAL, weapon_mgr, onTrigger
+      literals: srcPos | killerID
+  == <module>.PlayerSwim ==
+    refs: __name__, __module__, _initData, onEnter, onLeave, onTrigger
+    == <module>.PlayerSwim._initData ==
+      refs: ps, PLAYER_SWIM, identifier, PLAYER_NORMAL, PLAYER_DYING, _valid_stats
+    == <module>.PlayerSwim.onEnter ==
+      refs: _initData
+    == <module>.PlayerSwim.onLeave ==
+      refs: isinstance, PlayerDying, _global, player, tryChangePose, const, PlayerPose, STAND, False
+      literals: detectPhysics
+    == <module>.PlayerSwim.onTrigger ==
+      refs: PWEventEnum, TRIGGER_DIE, ps, PLAYER_DYING, _next_state_idx, _global, push_data, srcPos, killer, TRIGGER_STOP_SWIM, PLAYER_NORMAL, TRIGGER_START_SWIM, player, tryChangePose, const, PlayerPose, SWIM, TRIGGER_CHANGE_WEAPON, weapon_bag, changeWeapon, TRIGGER_DTS_CHANGE_WEAPON, BigWorld, changeDtsWeapon, TRIGGER_MOVE, canMove, speed_mgr, moveByDir, TRIGGER_JOYSTICK_DELTA, onJoyStickDeltaChange, TRIGGER_WOUNDED, Vector3, TRIGGER_OBSERVER, PLAYER_OBSERVE, weapon_mgr, onTrigger
+      literals: srcPos | killerID
+  == <module>.PlayerZipLine ==
+    refs: __name__, __module__, _initData, onEnter, onLeave, onTrigger
+    == <module>.PlayerZipLine._initData ==
+      refs: ps, PLAYER_ZIPLINE, identifier, PLAYER_NORMAL, PLAYER_DYING, _valid_stats
+    == <module>.PlayerZipLine.onEnter ==
+      refs: _initData, Camera, main, SendMessage
+      literals: setSlidingMode
+    == <module>.PlayerZipLine.onLeave ==
+      refs: _global, player, SendMessage, Camera, main, isinstance, PlayerDying, tryChangePose, const, PlayerPose, STAND, False
+      literals: onStopZipSliding | leaveSlidingMode | detectPhysics
+    == <module>.PlayerZipLine.onTrigger ==
+      refs: PWEventEnum, TRIGGER_DIE, ps, PLAYER_DYING, _next_state_idx, _global, push_data, srcPos, killer, TRIGGER_STOP_ZIPLINE, PLAYER_NORMAL, TRIGGER_START_ZIPLINE, MSG_START_ZIPLINE, player, SendMessage, Camera, main, MSG_START_ZIPLINE_BEFORE, MSG_START_ZIPLINE_AFTER, TRIGGER_WOUNDED, Vector3, TRIGGER_OBSERVER, PLAYER_OBSERVE, MSG_FIRE_END, canUseWeapon, weapon_mgr, onTrigger
+      literals: srcPos | killerID | onStartZipSliding | setSlidingMode | onStartZipSlidingBefore | setSlidingStillMode | onStartZipSlidingAfter
+  == <module>.PlayerWeaponDance ==
+    refs: __name__, __module__, _initData, onEnter, onLeave, onTrigger
+    == <module>.PlayerWeaponDance._initData ==
+      refs: ps, PLAYER_WEAPON_DANCE, identifier, PLAYER_NORMAL, PLAYER_DYING, PLAYER_SWIM, PLAYER_OBSERVE, PLAYER_WOUNDED, _valid_stats
+    == <module>.PlayerWeaponDance.onEnter ==
+      refs: _initData, BigWorld, player, cell, doWeaponDance
+    == <module>.PlayerWeaponDance.onLeave ==
+      refs: BigWorld, player, cell, onWeaponDanceEnd
+    == <module>.PlayerWeaponDance.onTrigger ==
+      refs: PWEventEnum, TRIGGER_DIE, ps, PLAYER_DYING, _next_state_idx, _global, push_data, srcPos, killer, TRIGGER_WEAPON_DANCE_END, PLAYER_NORMAL, TRIGGER_WOUNDED, PLAYER_WOUNDED, TRIGGER_START_SWIM, PLAYER_SWIM, TRIGGER_STOP_SWIM, player, tryChangePose, const, PlayerPose, STAND, False, BigWorld, stopSwimming, TRIGGER_OBSERVER, PLAYER_OBSERVE
+      literals: srcPos | killerID | detectPhysics
+  == <module>.PlayerEquipVehicleWeapon ==
+    refs: __name__, __module__, _initData, onEnter, onLeave, onTrigger
+    == <module>.PlayerEquipVehicleWeapon._initData ==
+      refs: ps, PLAYER_EQUIP_VEHICLE_WEAPON, identifier, PLAYER_DRIVE_SING, PLAYER_NORMAL, PLAYER_DYING, PLAYER_WOUNDED, PLAYER_DRIVE, _valid_stats, False, _isDead, _isWounded
+    == <module>.PlayerEquipVehicleWeapon.onEnter ==
+      refs: _initData, BigWorld, player, cell, doWeaponDance
+    == <module>.PlayerEquipVehicleWeapon.onLeave ==
+      refs: BigWorld, player, cell, onWeaponDanceEnd
+    == <module>.PlayerEquipVehicleWeapon.onTrigger ==
+      refs: PWEventEnum, TRIGGER_DRIVE_END, ps, PLAYER_NORMAL, _next_state_idx, TRIGGER_LEAVE_EQUIP_VEHICLE_WEAPON, PLAYER_DRIVE, TRIGGER_DIE, PLAYER_DYING, _global, push_data, srcPos, killer, TRIGGER_SELECT_FIRST_WEAPON, weapon_bag, selectFirstWeapon, TRIGGER_CHANGE_WEAPON, player, canUseWeapon, changeWeapon, TRIGGER_WOUNDED, PLAYER_WOUNDED, TRIGGER_SINGING_START, PLAYER_DRIVE_SING, weapon_mgr, onTrigger
+      literals: srcPos | killerID | sing_data
+

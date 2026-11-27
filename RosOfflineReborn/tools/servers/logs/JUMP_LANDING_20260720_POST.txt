@@ -1,0 +1,24 @@
+PROBLEM-010 post-fix live evidence, captured 2026-07-20 from the final patched client.
+The first automated sidecar run after the corrected REDUCED mode loaded produced the following verifier output verbatim:
+
+TRIAL stand-1
+TRIAL forward-1
+TRIAL stand-2
+TRIAL forward-2
+newLines=87
+starts=0 ends=0 touchdowns=3 airborneTouchdowns=3 onJumpEnd=3 success=0
+touchdowns=[('1208', '99.3725', 'True'), ('1288', '119.1227', 'True'), ('1440', '142.1354', 'True')]
+onJumpEnd=[('1208', 'False', '(99.37252044677734,)'), ('1288', 'False', '(119.12273406982422,)'), ('1440', 'False', '(142.13539123535156,)')]
+animSequence=[('0:jump:hand', 'hand_jump_1', 'jumpStart'), ('0:jump_end:hand', 'hand_jump_low', 'landing'), ('0:fwd:hand', 'hand_stand_move_fwd', 'localVel'), ('0:idle:hand', 'hand_stand_idle', 'state'), ('0:jump_fwd:hand', 'hand_jump_fwd_1', 'jumpStart'), ('0:jump_end_fwd:hand', 'hand_jump_fwd_low', 'landing'), ('0:idle:hand', 'hand_stand_idle', 'state'), ('0:idle:hand', 'hand_stand_idle', 'state'), ('0:jump_fwd:hand', 'hand_jump_fwd_1', 'jumpStart'), ('0:jump_end_fwd:hand', 'hand_jump_fwd_low', 'landing'), ('0:fwd:hand', 'hand_stand_move_fwd', 'localVel'), ('0:idle:hand', 'hand_stand_idle', 'state')]
+mode=BCHAR [jump-fallback-anim REDUCED mode (WJ_ENABLE_JUMP_FALLBACK_ANIM.txt absent) -- takeoff loops through air, shipped jump_end enabled; first gated state=jump]
+
+Machine verdict:
+- Corrected REDUCED mode loaded in the final client.
+- Three accepted airborne excursions produced three airborne touchdowns.
+- Standing touchdown played registry-confirmed one-shot hand_jump_low.
+- Two moving touchdowns played registry-confirmed one-shot hand_jump_fwd_low.
+- Each landing then yielded to locomotion or idle instead of leaving the takeoff clip active on the ground.
+- Real-appearance onJumpEnd remains unavailable (ok=False), so the corrected fallback is the live presentation owner as expected.
+- One requested trial did not create a new excursion in this first run. A later rerun occurred after the client left the on-foot pump and produced no samples; it is excluded rather than treated as a behavior failure.
+
+Human-visible verdict remains pending Leo's direct gameplay confirmation.

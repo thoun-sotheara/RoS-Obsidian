@@ -1,0 +1,675 @@
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=2)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=2
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=2)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=2
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=2)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=2
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=2)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=2
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=2)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=2
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=2)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=2
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=2)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=2
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=2)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=2
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=2)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=2
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=2)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=2
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=2)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=2
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=2)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=2
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=2)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=2
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=2)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=2
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter.mergeModel(dummy)
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_02 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=2)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=2
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter.mergeModel(dummy)
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_02 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=2)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=2
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter.mergeModel(dummy)
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_02 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=2)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=2
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter.mergeModel(dummy)
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_02 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=2)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=2
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter.mergeModel(dummy)
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_02 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=2)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=2
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter.mergeModel(dummy)
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_02 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=2)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=2
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter.mergeModel(dummy)
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_02 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=2)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=2
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter.mergeModel(dummy)
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_02 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=2)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=2
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter.mergeModel(dummy)
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_02 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=2)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=2
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter.mergeModel(dummy)
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_02 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=2)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=2
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter.mergeModel(dummy)
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_02 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=2)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=2
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter.mergeModel(dummy)
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_02 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=2)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=2
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter.mergeModel(dummy)
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_02 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=2)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=2
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter.mergeModel(dummy)
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_02 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=2)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=2
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter.mergeModel(dummy)
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_02 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=2)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=2
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter.mergeModel(dummy)
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_02 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=2)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=2
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter.mergeModel(dummy)
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_02 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=2)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=2
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter.mergeModel(dummy)
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_02 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=2)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=2
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=2)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=2
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter.mergeModel(dummy)
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_02 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=2)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=2
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter.mergeModel(dummy)
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_02 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=2)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=2
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter.mergeModel(dummy)
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_02 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=2)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=2
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter.mergeModel(dummy)
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_02 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=2)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=2
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter.mergeModel(dummy)
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_02 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=2)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=2
+[cc_model] dispatched base + 4 merge parts (male=True gen=3)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=3
+[cc_model] dispatched base + 4 merge parts (male=True gen=4)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=4
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter.mergeModel(dummy)
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_02 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=2)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=2
+[cc_model] dispatched base + 4 merge parts (male=True gen=3)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=3
+[cc_model] dispatched base + 4 merge parts (male=True gen=4)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=4
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter.mergeModel(dummy)
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_02 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=2)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=2
+[cc_model] dispatched base + 4 merge parts (male=True gen=3)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=3
+[cc_model] dispatched base + 4 merge parts (male=True gen=4)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=4
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter.mergeModel(dummy)
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_02 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter.mergeModel(dummy)
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_02 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter.mergeModel(dummy)
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_02 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter.mergeModel(dummy)
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_02 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter.mergeModel(dummy)
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_02 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter.mergeModel(dummy)
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_02 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter.mergeModel(dummy)
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_02 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter.mergeModel(dummy)
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_02 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter.mergeModel(dummy)
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_02 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter.mergeModel(dummy)
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_02 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter.mergeModel(dummy)
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_02 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter.mergeModel(dummy)
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_02 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter.mergeModel(dummy)
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_02 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter.mergeModel(dummy)
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_02 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter.mergeModel(dummy)
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_02 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter.mergeModel(dummy)
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_02 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter.mergeModel(dummy)
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_02 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter.mergeModel(dummy)
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_02 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter.mergeModel(dummy)
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_02 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter.mergeModel(dummy)
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_02 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter.mergeModel(dummy)
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_02 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_sp_01 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter.mergeModel(dummy)
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_02 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter.mergeModel(dummy)
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_02 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter.mergeModel(dummy)
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_02 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter.mergeModel(dummy)
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_02 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter.mergeModel(dummy)
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_02 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter.mergeModel(dummy)
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_02 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter.mergeModel(dummy)
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_02 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter.mergeModel(dummy)
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_02 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter.mergeModel(dummy)
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_02 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter.mergeModel(dummy)
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_02 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter.mergeModel(dummy)
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_02 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter.mergeModel(dummy)
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_02 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter.mergeModel(dummy)
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_02 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter.mergeModel(dummy)
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_02 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter.mergeModel(dummy)
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_02 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter.mergeModel(dummy)
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_02 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter.mergeModel(dummy)
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_02 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter.mergeModel(dummy)
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_02 gen=1
+[cc_model] dispatched base + 4 merge parts (male=True gen=1)
+[cc_model] merged 4 show meshes into male_base.gim via UISelectCharacter.mergeModel(dummy)
+[cc_model] placed animated base male_base.gim pos=(1, -11, -26) scale=(1.06, 1.1, 1.06) cur=login_idle_02 gen=1

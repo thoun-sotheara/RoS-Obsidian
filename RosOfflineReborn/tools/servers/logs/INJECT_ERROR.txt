@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "<string>", line 13, in _chk
+  File "<string>", line 27, in <module>
+  File "<string>", line 13, in _get_tools_dir
+NameError: global name 'os' is not defined

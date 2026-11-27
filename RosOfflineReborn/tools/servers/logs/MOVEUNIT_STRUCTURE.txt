@@ -1,0 +1,199 @@
+################################################################
+# MODULE: D:/h45na/pc_tmp/publish/script\helpers\move_unit.py   (sig c2fa75c8)
+################################################################
+== <module> ==
+  refs: random, collision, math3d, math, const, Timer, libclaudia.Enumerations, PhysicsMask, libclaudia, Behaviour, MessageHandler, Application, GameObject, Vector3, Quaternion, Physics, RaycastHit, Time, Camera, WaitForSeconds, MessageArgs, Mathf, Globals, BigWorld, world, ClientConsts, shared, legacyProperties, properties, ServiceAPI, FallDirEnum, ParachuteDirEnum, game3d, shared.shared_const, SWIM_OFFSET, maps_utils, tables, UP, MoveUnit
+  literals: MoveUnit
+  == <module>.MoveUnit ==
+    refs: __name__, __module__, Awake, Start, onVelocityChanged, onYawChanged, updateWalkDirection, refreshMoveState, OnDestroy, MessageHandler, onJumpEnd, vaultStart, vaultEnd, True, msgEnterHangOnCar, setStretchOffset, msgSwitchHangOnCar, msgLeaveHangOnCar, moveToOffVehiclePos, checkOffVehiclePosValid, checkInPlane, False, onEnterVehicle, onRestoreEnterVehicle, onExitVehicle, onEnterScenario, onExitScenario, enterObserverMode, startSwimming, stopSwimming, readySwimming, leaveObserverMode, onDie, onReborn, property, canJump, onJumpStart, onJumpCallback, onTouchGround, isTouchWall, isVaulting, onTouchWallChanged, onFall, onChangePose, pullToGround, parachuteMoveDir, fallMoveDir, resetCapsuleParam, cmdRotateCamera, heightMustOpenParachute, heightCanOpenParachute, heightDiscardParachute, realHeight, onJumpFlightBegin, onJumpFlightEnd, checkBattleGroundHeight, checkDiscardParachute, _delayFall, msgJumpStickDown, msgJumpStickUp, breakJumping, isJumping, canChangeToStand, jumpingCor, None, setCharacterPos, setCharacterPosNoTeleport, actived, setActive, onPosChanged, onAvaterEntering, LateUpdate, updateCharacterDrivePR, onUpdateStretchRotation, onStretchInVehicle, onStretchOutVehicle, setBoundaryBox, onStartZipSliding, onStopZipSliding, onStartZipSlidingBefore, doStartZipSlidingBefore, onStartZipSlidingAfter, doStartZipSlidingAfter
+    == <module>.MoveUnit.Awake ==
+      refs: False, _active, _enableMove, None, character, True, isVis, isVehicleFighter, Vector3, _vel, _pose, _fallSprint, _canChangeToStand, Globals, g_LowPxVersion, isLowVersion, const, AvatarCharacterParams, characterParams, capsuleState, landscape, stretchOffsetAngle
+    == <module>.MoveUnit.Start ==
+      refs: gameObject, entity, identityType, const, PlayerIdentity, Normal, AvatarCharacterParams, characterParams, tables, DtsOccupation, math, sqrt, type, position, collision, Character, radius, height, stepHeight, character, int, PhysicsMask, FILTER_AVATAR, filter, GROUP_AVATAR, group, id, bindingEntityID, _offsetHeight, math3d, vector, bindingOffset, x, y, z, resetCapsuleParam, pose, maxOffsetHeight, setGravity, gravity, setPositionChangedCallback, onPosChanged, setMaxJumpHeight, maxJumpHeight, setJumpSpeed, jumpSpeed, setFallSpeed, maxFallSpeed, setOnJumpCallback, onJumpCallback, setOnTouchGroundCallback, onTouchGround, setOnTouchWallChangedCallback, onTouchWallChanged, setMaxSlope, radians, setStepDownOffsetHeight, Application, GetScene, scene_col, add_character, True, chInScene, GameObject, Find, GetComponent, _scene, _appear, _navi, False, _inJumping, _falling, _enableMove, _useParachute, _active, _scenario, _observer, _isTouchWall, _vault, refreshMoveState
+      literals: GRAVITY | gravity | RAIUS | radius | HEIGHT | height | STEP_HEIGHT | stepHeight | MAX_FALL_SPEED | maxFallSpeed | PARACHUTE_FALL_SPEED | parachuteFallSpeed | MAX_JUMP_HEIGHT | maxJumpHeight | 2 | jumpSpeed | FALLTHRESHOLD | characterParamsClass | 60 | Scene | SceneSystem | PlayerFPAppear | NaviComp
+    == <module>.MoveUnit.onVelocityChanged ==
+      refs: _vel, updateWalkDirection
+    == <module>.MoveUnit.onYawChanged ==
+      refs: updateWalkDirection
+    == <module>.MoveUnit.updateWalkDirection ==
+      refs: _enableMove, isLowVersion, Time, deltaTime, game3d, get_frame_rate, _vel, timeScale, min, _appear, _aiming, _snipe_scoping, lockMovingDir, _pose, const, PlayerPose, PARACHUTE, Camera, main, transform, forward, y, Quaternion, LookRotation, UP, _moving_dir, gameObject, rotation, character, setWalkDirection, to_neox_vector
+    == <module>.MoveUnit.refreshMoveState ==
+      refs: gameObject, entity, identityType, const, PlayerIdentity, Normal, _active, _falling, _inJumping, _enableMove
+    == <module>.MoveUnit.OnDestroy ==
+      refs: hasattr, character, None, Application, GetScene, scene_col, remove_character, False, chInScene, _scene, _appear
+      literals: character
+    == <module>.MoveUnit.onJumpEnd ==
+      refs: refreshMoveState
+    == <module>.MoveUnit.vaultStart ==
+      refs: _vault, True, character, filter, SendMessage, jump, refreshMoveState, setGravity, verticalVelocity, ClientConsts, VAULT_TEST_PATH_LENGTH, VAULT_END_TIMER, transform, forward, to_neox_vector, setWalkDirection, Timer, addTimer, VAULT_HEIGHT_CORRECTION_TIMER, vaultEnd, MessageArgs
+      literals: -10 | onJumpStart | 70 | onVaultStart | vaultType | vaultHeight
+      == <module>.MoveUnit.vaultStart._heightCorrection ==
+        refs: ClientConsts, VAULT_END_TIMER, VAULT_HEIGHT_CORRECTION_TIMER, character, verticalVelocity
+    == <module>.MoveUnit.vaultEnd ==
+      refs: _vault, False, int, PhysicsMask, FILTER_AVATAR, character, filter, setGravity, characterParams, gravity
+    == <module>.MoveUnit.msgEnterHangOnCar ==
+      refs: Application, GetScene, scene_col, remove_character, character, False, chInScene, isVis, setStretchOffset
+    == <module>.MoveUnit.setStretchOffset ==
+      refs: const, VEHICLE_DRIVER_SOCKET, properties, getVehicleData, VEHICLE_SEATS_INFO, None, STRETCH_OFFSET_ANGLES, SOCKET_NAMES, index, stretchOffsetAngle
+    == <module>.MoveUnit.msgSwitchHangOnCar ==
+      refs: setStretchOffset
+    == <module>.MoveUnit.msgLeaveHangOnCar ==
+      refs: Application, GetScene, scene_col, add_character, character, True, chInScene, stretchOffsetAngle, moveToOffVehiclePos
+    == <module>.MoveUnit.moveToOffVehiclePos ==
+      refs: BigWorld, entities, get, gameObject, transform, checkInPlane, Vector3, from_neox_vector, position, right, forward, up, getOffDist, random, uniform, checkOffVehiclePosValid, None, maxOffsetHeight, to_neox_vector, character, entity, setYaw, yaw, Camera, main, SendMessage
+      literals: water | -5 | 5 | resetPivotRotation
+    == <module>.MoveUnit.checkOffVehiclePosValid ==
+      refs: world, get_active_scene, landscape, get_detail_height, x, z, y, Vector3, transform, position, _offsetHeight, Physics, FirstHitWithScene, to_neox_vector, normalized, magnitude, None
+      literals: water
+    == <module>.MoveUnit.checkInPlane ==
+      refs: canDriveInWater, Vector3, transform, position, Physics, FirstHitWithScene, to_neox_vector, normalized, None
+      literals: 10 | 1000
+    == <module>.MoveUnit.onEnterVehicle ==
+      refs: isVis, Application, GetScene, scene_col, remove_character, character, False, chInScene, driveLocalYaw, scene, setViewerPositionInterval
+    == <module>.MoveUnit.onRestoreEnterVehicle ==
+      refs: Application, GetScene, scene_col, remove_character, character, False, chInScene, driveLocalYaw
+    == <module>.MoveUnit.onExitVehicle ==
+      refs: Application, GetScene, scene_col, add_character, character, True, chInScene, scene, setScenePos, position, setViewerPositionInterval
+      literals: 2
+    == <module>.MoveUnit.onEnterScenario ==
+      refs: True, _scenario, Application, GetScene, scene_col, remove_character, character, False, chInScene
+    == <module>.MoveUnit.onExitScenario ==
+      refs: False, _scenario, Application, GetScene, scene_col, add_character, character, True, chInScene
+    == <module>.MoveUnit.enterObserverMode ==
+      refs: True, _observer, Application, GetScene, scene_col, remove_character, character, False, chInScene, setOnFallCallback, None, _falling, _inJumping, SendMessage
+      literals: onJumpEnd
+    == <module>.MoveUnit.startSwimming ==
+      refs: character, setGravity, collision, IS_PHYSX, verticalVelocity, setFallSpeed, position, y, SWIM_OFFSET, math3d, vector, x, z
+    == <module>.MoveUnit.stopSwimming ==
+      refs: character, setGravity, characterParams, gravity, setFallSpeed, maxFallSpeed
+    == <module>.MoveUnit.readySwimming ==
+      refs: _falling, _inJumping, breakJumping, False, SendMessage
+      literals: onJumpEnd
+    == <module>.MoveUnit.leaveObserverMode ==
+      refs: False, _observer, Application, GetScene, scene_col, add_character, character, True, chInScene
+    == <module>.MoveUnit.onDie ==
+      refs: Globals, gameModeType, const, GameMode, PVP, character, gameObject, isDriving, Application, GetScene, scene_col, remove_character, False, chInScene
+    == <module>.MoveUnit.onReborn ==
+      refs: Globals, gameModeType, const, GameMode, PVP, character, gameObject, isDriving, Application, GetScene, scene_col, add_character, True, chInScene
+    == <module>.MoveUnit.canJump ==
+      refs: _active, character, onGround, gameObject, isDriving
+    == <module>.MoveUnit.onJumpStart ==
+      refs: character, jump, SendMessage, Vector3, characterParams, jumpSpeed, refreshMoveState
+      literals: onChangeVelocityForWeapon
+    == <module>.MoveUnit.onJumpCallback ==
+      refs: True, _inJumping
+    == <module>.MoveUnit.onTouchGround ==
+      refs: _inJumping, _falling, False, SendMessage, updateWalkDirection, _vel
+      literals: onJumpEnd | onChangeVelocityForWeapon
+    == <module>.MoveUnit.isTouchWall ==
+      refs: _isTouchWall
+    == <module>.MoveUnit.isVaulting ==
+      refs: _vault
+    == <module>.MoveUnit.onTouchWallChanged ==
+      refs: _isTouchWall, _appear, onTouchWallChanged
+    == <module>.MoveUnit.onFall ==
+      refs: _navi, moving, _inJumping, True, _falling, SendMessage, refreshMoveState
+      literals: onFall
+    == <module>.MoveUnit.onChangePose ==
+      refs: resetCapsuleParam, _pose, const, PlayerPose, PARACHUTE, character, setGravity, characterParams, gravity, setFallSpeed, maxFallSpeed, True, _canChangeToStand, False, _useParachute, StopCoroutine, maps_utils, getBattleGroundParamData, BigWorld, player, mapID, SKYDIVING_PARAM, PARACHUTE_DOWN_SPEED, ParachuteDirEnum, STOP, StartCoroutine, FALL, FALL_DOWN_SPEED, FallDirEnum, WOUNDED, pullToGround, STAND, SQUAT, CRAWL, setOnFallCallback, onFall, FALLTHRESHOLD, None, _falling, _inJumping, SendMessage, updateWalkDirection
+      literals: checkDiscardParachute | checkBattleGroundHeight | 2 | onJumpEnd
+    == <module>.MoveUnit.pullToGround ==
+      refs: RaycastHit, Vector3, character, position, x, y, z, Physics, RaycastWithScene, distance, _offsetHeight, setCharacterPosNoTeleport, math3d, vector, Camera, main, transform
+      literals: 5000
+    == <module>.MoveUnit.parachuteMoveDir ==
+      refs: _pose, const, PlayerPose, PARACHUTE, maps_utils, getBattleGroundParamData, BigWorld, player, mapID, xrange, len, SKYDIVING_PARAM, PARACHUTE_DOWN_SPEED, character, setFallSpeed
+    == <module>.MoveUnit.fallMoveDir ==
+      refs: _pose, const, PlayerPose, FALL, maps_utils, getBattleGroundParamData, BigWorld, player, mapID, False, _fallSprint, xrange, len, SKYDIVING_PARAM, FALL_DOWN_SPEED, character, setFallSpeed, FallDirEnum, FORWARD, True, cmdRotateCamera
+    == <module>.MoveUnit.resetCapsuleParam ==
+      refs: const, PlayerPose, PARACHUTE, maps_utils, getBattleGroundParamData, BigWorld, player, mapID, True, _useParachute, False, _canChangeToStand, character, setGravity, characterParams, gravity, setFallSpeed, SKYDIVING_PARAM, PARACHUTE_DOWN_SPEED, ParachuteDirEnum, STOP, StopCoroutine, isCoroutineRunning, StartCoroutine, capsuleState, CAPSULE_PARAMS, get, position, y, _offsetHeight, math3d, vector, localScale, setStepHeight, enableZCapsule, radius, height, bindingOffset
+      literals: checkBattleGroundHeight | checkDiscardParachute | scale | stepHeight | enableZCapsule
+    == <module>.MoveUnit.cmdRotateCamera ==
+      refs: _pose, const, PlayerPose, FALL, _fallSprint, Camera, main, GetComponent, getControlForward, maps_utils, getBattleGroundParamData, BigWorld, player, mapID, SKYDIVING_PARAM, FALL_DOWN_SPEED_ANGLE_THRESHOLD, max, FALL_DOWN_SPEED, FallDirEnum, FORWARD, y, math, sin, radians, STOP, character, setFallSpeed
+      literals: PlayerCameraController
+    == <module>.MoveUnit.heightMustOpenParachute ==
+      refs: gameObject, entity, jumpingFlight, const, JumpFlightParam, HEIGHT_MUST_OPEN_PARACHUTE, maps_utils, getBattleGroundParamData, BigWorld, player, mapID, SKYDIVING_PARAM
+    == <module>.MoveUnit.heightCanOpenParachute ==
+      refs: gameObject, entity, jumpingFlight, const, JumpFlightParam, HEIGHT_CAN_OPEN_PARACHUTE, maps_utils, getBattleGroundParamData, BigWorld, player, mapID, SKYDIVING_PARAM
+    == <module>.MoveUnit.heightDiscardParachute ==
+      refs: gameObject, entity, jumpingFlight, const, JumpFlightParam, HEIGHT_DISCARD_PARACHUTE, maps_utils, getBattleGroundParamData, BigWorld, player, mapID, SKYDIVING_PARAM
+    == <module>.MoveUnit.realHeight ==
+      refs: gameObject, entity, jumpingFlight, landscape, character, position, get_detail_height, x, z, Globals, physicsAdapter, queryRecastResultAndOrigionalPos, point, y
+      literals: waterPos | -999999
+    == <module>.MoveUnit.onJumpFlightBegin ==
+      refs: Globals, physicsAdapter, registerRaycastWithEcene, PhysicsMask, GROUP_WATER, FILTER_WATER, collision, EQUAL_FILTER
+      literals: waterPos | 1000 | _group | _filter | _filter_type
+    == <module>.MoveUnit.onJumpFlightEnd ==
+      refs: Globals, physicsAdapter, unregisterRayCastWithScene
+      literals: waterPos
+    == <module>.MoveUnit.checkBattleGroundHeight ==
+      refs: world, get_active_scene, landscape, realHeight, heightCanOpenParachute, WaitForSeconds, SendMessage, const, FallPhase, CAN_OPEN_PARACHUTE, heightMustOpenParachute, _useParachute
+      literals: changeFallPhase | startOpenParachute
+    == <module>.MoveUnit.checkDiscardParachute ==
+      refs: WaitForSeconds, RaycastHit, True, Physics, FirstHitWithScene, character, position, Vector3, to_neox_vector, RaycastWithScene, math3d, vector, heightDiscardParachute, _canChangeToStand, StartCoroutine, GetComponent, tryChangePose, const, PlayerPose, STAND, False, SendMessage, FallPhase, NORMAL
+      literals: 500 | water | _delayFall | PlayerAvatarController | detectPhysics | changeFallPhase
+    == <module>.MoveUnit._delayFall ==
+      refs: character, verticalVelocity, jump, onFall
+    == <module>.MoveUnit.msgJumpStickDown ==
+      refs: StopCoroutine, StartCoroutine
+      literals: jumpingCor
+    == <module>.MoveUnit.msgJumpStickUp ==
+      refs: StopCoroutine
+      literals: jumpingCor
+    == <module>.MoveUnit.breakJumping ==
+      refs: StopCoroutine
+      literals: jumpingCor
+    == <module>.MoveUnit.isJumping ==
+      refs: _falling, _inJumping
+    == <module>.MoveUnit.canChangeToStand ==
+      refs: _canChangeToStand
+    == <module>.MoveUnit.jumpingCor ==
+      refs: True, canJump, SendMessage, WaitForSeconds
+      literals: msgOpJump
+    == <module>.MoveUnit.setCharacterPos ==
+      refs: hasattr, character, None, math3d, vector, x, y, _offsetHeight, z, position, Application, GetScene, scene_col, remove_character, False, chInScene, scene, teleport
+      literals: character
+      == <module>.MoveUnit.setCharacterPos.callback ==
+        refs: Globals, player, None, GetComponent, hasattr, character, math3d, vector, x, y, _offsetHeight, z, position, gameObject, isDriving, _scenario, _observer, Application, GetScene, scene_col, add_character, True, chInScene, updateWalkDirection
+        literals: MoveUnit | character
+      == <module>.MoveUnit.setCharacterPos.<lambda> ==
+    == <module>.MoveUnit.setCharacterPosNoTeleport ==
+      refs: hasattr, character, None, math3d, vector, x, y, _offsetHeight, z, position
+      literals: character
+    == <module>.MoveUnit.actived ==
+      refs: _active
+    == <module>.MoveUnit.setActive ==
+      refs: _active, gameObject, entity, id, character, bindingEntityID, None, setWalkDirection, math3d, vector, refreshMoveState
+    == <module>.MoveUnit.onPosChanged ==
+      refs: _navi, moving, _scene, setViewerPosition, BigWorld, player, ServiceAPI, isSubclass, onPosChange
+      literals: PlayerAvatar
+    == <module>.MoveUnit.onAvaterEntering ==
+      refs: gameObject, entity, setYaw, math, radians, transform, parent, eulerAngles, y, setPitch, x
+    == <module>.MoveUnit.LateUpdate ==
+      refs: gameObject, isDriving, transform, parent, updateCharacterDrivePR
+    == <module>.MoveUnit.updateCharacterDrivePR ==
+      refs: transform, parent, position, Vector3, math3d, vector, x, y, _offsetHeight, z, character, isVis, driveLocalYaw, localEulerAngles, gameObject, entity, inVehicleStretch, setYaw, math, radians
+    == <module>.MoveUnit.onUpdateStretchRotation ==
+      refs: driveLocalYaw
+    == <module>.MoveUnit.onStretchInVehicle ==
+      refs: stretchOffsetAngle, driveLocalYaw
+    == <module>.MoveUnit.onStretchOutVehicle ==
+      refs: driveLocalYaw
+    == <module>.MoveUnit.setBoundaryBox ==
+      refs: character, boundaryBox
+    == <module>.MoveUnit.onStartZipSliding ==
+      refs: Application, GetScene, scene_col, remove_character, character, False, chInScene
+    == <module>.MoveUnit.onStopZipSliding ==
+      refs: character, setGravity, characterParams, gravity, gameObject, entity, position, math3d, vector, x, y, z, bindingOffset, Application, GetScene, scene_col, add_character, True, chInScene
+    == <module>.MoveUnit.onStartZipSlidingBefore ==
+      refs: StopCoroutine, StartCoroutine
+      literals: doStartZipSlidingBefore
+    == <module>.MoveUnit.doStartZipSlidingBefore ==
+      refs: character, setGravity, Application, GetScene, scene_col, remove_character, False, chInScene, position, gameObject, entity, slidingTargetPosition, xrange, WaitForSeconds, math3d, vector, x, y, z
+      literals: 10
+    == <module>.MoveUnit.onStartZipSlidingAfter ==
+      refs: StopCoroutine, StartCoroutine
+      literals: doStartZipSlidingAfter
+    == <module>.MoveUnit.doStartZipSlidingAfter ==
+      refs: Application, GetScene, scene_col, add_character, character, True, chInScene, setGravity, gameObject, entity, position, slidingTargetPosition, xrange, WaitForSeconds, math3d, vector, x, y, z, bindingOffset
+      literals: 10
+

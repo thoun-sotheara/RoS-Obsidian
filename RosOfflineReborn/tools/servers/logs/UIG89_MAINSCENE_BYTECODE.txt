@@ -1,0 +1,30 @@
+################################################################
+# MODULE: D:/h45na/pc_tmp/publish/script\ui\UIG89MainScene.py   (sig 2645a89e)
+################################################################
+== <module> ==
+  refs: libclaudia, Behaviour, WidgetRenderer, Widget, WidgetTouchesBinder, Application, String, Integer, TouchPhase, MessageHandler, WaitForSeconds, BtnAudioType, UIBase, UIPanel, UIChildBase, ui.UIConst, UIZOrderEnum, UITypeEnum, time, Globals, patch.patch_utils, patch_utils, game3d, BigWorld, shared, legacyProperties, switches, shared_const, errtxt, Athlete, PlayerAthlete, const, UIG89MainScene
+  literals: UIG89MainScene
+  == <module>.UIG89MainScene ==
+    refs: __name__, __module__, None, BtnAudioType, HallQuest, Default, btn_func_list, Awake, _get_ui, on_enter, property, player, is_matching, MessageHandler, onClickNewFirstRecharge, refreshState, onHoldayPayBtnClick
+    literals: anchor-upper-left/ui_quest | path | onEnterQuest | func | user_data | audio_type | anchor-upper-left/ui_spring_offer | onClickNewFirstRecharge | anchor-upper-left/ui_holiday | onHoldayPayBtnClick
+    == <module>.UIG89MainScene.Awake ==
+      refs: super, UIG89MainScene, Awake
+    == <module>.UIG89MainScene._get_ui ==
+      refs: getTimeLine, get_widget_by_path, btn_quest, btn_count_down, newFirstPayIcon, claimable, setVisible, False, refreshState, holidayPayIcon, ui.UIPayHolidayRebateAward, checkpayHolidayRebateAvailable, True
+      literals: anchor-upper-left/ui_quest | anchor-upper-left/ui_quest/countdown | anchor-upper-left/ui_spring_offer | anchor-upper-left/ui_spring_offer/claimable | anchor-upper-left/ui_holiday
+    == <module>.UIG89MainScene.on_enter ==
+      refs: timeLine, setTimeSpeed, play, True
+      literals: cycle
+    == <module>.UIG89MainScene.player ==
+      refs: BigWorld, player, isinstance, PlayerAthlete, None
+    == <module>.UIG89MainScene.is_matching ==
+      refs: player, isInTeam, matchingState, const, BattleMatchState, NONE, False
+    == <module>.UIG89MainScene.onClickNewFirstRecharge ==
+      refs: touch, phase, TouchPhase, Ended, is_matching, Globals, uiMgr, systemJumpTip, errtxt, I_HALLTEAM_OPERATION_NOT_PERMITTED_WHEN_MATCHING, enter_ui
+      literals: UINewRecharge
+    == <module>.UIG89MainScene.refreshState ==
+      refs: BigWorld, player, newFirstPayState, newFirstPayAccumulateState, shared_const, NewFirstPayAwardStatusEnum, CAN, claimable, setVisible, True, False, DONE, newFirstPayIcon
+    == <module>.UIG89MainScene.onHoldayPayBtnClick ==
+      refs: touch, phase, TouchPhase, Ended, is_matching, Globals, uiMgr, systemJumpTip, errtxt, I_HALLTEAM_OPERATION_NOT_PERMITTED_WHEN_MATCHING, ui.UIPayHolidayRebateAward, checkpayHolidayRebateAvailable, UIHolidayActivityController, ActivityTabType, enter_ui, UIMain, TYPE_HOLIDAY_ACTIVITY
+      literals: UIHolidayActivityController | parent | tabType
+

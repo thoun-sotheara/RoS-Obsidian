@@ -1,0 +1,18 @@
+PREMOVE D 4.00s to clear local wall/obstacle
+SIDECAR HOLD A
+SIDECAR HOLD D
+SIDECAR HOLD W
+SIDECAR HOLD S
+new_lines=996 move_lines=270
+A samples=66 axes=[(-1.0, 0.0)] speed=[47.0] target=[47.0] velocity=[47.0] camDelta=0.0000 bodyRawDelta=5.0364 targetDelta=0.0000 targetWraps=0
+A nativeFrames=67 movingFrames=65 dXZ=[0.0000,2.2115] mean=1.5673 total=101.873 wallFrames=0
+A sidecarStopLatency=0.04681754112243652 releaseFrames=24
+D samples=72 axes=[(1.0, 0.0)] speed=[47.0] target=[47.0] velocity=[47.0] camDelta=0.0000 bodyRawDelta=1.2467 targetDelta=0.0000 targetWraps=0
+D nativeFrames=68 movingFrames=67 dXZ=[0.0000,2.2036] mean=1.5667 total=104.971 wallFrames=0
+D sidecarStopLatency=0.1919701099395752 releaseFrames=24
+W samples=66 axes=[(0.0, 1.0)] speed=[62.98] target=[62.98] velocity=[62.98] camDelta=0.0000 bodyRawDelta=0.0000 targetDelta=0.0000 targetWraps=0
+W nativeFrames=67 movingFrames=62 dXZ=[0.0000,3.0405] mean=2.1046 total=130.484 wallFrames=0
+W sidecarStopLatency=0.1466379165649414 releaseFrames=24
+S samples=66 axes=[(0.0, -1.0)] speed=[47.0] target=[47.0] velocity=[47.0] camDelta=0.0000 bodyRawDelta=0.0000 targetDelta=0.0000 targetWraps=0
+S nativeFrames=68 movingFrames=64 dXZ=[0.0000,2.2377] mean=1.5650 total=100.162 wallFrames=0
+S sidecarStopLatency=0.08276009559631348 releaseFrames=24

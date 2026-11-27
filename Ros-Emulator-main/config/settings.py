@@ -70,6 +70,8 @@ LOGINAPP_PRIV_KEY = CRYPTO_DIR / "our_loginapp.priv.pem"
 LOGINAPP_PUB_KEY = CRYPTO_DIR / "our_loginapp.pub.pem"
 BFCTX_PATH = CRYPTO_DIR / "bfctx.bin"
 SESSION_BFKEY_PATH = CRYPTO_DIR / "session_bfkey.bin"
+BASEAPP_SESSION_KEY = 0x12345678
+BASEAPP_KEY_MODE = os.environ.get("ROS_BASEAPP_KEY_MODE", "bfctx").strip().lower() or "bfctx"
 
 # Schema
 AVATAR_SCHEMA_PATH = SCHEMAS_DIR / "old_avatar_base_schema.json"

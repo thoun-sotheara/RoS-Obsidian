@@ -23,8 +23,20 @@ def _get_tools_dir():
     return target
 
 _TOOLS_DIR = _get_tools_dir()
+if _TOOLS_DIR not in sys.path:
+    sys.path.insert(0, _TOOLS_DIR)
 _LOG = os.path.join(_TOOLS_DIR, 'servers', 'logs', 'LOGIN_FIX_OLD.txt')
-_SESSION_FILE = r"D:\Server\ROS\data\current_session.json"
+_SERVER_DIR = os.environ.get('ROS_SERVER_DIR')
+_SESSION_FILE = os.path.join(_SERVER_DIR, 'data', 'current_session.json') if _SERVER_DIR else None
+
+def _load_login_bridge():
+    bridge = getattr(sys, '_ros_login_bridge', None)
+    if bridge is None:
+        path = os.path.join(_TOOLS_DIR, 'login_bridge.py')
+        bridge = {'__file__': path}
+        execfile(path, bridge)
+        sys._ros_login_bridge = bridge
+    return bridge
 
 def _wlog(m):
     try:
@@ -46,7 +58,7 @@ def _get_user_info():
     
     # 1. Try current_session.json
     try:
-        if os.path.exists(_SESSION_FILE):
+        if _SESSION_FILE and os.path.exists(_SESSION_FILE):
             with open(_SESSION_FILE, 'r') as sf:
                 sdata = json.loads(sf.read().strip() or '{}')
                 if sdata.get('nickname'):
@@ -265,7 +277,7 @@ def _do_play_action(source='unknown'):
     _wlog('***************************************************************')
 
     target_mode = os.environ.get('ROS_CLIENT_FALLBACK', '').strip().lower()
-    if not target_mode and os.path.exists(_SESSION_FILE):
+    if not target_mode and _SESSION_FILE and os.path.exists(_SESSION_FILE):
         try:
             with open(_SESSION_FILE, 'r') as sf:
                 sdata = json.loads(sf.read().strip() or '{}')
@@ -291,34 +303,120 @@ def _do_play_action(source='unknown'):
 
     _wlog('[play-trigger] Target Mode = %s' % target_mode)
 
-    try:
-        import helpers.ConnectMonitor as CM
-        cm = CM.ConnectMonitor.getInstance()
-        if cm:
-            cm.connectLoginHost()
-            _wlog('[play-trigger] ConnectMonitor.connectLoginHost() called')
-    except Exception:
-        pass
+    state = {
+        'target_mode': target_mode,
+        'attempts': 0,
+        'started_at': time.time(),
+        'next_connect_at': 0.0,
+        'connect_monitor': None,
+    }
+    sys._ros_play_state = state
 
-    _dismiss_all_login_uis()
+    def _clear_connect_guard():
+        cm = state.get('connect_monitor')
+        if cm is not None:
+            try:
+                _load_login_bridge()['clear_local_connect'](cm)
+            except Exception:
+                _wlog('[play-trigger] Could not clear LoginApp connect guard:\n%s'
+                      % traceback.format_exc())
 
-    dest_file = os.path.join(_TOOLS_DIR, 'cc_mainlobby.py') if target_mode == 'uimain' else os.path.join(_TOOLS_DIR, 'cc_show.py')
-    _wlog('[play-trigger] Target script: %s' % dest_file)
+    def _fail(reason):
+        _wlog('[play-trigger] Login transition failed: %s' % reason)
+        _clear_connect_guard()
+        sys._ros_play_triggered = False
+        try:
+            del sys._ros_play_state
+        except Exception:
+            pass
 
-    def _execute_dest():
+    def _server_player():
+        try:
+            import BigWorld
+            player = BigWorld.player()
+        except Exception:
+            return None
+        try:
+            from Athlete import PlayerAthlete
+        except Exception:
+            PlayerAthlete = None
+        try:
+            bridge = _load_login_bridge()
+            return player if bridge['is_server_player'](player, PlayerAthlete) else None
+        except Exception:
+            _wlog('[play-trigger] Could not verify BaseApp player:\n%s'
+                  % traceback.format_exc())
+            return None
+
+    def _enter_lobby(player):
+        dest_name = 'cc_athlete_hall.py' if target_mode == 'uimain' else 'cc_show.py'
+        dest_file = os.path.join(_TOOLS_DIR, dest_name)
+        _wlog('[play-trigger] BaseApp player ready: %s; target script: %s'
+              % (type(player).__name__, dest_file))
         try:
             _dismiss_all_login_uis()
-            _wlog('[play-trigger] Executing %s...' % dest_file)
             execfile(dest_file, {})
             _wlog('[play-trigger] %s successfully executed!' % dest_file)
         except Exception as e:
-            _wlog('[play-trigger] Script execution failed: %r\n%s' % (e, traceback.format_exc()))
+            _wlog('[play-trigger] Script execution failed: %r\n%s'
+                  % (e, traceback.format_exc()))
+            _fail('lobby script failed')
+
+    def _progress():
+        if getattr(sys, '_ros_play_state', None) is not state:
+            return
+
+        player = _server_player()
+        if player is not None:
+            _clear_connect_guard()
+            _enter_lobby(player)
+            return
+
+        now = time.time()
+        if now >= state['next_connect_at']:
+            try:
+                import helpers.ConnectMonitor as CM
+                cm = CM.ConnectMonitor.getInstance()
+                state['connect_monitor'] = cm
+                started, _ = _load_login_bridge()['connect_local_server'](
+                    cm,
+                    _USERNAME,
+                    host='127.0.0.1',
+                    port=20013,
+                    server_name=os.environ.get('ROS_SERVER_NAME', 'local'),
+                    group_id='10001',
+                )
+                if started:
+                    state['attempts'] += 1
+                    _wlog('[play-trigger] Local LoginApp dial initiated (attempt %d, %s:20013)'
+                          % (state['attempts'], '127.0.0.1'))
+                else:
+                    _wlog('[play-trigger] LoginApp dial suppressed; connection attempt is still pending')
+            except Exception:
+                state['attempts'] += 1
+                _wlog('[play-trigger] LoginApp dial attempt %d failed:\n%s'
+                      % (state['attempts'], traceback.format_exc()))
+            state['next_connect_at'] = now + 2.5
+
+        if now - state['started_at'] >= 40.0:
+            _fail('no server PlayerAvatar/PlayerAthlete after 40s waiting for LoginApp')
+            return
+
+        try:
+            import BigWorld
+            BigWorld.callback(0.5, _progress)
+        except Exception:
+            _wlog('[play-trigger] Could not schedule login/player monitor:\n%s'
+                  % traceback.format_exc())
+            _fail('BigWorld callback unavailable')
 
     try:
         import BigWorld
-        BigWorld.callback(0.2, _execute_dest)
+        BigWorld.callback(0.0, _progress)
     except Exception:
-        _execute_dest()
+        _wlog('[play-trigger] Could not start LoginApp transition:\n%s'
+              % traceback.format_exc())
+        _fail('BigWorld callback unavailable')
 
 # ============================================================================
 # 6. DIRECT HOOKING & USERNAME DISPLAY ON UILOGIN

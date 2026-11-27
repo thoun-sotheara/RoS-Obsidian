@@ -233,6 +233,7 @@ def main():
     game_env["ROS_USERNAME"] = username
     game_env["ROS_SERVER_NAME"] = SERVER_NAME
     game_env["ROS_PUBLIC_HOST"] = PUBLIC_HOST
+    game_env["ROS_SERVER_DIR"] = str(SERVER_DIR)
     game_env["ROS_CLIENT_DIR"] = str(GAME_DIR)
     game_env["ROS_CLIENT_FALLBACK"] = fallback_mode
     game_env["ROS_CLIENT_FALLBACK_DELAY"] = "15"

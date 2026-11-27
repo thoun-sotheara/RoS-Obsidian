@@ -77,6 +77,27 @@ This batch script will automatically:
 4. Launch the Frida Client Hook & Injector agent.
 5. Launch `ros.exe` and automatically synchronize character progress upon exiting.
 
+When the login screen appears, wait for the injector's `CLIENT READY` message and click **PLAY** once. The
+client hook configures the selected account for the local LoginApp (`127.0.0.1:20013`, group `10001`), suppresses
+duplicate dials while a connection attempt is pending, and opens the genuine Athlete hall/UIMain flow only after
+the server-created `PlayerAvatar` appears. It no longer dismisses the login screen and opens a local lobby before
+a server login.
+
+For the original 32-bit `ros.exe`, BaseApp replies use the fixed `bfctx.bin` schedule to match the injector's
+receive-filter patch. Incoming channel packets are tried against the negotiated LoginApp key, the BaseApp
+session key, and `bfctx.bin`, since the receive-filter hook does not prove which key the client uses for sends.
+The outbound mode defaults to `ROS_BASEAPP_KEY_MODE=bfctx`; set it to `session` only for a client that expects
+session-key encryption in both directions.
+
+The RoS channel parser treats `0x0008` as reliable without a sequence field and `0x0058` as reliable with
+the 32-bit sequence field (`0x0040`) following the flags. BaseApp's reliable channel messages include their
+own sequence number; ACK/channel packets use the observed `0x0010` marker.
+
+For verification, check `logs/loginapp.log` for the login request and `logs/baseapp.log` for the client
+progression and Avatar creation. Client-side transition details are appended to
+`RosOfflineReborn\tools\servers\logs\LOGIN_FIX_OLD.txt`; the rendered lobby trace is in
+`RosOfflineReborn\tools\logs\CC_ATHLETE_HALL.txt` and `CC_MAINLOBBY.txt`.
+
 ---
 
 ### Option B: Manual / Standalone Commands

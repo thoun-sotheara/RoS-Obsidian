@@ -46,6 +46,10 @@ def _get_tools_dir():
     return cwd
 
 _TOOLS_DIR = _get_tools_dir()
+if _TOOLS_DIR not in sys.path:
+    sys.path.insert(0, _TOOLS_DIR)
+from offline_store import store_rules
+
 _LOG = os.path.join(_TOOLS_DIR, 'servers', 'logs', 'CC_STUB.txt')
 _RAW_DTS_PROP_FILES = (
     'a2f095a2_1416.bin',  # data_dts_hall_prop costume/body/decorations
@@ -283,8 +287,8 @@ def _user_info():
     except Exception:
         pass
     if not info:
-        acc_file = r"D:\Server\ROS\data\accounts.json"
-        if os.path.exists(acc_file):
+        acc_file = _server_account_file()
+        if acc_file and os.path.exists(acc_file):
             try:
                 with open(acc_file, 'r') as af:
                     acc_data = json.loads(af.read().strip() or '{}')
@@ -294,6 +298,13 @@ def _user_info():
             except Exception:
                 pass
     return info or {}
+
+
+def _server_account_file():
+    server_dir = os.environ.get('ROS_SERVER_DIR')
+    if not server_dir:
+        return None
+    return os.path.join(server_dir, 'data', 'accounts.json')
 
 
 def _none_match_state():
@@ -926,31 +937,31 @@ def _persist_account_inventory(player):
                 except Exception:
                     pass
 
-        username = getattr(player, 'playerName', None) or info.get('playerAccount', 'embege')
+        username = info.get('playerAccount') or getattr(player, 'playerName', None) or 'embege'
         
-        owned_appearances = []
-        for seq in (getattr(player, 'dtsWearableAppearanceList', []),
-                    getattr(player, 'dtsBodyAppearanceList', []),
-                    getattr(player, 'dtsWeaponAppearanceList', []),
-                    getattr(player, 'dtsVehicleAppearanceList', []),
-                    getattr(player, 'dtsBattlegroundPropAppearanceList', []),
-                    getattr(player, 'dtsTagAppearanceList', [])):
-            if seq:
-                owned_appearances.extend(list(seq))
-        if hasattr(player, 'dtsAppearancePackage') and getattr(player.dtsAppearancePackage, '_owned_ids', None):
-            owned_appearances.extend(list(player.dtsAppearancePackage._owned_ids))
-        
-        info['dtsWearableAppearanceList'] = list(getattr(player, 'dtsWearableAppearanceList', []))
-        info['dtsWeaponAppearanceList'] = list(getattr(player, 'dtsWeaponAppearanceList', []))
-        info['dtsVehicleAppearanceList'] = list(getattr(player, 'dtsVehicleAppearanceList', []))
-        info['dtsBodyAppearanceList'] = list(getattr(player, 'dtsBodyAppearanceList', []))
-        info['dtsBattlegroundPropAppearanceList'] = list(getattr(player, 'dtsBattlegroundPropAppearanceList', []))
-        
-        info['dtsShowWearableAppearanceList'] = list(getattr(player, 'dtsShowWearableAppearanceList', []))
-        info['dtsShowWeaponAppearanceList'] = list(getattr(player, 'dtsShowWeaponAppearanceList', []))
-        info['dtsShowVehicleAppearanceList'] = list(getattr(player, 'dtsShowVehicleAppearanceList', []))
-        info['dtsShowBodyAppearanceList'] = list(getattr(player, 'dtsShowBodyAppearanceList', []))
-        info['dtsShowBattlegroundPropAppearanceList'] = list(getattr(player, 'dtsShowBattlegroundPropAppearanceList', []))
+        owned_appearances = store_rules.normalize_ids(
+            getattr(player, '_ros_cosmetics_owned', []))
+        if not hasattr(player, '_ros_cosmetics_owned'):
+            for seq in (getattr(player, 'dtsWearableAppearanceList', []),
+                        getattr(player, 'dtsBodyAppearanceList', []),
+                        getattr(player, 'dtsDyeingAppearanceList', []),
+                        getattr(player, 'dtsWeaponAppearanceList', []),
+                        getattr(player, 'dtsVehicleAppearanceList', []),
+                        getattr(player, 'dtsBattlegroundPropAppearanceList', []),
+                        getattr(player, 'dtsTagAppearanceList', [])):
+                owned_appearances.extend(store_rules.normalize_ids(seq))
+
+        owned_appearances = store_rules.normalize_ids(owned_appearances)
+        for attr in ('dtsWearableAppearanceList', 'dtsDyeingAppearanceList',
+                     'dtsWeaponAppearanceList',
+                     'dtsVehicleAppearanceList', 'dtsBodyAppearanceList',
+                     'dtsBattlegroundPropAppearanceList', 'dtsTagAppearanceList',
+                     'dtsShowWearableAppearanceList', 'dtsShowWeaponAppearanceList',
+                     'dtsShowVehicleAppearanceList', 'dtsShowBodyAppearanceList',
+                     'dtsShowBattlegroundPropAppearanceList', 'dtsShowDyeingAppearanceList',
+                     'dtsShowTagAppearanceList'):
+            info[attr] = store_rules.filter_owned(
+                getattr(player, attr, []), owned_appearances)
 
         info['dtsAppearanceGender'] = getattr(player, 'dtsAppearanceGender', 1)
         info['gender'] = getattr(player, 'gender', 1)
@@ -962,7 +973,7 @@ def _persist_account_inventory(player):
         info['_cc_show_weapon_by_gun'] = dict(getattr(player, '_cc_show_weapon_by_gun', {}) or {})
         info['_cc_show_vehicle_by_land'] = dict(getattr(player, '_cc_show_vehicle_by_land', {}) or {})
 
-        info['owned_appearances'] = list(set([int(x) for x in owned_appearances if str(x).isdigit()]))
+        info['owned_appearances'] = sorted(set(owned_appearances))
         
         if hasattr(player, 'repertoryPackage') and hasattr(player.repertoryPackage, '_counts'):
             info['repertory_counts'] = {str(k): v for k, v in player.repertoryPackage._counts.items() if v > 0}
@@ -982,8 +993,8 @@ def _persist_account_inventory(player):
             except Exception:
                 pass
 
-        acc_file = r"D:\Server\ROS\data\accounts.json"
-        if os.path.exists(acc_file):
+        acc_file = _server_account_file()
+        if acc_file and os.path.exists(acc_file):
             try:
                 with open(acc_file, 'r') as af:
                     acc_data = json.loads(af.read().strip() or '{}')
@@ -992,8 +1003,11 @@ def _persist_account_inventory(player):
                     acc_data['accounts'][u_key]['user_info'] = info
                     with open(acc_file, 'w') as af:
                         json.dump(acc_data, af, indent=2)
-            except Exception:
-                pass
+                    _w("[SAVE] Synced inventory directly to server account %s" % u_key)
+            except Exception as e:
+                _w("[SAVE] Server account sync failed for %s: %r" % (username, e))
+        else:
+            _w("[SAVE] Server account file unavailable; user_info.txt remains the sync source")
         _w("[SAVE] Successfully saved account inventory and currency for %s" % username)
     except Exception as e:
         _w("[SAVE ERR] %r" % e)
@@ -1144,13 +1158,32 @@ def _notify_looks_ui_updated(player, typ=None):
         _w("[LOOKS NOTIFY ERR] %r" % (e,))
 
 
+def _store_reject(action, reason):
+    message = "%s rejected: %s" % (action, reason)
+    _w("[STORE] %s" % message)
+    try:
+        import Globals
+        mgr = getattr(Globals, 'uiMgr', None)
+        show_tip = getattr(mgr, 'showGlobalTip', None) if mgr is not None else None
+        if callable(show_tip):
+            show_tip(message)
+    except Exception as e:
+        _w("[STORE] Could not display rejection: %r" % (e,))
+    return False
+
+
 def _base_equip_appearance(player, appearance_id):
     if appearance_id is None:
-        return False
+        return _store_reject("Equip", "appearance id is missing")
     try:
         aid = int(appearance_id)
     except Exception:
-        aid = appearance_id
+        return _store_reject("Equip", "appearance id is invalid")
+    try:
+        store_rules.require_owned(
+            aid, getattr(player, '_ros_cosmetics_owned', []))
+    except store_rules.StoreRuleError as e:
+        return _store_reject("Equip", str(e))
     _w("[EQUIP APPEARANCE] aid=%r" % (aid,))
 
     if hasattr(player, 'dtsAppearancePackage') and player.dtsAppearancePackage is not None:
@@ -1668,38 +1701,130 @@ def _base_set_dts_appearance_gender(player, gender=2):
     return True
 
 
+def _store_currency_location(player, currency_type):
+    try:
+        import const
+        currency_enum = getattr(const, 'MallCurrencyType', None)
+    except Exception:
+        currency_enum = None
+
+    for enum_name, attr_name in (('GP', 'gp'), ('YUANBAO', 'yuanbao'),
+                                 ('PAY_YUANBAO', 'payYuanbao')):
+        enum_value = getattr(currency_enum, enum_name, None) if currency_enum else None
+        if enum_value is not None and currency_type == enum_value:
+            balance = getattr(player, attr_name, None)
+            if balance is None:
+                raise store_rules.StoreRuleError("Currency balance is unavailable")
+            return 'attribute', attr_name, balance
+
+    for entry in getattr(player, 'currencyList', []) or []:
+        if getattr(entry, 'id', None) == currency_type:
+            balance = getattr(entry, 'num', None)
+            if balance is not None:
+                return 'entry', entry, balance
+    raise store_rules.StoreRuleError("Unsupported store currency")
+
+
+def _store_add_owned_appearance(player, appearance_id):
+    typ = _looks_prop_type(appearance_id)
+    attr_by_type = {
+        'WearableAppearanceType': 'dtsWearableAppearanceList',
+        'WearableApperanceType': 'dtsWearableAppearanceList',
+        'BobyAppearanceType': 'dtsBodyAppearanceList',
+        'BodyAppearanceType': 'dtsBodyAppearanceList',
+        'DyeingAppearanceType': 'dtsDyeingAppearanceList',
+        'WeaponAppearanceType': 'dtsWeaponAppearanceList',
+        'BattleGroundPropAppearanceType': 'dtsBattlegroundPropAppearanceList',
+        'DecorationAppearanceType': 'dtsBattlegroundPropAppearanceList',
+        'VehicleAppearanceType': 'dtsVehicleAppearanceList',
+        'HeadAppearanceType': 'dtsBattlegroundPropAppearanceList',
+        'HeadFrameAppearanceType': 'dtsBattlegroundPropAppearanceList',
+        'BubbleAppearanceType': 'dtsBattlegroundPropAppearanceList',
+    }
+    attr = attr_by_type.get(typ)
+    if attr is None:
+        return
+
+    appearance_id = int(appearance_id)
+    owned = set(store_rules.normalize_ids(
+        getattr(player, '_ros_cosmetics_owned', [])))
+    owned.add(appearance_id)
+    player._ros_cosmetics_owned = owned
+    values = getattr(player, attr, None)
+    if not isinstance(values, list):
+        values = []
+        setattr(player, attr, values)
+    if appearance_id not in values:
+        values.append(appearance_id)
+    if typ in ('HeadAppearanceType', 'HeadFrameAppearanceType',
+               'BubbleAppearanceType'):
+        tag_values = getattr(player, 'dtsTagAppearanceList', None)
+        if not isinstance(tag_values, list):
+            tag_values = []
+            player.dtsTagAppearanceList = tag_values
+        if appearance_id not in tag_values:
+            tag_values.append(appearance_id)
+
+
 def _base_buy_mall_goods(player, goods_id, count=1, *args, **kwargs):
     _w("[SHOP BUY] _base_buy_mall_goods called: goods_id=%r count=%r args=%r" % (goods_id, count, args))
-    if not goods_id:
-        return None
     if getattr(player, '_ros_buying_lock', False):
-        _w("[SHOP BUY] Ignored recursive buy call for %r" % (goods_id,))
-        return True
+        return _store_reject("Purchase", "a purchase is already being processed")
     setattr(player, '_ros_buying_lock', True)
     try:
         try:
             goods_id = int(goods_id)
-        except Exception:
-            pass
+        except (TypeError, ValueError, OverflowError):
+            return _store_reject("Purchase", "goods id is invalid")
+
+        mall_module = None
+        available_goods = None
+        price = None
+        currency_type = None
+        for mod in ('mall_utils', 'common.mall_utils'):
+            try:
+                candidate = __import__(mod, fromlist=['*'])
+                available_fn = getattr(candidate, 'getAvailableMallGoodsDictByTime', None)
+                price_fn = getattr(candidate, 'getMallGoodItemPrice', None)
+                currency_fn = getattr(candidate, 'getMallGoodItemCurrencyID', None)
+                if not (callable(available_fn) and callable(price_fn) and
+                        callable(currency_fn)):
+                    continue
+                candidate_goods = available_fn()
+                if not isinstance(candidate_goods, dict):
+                    continue
+                candidate_price = price_fn(goods_id)
+                candidate_currency = currency_fn(goods_id)
+                if candidate_price is None or candidate_currency is None:
+                    continue
+                mall_module = candidate
+                available_goods = candidate_goods
+                price = candidate_price
+                currency_type = candidate_currency
+                break
+            except Exception as e:
+                _w("[SHOP BUY] Catalog lookup via %s failed: %r" % (mod, e))
+
+        if mall_module is None:
+            return _store_reject("Purchase", "the item catalog or price is unavailable")
+
+        try:
+            location_kind, location, balance = _store_currency_location(
+                player, currency_type)
+            goods_id, count, total_cost, remaining = store_rules.purchase_plan(
+                goods_id, count, available_goods, price, balance)
+        except store_rules.StoreRuleError as e:
+            return _store_reject("Purchase", str(e))
 
         prop_ids = _resolve_mall_good_items(goods_id)
         _w("[SHOP BUY] Resolved items for goods_id %r: %r" % (goods_id, prop_ids))
-
-        price = 0
-        currency_type = 1
-        
-        for mod in ('mall_utils', 'common.mall_utils'):
-            try:
-                mm = __import__(mod, fromlist=['*'])
-                pfn = getattr(mm, 'getMallGoodItemPrice', None)
-                if callable(pfn):
-                    price = pfn(goods_id) or price
-                cfn = getattr(mm, 'getMallGoodItemCurrencyID', None)
-                if callable(cfn):
-                    currency_type = cfn(goods_id) or currency_type
-                break
-            except Exception:
-                pass
+        try:
+            if location_kind == 'attribute':
+                setattr(player, location, remaining)
+            else:
+                location.num = remaining
+        except Exception as e:
+            return _store_reject("Purchase", "could not update currency: %s" % e)
 
         if not hasattr(player, 'recordMallGoods') or not isinstance(player.recordMallGoods, dict):
             player.recordMallGoods = {}
@@ -1710,29 +1835,20 @@ def _base_buy_mall_goods(player, goods_id, count=1, *args, **kwargs):
         player.clientBuyTimes[goods_id] = player.clientBuyTimes.get(goods_id, 0) + count
 
         for prop_int in prop_ids:
-            if hasattr(player, 'dtsWearableAppearanceList') and isinstance(player.dtsWearableAppearanceList, list):
-                if prop_int not in player.dtsWearableAppearanceList:
-                    player.dtsWearableAppearanceList.append(prop_int)
-            
+            try:
+                _store_add_owned_appearance(player, prop_int)
+            except (TypeError, ValueError):
+                pass
             if hasattr(player, 'dtsAppearancePackage') and player.dtsAppearancePackage is not None:
                 player.dtsAppearancePackage.add_item(prop_int, count)
-
             if hasattr(player, 'repertoryPackage') and player.repertoryPackage is not None:
                 player.repertoryPackage.add_item(prop_int, count)
 
         if hasattr(player, 'repertoryPackage') and player.repertoryPackage is not None:
             player.repertoryPackage.add_item(goods_id, count)
 
-        try:
-            import const
-            if hasattr(const, 'MallCurrencyType'):
-                if currency_type == const.MallCurrencyType.GP:
-                    player.gp = max(0, getattr(player, 'gp', 999999) - price * count)
-                elif currency_type in (const.MallCurrencyType.YUANBAO, const.MallCurrencyType.PAY_YUANBAO):
-                    player.yuanbao = max(0, getattr(player, 'yuanbao', 999999) - price * count)
-        except Exception:
-            pass
-
+        _w("[SHOP BUY] Purchased goods_id=%r count=%r cost=%r currency=%r"
+           % (goods_id, count, total_cost, currency_type))
         for cb_name in ('onBuyMallGoodsSuccess', 'onBuyMallGoods', 'onBuyMallGoodSuccess',
                        'onBuyMallGood', 'onBuyGoodSuccess', 'onBuyGoodsSuccess'):
             cb = getattr(player, cb_name, None)
@@ -1756,7 +1872,7 @@ def _base_buy_mall_goods(player, goods_id, count=1, *args, **kwargs):
                         if callable(c_fn):
                             try: c_fn()
                             except Exception: pass
-                        
+
                         p_fn = getattr(inst, '_refreshBuyBtnPurchaseLimit', None)
                         if callable(p_fn):
                             try: p_fn()
@@ -2155,6 +2271,7 @@ class StubPlayer(object):
         self.dtsShowTagAppearanceList = []
         self.repertoryPackage = _RosPackage()
         self._cc_remake_appearance_ids = []
+        self._ros_cosmetics_owned = set()
         self.isLastExchangeValid = _CBool(False)
         self.isFirstTimeRemake = _CBool(False)
         self.characterType = 10002
@@ -2200,31 +2317,36 @@ class StubPlayer(object):
         try:
             u_info = _user_info()
             if u_info:
-                saved_wearables = u_info.get('dtsWearableAppearanceList') or u_info.get('owned_appearances') or []
-                if saved_wearables:
-                    for wid in saved_wearables:
-                        try:
-                            wid_int = int(wid)
-                            if wid_int not in self.dtsWearableAppearanceList:
-                                self.dtsWearableAppearanceList.append(wid_int)
-                        except Exception:
-                            pass
-                    all_ids = set(self.dtsAppearancePackage._owned_ids)
-                    all_ids.update([int(x) for x in saved_wearables if str(x).isdigit()])
-                    self.dtsAppearancePackage.set_owned_ids(all_ids)
+                saved_owned = u_info.get('owned_appearances', [])
+                owned_ids = store_rules.normalize_ids(saved_owned)
+                self._ros_cosmetics_owned = set(owned_ids)
+                self.dtsAppearancePackage.set_owned_ids(owned_ids)
 
-                for attr in ('dtsShowWearableAppearanceList', 'dtsShowWeaponAppearanceList',
+                saved_wearables = u_info.get('dtsWearableAppearanceList')
+                if saved_wearables is None:
+                    saved_wearables = owned_ids
+                self.dtsWearableAppearanceList = store_rules.filter_owned(
+                    saved_wearables, owned_ids)
+
+                for attr in ('dtsDyeingAppearanceList', 'dtsBodyAppearanceList',
+                             'dtsWeaponAppearanceList', 'dtsVehicleAppearanceList',
+                             'dtsBattlegroundPropAppearanceList', 'dtsTagAppearanceList',
+                             'dtsShowWearableAppearanceList', 'dtsShowWeaponAppearanceList',
                              'dtsShowVehicleAppearanceList', 'dtsShowBodyAppearanceList',
-                             'dtsShowBattlegroundPropAppearanceList', 'dtsWeaponAppearanceList',
-                             'dtsVehicleAppearanceList', 'dtsBodyAppearanceList',
-                             'dtsBattlegroundPropAppearanceList'):
+                             'dtsShowBattlegroundPropAppearanceList', 'dtsShowDyeingAppearanceList',
+                             'dtsShowTagAppearanceList'):
                     if attr in u_info and isinstance(u_info[attr], (list, tuple)):
-                        setattr(self, attr, [int(x) for x in u_info[attr] if str(x).isdigit()])
+                        setattr(self, attr, store_rules.filter_owned(
+                            u_info[attr], owned_ids))
 
                 if '_cc_show_weapon_by_gun' in u_info and isinstance(u_info['_cc_show_weapon_by_gun'], dict):
-                    self._cc_show_weapon_by_gun = {int(k): int(v) for k, v in u_info['_cc_show_weapon_by_gun'].items() if str(k).isdigit() and str(v).isdigit()}
+                    self._cc_show_weapon_by_gun = {
+                        int(k): int(v) for k, v in u_info['_cc_show_weapon_by_gun'].items()
+                        if str(k).isdigit() and str(v).isdigit() and int(v) in self._ros_cosmetics_owned}
                 if '_cc_show_vehicle_by_land' in u_info and isinstance(u_info['_cc_show_vehicle_by_land'], dict):
-                    self._cc_show_vehicle_by_land = {int(k): int(v) for k, v in u_info['_cc_show_vehicle_by_land'].items() if str(k).isdigit() and str(v).isdigit()}
+                    self._cc_show_vehicle_by_land = {
+                        int(k): int(v) for k, v in u_info['_cc_show_vehicle_by_land'].items()
+                        if str(k).isdigit() and str(v).isdigit() and int(v) in self._ros_cosmetics_owned}
 
                 rep_counts = u_info.get('repertory_counts') or {}
                 if isinstance(rep_counts, dict) and rep_counts:
@@ -2252,68 +2374,9 @@ class StubPlayer(object):
         _seed_offline_feature_state(self, force=True)
 
     def _seed_dts_appearance_lists(self):
-        groups = {
-            'WearableAppearanceType': [],
-            'DecorationAppearanceType': [],
-            'BobyAppearanceType': [],
-            'DyeingAppearanceType': [],
-            'WeaponAppearanceType': [],
-            'BattleGroundPropAppearanceType': [],
-            'VehicleAppearanceType': [],
-            'HeadAppearanceType': [],
-            'HeadFrameAppearanceType': [],
-            'BubbleAppearanceType': [],
-        }
-        try:
-            for prop_id, row in _iter_dts_hall_prop_rows():
-                typ = _dts_prop_type(row)
-                if typ in groups:
-                    try:
-                        prop_id = int(prop_id)
-                    except Exception:
-                        pass
-                    groups[typ].append(prop_id)
-        except Exception as e:
-            _w("[stub DTS appearance seed scan skip %r]" % (e,))
-            return
-        if not any(groups.values()):
-            _w("[stub DTS appearance seed empty]")
-            return
-        def uniq(vals):
-            try:
-                return sorted(set(vals))
-            except Exception:
-                out = []
-                for v in vals:
-                    if v not in out:
-                        out.append(v)
-                return out
-        self.dtsWearableAppearanceList = uniq(groups['WearableAppearanceType'] +
-                                             groups['DecorationAppearanceType'])
-        self.dtsBodyAppearanceList = uniq(groups['BobyAppearanceType'])
-        self.dtsDyeingAppearanceList = uniq(groups['DyeingAppearanceType'])
-        self.dtsWeaponAppearanceList = uniq(groups['WeaponAppearanceType'])
-        self.dtsBattlegroundPropAppearanceList = uniq(groups['BattleGroundPropAppearanceType'])
-        self.dtsVehicleAppearanceList = uniq(groups['VehicleAppearanceType'])
-        self.dtsTagAppearanceList = uniq(groups['HeadAppearanceType'] +
-                                         groups['HeadFrameAppearanceType'] +
-                                         groups['BubbleAppearanceType'])
-        all_ids = uniq(self.dtsWearableAppearanceList + self.dtsBodyAppearanceList +
-                       self.dtsDyeingAppearanceList + self.dtsWeaponAppearanceList +
-                       self.dtsBattlegroundPropAppearanceList + self.dtsVehicleAppearanceList +
-                       self.dtsTagAppearanceList)
-        self._cc_remake_appearance_ids = uniq(self.dtsWearableAppearanceList +
-                                             self.dtsWeaponAppearanceList +
-                                             self.dtsBattlegroundPropAppearanceList)
-        try:
-            self.dtsAppearancePackage.set_owned_ids(all_ids)
-        except Exception:
-            pass
-        _w("[stub seeded DTS appearances wearable=%d body=%d weapon=%d vehicle=%d other=%d tag=%d]"
-           % (len(self.dtsWearableAppearanceList), len(self.dtsBodyAppearanceList),
-              len(self.dtsWeaponAppearanceList), len(self.dtsVehicleAppearanceList),
-              len(self.dtsBattlegroundPropAppearanceList) + len(self.dtsDyeingAppearanceList),
-              len(self.dtsTagAppearanceList)))
+        self._cc_remake_appearance_ids = []
+        self.dtsAppearancePackage.set_owned_ids([])
+        _w("[stub] catalog appearances are no longer treated as owned items")
 
     # --- methods the genuine getters CALL (must be real callables) ---
     def isInTeam(self):
@@ -2365,13 +2428,24 @@ class StubPlayer(object):
                     return getattr(c, 'num', 0)
             except Exception:
                 pass
-        return 999999
+        return 0
 
     def _getCurrencyAmount(self, currencyID, *a, **k):
         return self.getCurrencyAmount(currencyID, *a, **k)
 
     def hasEnoughCurrency(self, *a, **k):
-        return True
+        currency_id = k.get('currencyID', k.get('currency_id'))
+        amount = k.get('amount', k.get('need'))
+        if currency_id is None and len(a) > 0:
+            currency_id = a[0]
+        if amount is None and len(a) > 1:
+            amount = a[1]
+        try:
+            unused_kind, unused_location, balance = _store_currency_location(
+                self, currency_id)
+        except store_rules.StoreRuleError:
+            return False
+        return store_rules.can_afford(amount, balance)
 
     def onBuyMallGood(self, *a, **k):
         return None

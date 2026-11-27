@@ -91,9 +91,26 @@ def install_stub_player():
     try:
         ns = {}
         execfile(_STUB, ns)
-        stub = ns['install'](force=True)
-        _w("[stub installed via cc_stub_player: gid=%s name=%r isInFormedTeam=%s hallTeamData=%r]"
-           % (getattr(stub, 'gid', '?'), getattr(stub, 'playerName', '?'),
+        bridge_path = os.path.join(_TOOLS_DIR, 'login_bridge.py')
+        bridge_ns = {'__file__': bridge_path}
+        execfile(bridge_path, bridge_ns)
+        try:
+            import BigWorld
+            current_player = BigWorld.player()
+        except Exception:
+            current_player = None
+        try:
+            from Athlete import PlayerAthlete
+        except Exception:
+            PlayerAthlete = None
+        preserve_player = (
+            getattr(current_player, '_cc_stub', False)
+            or bridge_ns['is_server_player'](current_player, PlayerAthlete)
+        )
+        stub = ns['install'](force=not preserve_player)
+        _w("[player resolved via cc_stub_player: type=%s gid=%s name=%r isInFormedTeam=%s hallTeamData=%r]"
+           % (type(stub).__name__,
+              getattr(stub, 'gid', '?'), getattr(stub, 'playerName', '?'),
               getattr(stub, 'isInFormedTeam', '?'), getattr(stub, 'hallTeamData', '?')))
         return stub
     except Exception as e:
@@ -7173,45 +7190,8 @@ def _looks_extend_package_owned(player, ids):
 
 
 def _looks_seed_catalog_lists(ui_name, data):
-    player = _looks_player()
-    kind = {'UIDtsAppearanceWeapon': 'weapon',
-            'UIDtsAppearanceVehicle': 'vehicle',
-            'UIDtsAppearanceOthers': 'others',
-            'UIDtsAppearanceRole': 'costume',
-            'UIDtsAppearanceCostume': 'costume'}.get(ui_name)
-    ids = (_looks_collect_allowed_leaf_ids(data, kind)
-           if kind else _looks_collect_leaf_ids(data))
-    if player is None or not ids:
-        return
-    typed = {}
-    for aid in ids:
-        typ = _dts_prop_type_value(aid)
-        typed.setdefault(typ, []).append(aid)
-    _looks_extend_package_owned(player, ids)
-    if ui_name == 'UIDtsAppearanceWeapon':
-        _looks_extend_player_list(player, 'dtsWeaponAppearanceList',
-                                  typed.get('WeaponAppearanceType', []) or ids)
-    elif ui_name == 'UIDtsAppearanceVehicle':
-        _looks_extend_player_list(player, 'dtsVehicleAppearanceList',
-                                  typed.get('VehicleAppearanceType', []) or ids)
-    elif ui_name == 'UIDtsAppearanceOthers':
-        _looks_extend_player_list(player, 'dtsBattlegroundPropAppearanceList',
-                                  typed.get('BattleGroundPropAppearanceType', []) or ids)
-    elif ui_name == 'UIDtsAppearanceRole':
-        _looks_extend_player_list(player, 'dtsBodyAppearanceList',
-                                  typed.get('BobyAppearanceType', []) or ids)
-    elif ui_name == 'UIDtsAppearanceCostume':
-        body = typed.get('BobyAppearanceType', [])
-        wearable = []
-        for typ in ('WearableApperanceType', 'WearableAppearanceType',
-                    'DecorationAppearanceType'):
-            wearable.extend(typed.get(typ, []))
-        if not body and not wearable:
-            body = [aid for aid in ids if aid in _looks_old_catalog_ids('costume')
-                    and _dts_prop_type_value(aid) == 'BobyAppearanceType']
-            wearable = [aid for aid in ids if aid not in body]
-        _looks_extend_player_list(player, 'dtsBodyAppearanceList', body)
-        _looks_extend_player_list(player, 'dtsWearableAppearanceList', wearable)
+    # Catalog entries are browseable; ownership is granted only by a purchase.
+    return
 
 
 def _looks_mapping_values(mapping):
@@ -7481,6 +7461,14 @@ def _looks_select_appearance(player, appearance_id, remove=False):
     aid = _looks_int(appearance_id, None)
     if player is None or aid is None:
         return False
+    if not remove:
+        try:
+            from offline_store import store_rules
+            store_rules.require_owned(
+                aid, getattr(player, '_ros_cosmetics_owned', []))
+        except Exception as e:
+            _w("[LOOKS] Equip rejected for unowned appearance %r: %r" % (aid, e))
+            return False
     typ = _dts_prop_type_value(aid)
     if typ == 'WeaponAppearanceType':
         gun = _looks_weapon_group_for_appearance(player, aid)

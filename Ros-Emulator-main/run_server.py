@@ -17,7 +17,7 @@ if BASE_DIR not in sys.path:
 
 from config.settings import (
     HTTP_PORT, HTTPS_PORT, LOGINAPP_PORT, BASEAPP_PORT,
-    BIND_HOST, PUBLIC_HOST, CLIENT_DIR
+    BIND_HOST, PUBLIC_HOST, CLIENT_DIR, BASEAPP_KEY_MODE
 )
 from common.logger import ServerLogger
 from services.web_stub import WebStubServer
@@ -45,6 +45,7 @@ def print_status():
     print(f" [*] WebStub Ports    : HTTP {HTTP_PORT} | HTTPS {HTTPS_PORT}")
     print(f" [*] LoginApp Port    : UDP {LOGINAPP_PORT}")
     print(f" [*] BaseApp Port     : UDP {BASEAPP_PORT}")
+    print(f" [*] BaseApp Cipher   : outbound {BASEAPP_KEY_MODE} | inbound session key")
     print(f" [*] IDA Pro MCP      : CONNECTED (ros_dump new.exe)")
     print("=" * 70)
     print(" [i] Press Ctrl+C to stop all servers gracefully.\n", flush=True)

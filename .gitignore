@@ -5,6 +5,7 @@ Ros-Emulator-main/data/
 Ros-Emulator-main/logs/
 **/__pycache__/
 *.py[cod]
+**/logs/
 *.log
 *.bin
 
@@ -19,3 +20,6 @@ RosOfflineReborn/tools/re/**
 !RosOfflineReborn/tools/re/*.ps1
 !RosOfflineReborn/tools/re/*.md
 RosOfflineReborn/tools/re/neox-tools-master/
+!RosOfflineReborn/tools/offline_store/
+RosOfflineReborn/tools/offline_store/**
+!RosOfflineReborn/tools/offline_store/*.py

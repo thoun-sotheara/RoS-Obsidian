@@ -9,7 +9,7 @@ from Crypto.Cipher import PKCS1_OAEP, Blowfish
 
 from config.settings import (
     BIND_HOST, PUBLIC_HOST, LOGINAPP_PORT, BASEAPP_PORT,
-    LOGINAPP_PRIV_KEY, BFCTX_PATH, SESSION_BFKEY_PATH
+    LOGINAPP_PRIV_KEY, BFCTX_PATH, SESSION_BFKEY_PATH, BASEAPP_SESSION_KEY
 )
 from common.logger import ServerLogger
 from common.blowfish import BlowfishCtx
@@ -98,7 +98,7 @@ class LoginAppServer:
         status = b"\x01"
         baseapp_ip = socket.inet_aton(self.public_host)
         baseapp_port_bytes = struct.pack(">H", self.baseapp_port)
-        session_key_u32 = struct.pack("<I", 0x12345678)
+        session_key_u32 = struct.pack("<I", BASEAPP_SESSION_KEY)
 
         record = (baseapp_ip + baseapp_port_bytes + b"\x00\x00" + (b"\x00" * 8) + session_key_u32)
         magic = struct.pack("<I", 0x32EF9816)
